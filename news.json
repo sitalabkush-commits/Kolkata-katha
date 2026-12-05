@@ -1,43 +1,347 @@
 {
- "updated": "2026-12-04T17:47:17.894469+00:00",
+ "updated": "2026-12-05T00:44:23.843939+00:00",
  "env": {
-  "temp": 19,
-  "feels": 19,
-  "hum": 69,
+  "temp": 16,
+  "feels": 16,
+  "hum": 78,
   "code": 0,
-  "aqi": 234
+  "aqi": 237
  },
  "brief": "",
  "items": [
   {
-   "title": "Second Hooghly Bridge: ফের বন্ধ থাকবে দ্বিতীয় হুগলি সেতু! রবিবার কখন থেকে বন্ধ? এখনই জেনে নিন",
-   "source": "News18 Bengali",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORE1NZmMyMGs3X0t0cE43dE9pWVk0a0JVdmY1M3l4YTlzbTNKNmVqWVZ4dWhoeTd6X0FINlJkQk9MUUFZRVJ0M21yWVI2UHM0dFV6TzItTWt3ZnRrcGtaQjYySS15U3JmeklmOXNobHJMYUtGU0JhTEFuOURtWmFlUFhEQkhtbFpjMGFnRzZ2VEptejJSQmlweXRIdnhhZ0puV1F5ZW1HdThwM1IzVm14SEl3elZvMUkxV284ODRKU0xMX3EtazhiODI0VnlLM3NrMk82R0lSSnBRY3FPd3ZxY3h5QlVHTGdVMFlHSFJ0Q3llN0dDRGJkT1B3?oc=5",
-   "time": "2026-12-04T17:30:00+00:00",
+   "title": "Vidyasagar Setu shut on Sunday from 6am to noon for repair and rehabilitation work",
+   "source": "Telegraph India",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTHJVTjk2MVFZd2dVOE15Z2tQT0JOenNzVHBCVHJjZm5mYWo0RmM5b29JNkNzS0pVdDh3d0w5QUhaVXRVWEJ6d2U4UFZsZjBpbU5QOEctaDFPeUI2V3l6VU5PSEZIVU1leGNVeEJvZTlaTTRleW9kUlljdENjbWdfNkdRVTdVOXRPcmdDNnVLU0theFZiLVgtcjBCVHhRQTZ1WXJBbFFocGVyNEUwVWdiUHdOUDcyQWg0QjR5cjFaY2IzX0hiajVGQy1rb2pib3FqM1pIUXlHVHBzdVdabDhiM2dRUUvSAeoBQVVfeXFMT3g4YmkzbkFESTZ5dTI3eUFjV29iTnhCOXJOYTNEZURvVDhHR1dURzFrX1g0MUVjMjlvOXlnRzdFOXI1ZDlTWHhrNjhZTUdqbk1VN1NzM1BKYWhaSWRzTWdtd3dCMmhmd3ZEWWFsRXprdVZ0WkhSSmVDUmRRUmpZcWdJa2cyOWZ4MXU2NVRBVHd0alFseEJmdmR6aGY1OHV4cDRGYWRTc1czeFFwd2YtaTZxZmhFX0RUVGN5dkdWVjh0eWlBdl9PLW0tWW84cXV6XzZUNElsQkZyMVVwU3gxSDRxQTc3aUpjNzNR?oc=5",
+   "time": "2026-12-05T00:07:26+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Police hunt for sender of threat emails to Kolkata civic body before Diljit’s show",
+   "source": "Telegraph India",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNM080U0hjbUtySWlKYU9SOGdyYXpocl9lZDVkdzhBc3gxSmp6NllJdUJlaGR3NU5yNjFxWEl1QWRWT2Y5dWdlbEQ0eXc0eExnUXcwamN0SS00U0FZd0NHVHppY0VONkI3WUQ3ME5RME5VRkJHVFZTLXFyaGh1U2tfdTVwZlFtOExRRUgzOTEwVDdLUVVOckREM2tuY1BmWXdoVVZGaVh2ZDhrNExWWDdrMGxQazBlS3ZJWmxObVZ5TURMSGluM3RJcUlkSGs4a1ZoWHhJSm9xMk5tbXZFMm9rR1pFNNIB6AFBVV95cUxOTkptX1NKSjBkUHhzRllISGJuVnNaeUxKM0c3cG52OWhpTGNGSlJUNHduT0pmc1I2WDdtUkY4YTBaTUx4U0ZSdFJhOVUtUkZORHNPb2kyVks0dG1jbmYxQlhjdTktOWltZnhYNDBVd0MwcWlhNHNsb0p5dy1BNGYyRjZwWTJ1c2NpcGR4VURlUTBkbjhQbnZCRFZHZWJQUlZndFVsSmFTVnhqaG9FWkd6NkxVdVVJVkJmTWp0Qy1rZ1BRUWVmeEdZZ1U3WE1ULWs5MGs4dlA2X1lVUXNoRTNfNjlJZTFmQkNt?oc=5",
+   "time": "2026-12-04T23:57:47+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Cops send road SOS before Sagar Mela",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM1hLcThnUGE4R3A5cnptTlRsVmNIc2hVS2pxT0NZS2c4SUREc2JERHlvaVhQaHBqeTlWcWg0YlRMZy1PMzdQeE9oUkZsVENIU0VCR0dMNXhZelNZbHAzbTh3aVluXzQycFF0MjdZS0ZZV1NYMDlyTFNkTWw2U0dTeUtjUjJHSWlyTVpRdmpvWTdsSzQtbXk0enR1N0VVazlPR3RubXNqbXR4OHk1NUwyc2FfVVRwbGdaRGRxRmp2blVrTlppUm4zcFpDZ2o5UmVXd05VMVk2QWdZUjVGLWNhbFZyUW9HSnZxT0xSNUdXekk4eEIwc0FHRlhWMUhIQmp60gG2AUFVX3lxTE5POVFsbXBkbXZJb1VDcFFxR2o2bzE2dmJMWEFTYzh4dmJGVGE1WUpfZWlKTTNabS1qN3B6d2xSWXlvUHB5R0pTd2dOSC1Rb0tPMHBwdmcyX1ZqUVdKMXhiMFAtMHljM1JqMmIzTkhlM2tkR19oVW5FZ3IyS3BhZjluQlVJVnNxYkJINmFuT0g0REY5dUI4UUROUUR3a2p2U2RibVd6SXMwenFrSm4tZ3k1MDBTWm93?oc=5",
+   "time": "2026-12-04T23:53:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Cops ask for 2 underpasses near Chingrighata",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdktoenFPTlcxcURYS2pzWXhpQlRsTG9sbUxZY3gyTlo5YUpjd1h0WldBendTV09NODlDMVpLSUtrYk4weXgySFEzNW95cFVqLUQ2QWJsWXhCS2ZkV3kyQjNBRDBfQ3liTkFzcTZIcVRRNGc0RkMxeF9VWmdMTHVfdVc2bHRadXo2TUdydndoWEhRLTZIbklDRXNzUkdBN1hNaDVjajctZGE5ZXhBcVJtM0U5NGFUR3hqekJR0gHAAUFVX3lxTFAtUkdGY21vN0dFdlRKY1RBWDZhZ00wbTY3djV3Znp1R0oyODVTbUJSYk43Ymxib0VZUFpDLU52OC1IV0FrTWZDazZnUHdmb3ltU0FaRUdNWHFuQ1pJTGd0MHE2dFlwWHR1clVhaWVMUVNnU1AtRnptQnBJSlZoeVNSUnBRMWhJallhc0g5MmNwanBkck1IS2pTSXotbVE2STg0U2x2VjhhMkZ1TkRKMFQ4U3pTb0gydDVjUk9jZ3FpLQ?oc=5",
+   "time": "2026-12-04T23:38:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Vidyasagar Setu to be shut for 6 hrs on Sunday",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV212UUVRVnR5NWdzVlY4QllIekVxdXEtUW9oWHA5NXpreVVyb213MlhaV1Y2RlF2SERkZXVoWV9hRlgxdy1HSnA2VUJoeGluQnktSW81QXJhVk9nYWMwcHNRWmpuUERFWjh5RVRTYXdRUVU5cjhDYzlNdGc1bk5XUmM0T0ZsWGU0RzR4MlgzSkJhSFM0S2xVY0gzZ2VkeUJkRWh2OXdmOXpsOElsdEwtNnpVdzBYaFhRWUxUQzRqUzlqMzDSAcMBQVVfeXFMTVdtdlFFUVZ0eTVnc1ZWOEJZSHpFcXVxLVFvaFhwOTV6a3lVcm9tdzJYWldWNkZRdkhEZGV1aFlfYUZYMXctR0pwNlVCaHhpbkJ5LUlvNUFyYVZPZ2FjMHBzUVpqblBERVo4eUVUU2F3UVFVOXI4Q2M5TXRnNW5OV1JjNE9GbFhlNEc0eDJYM0pCYUhTNEtsVWNIM2dlZHlCZEVodjl3Zjl6bDhJbHRMLTZ6VXcwWGhYUVlMVEM0alM5ajMw?oc=5",
+   "time": "2026-12-04T23:37:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "জন্মদিনের পরদিনই বিদায়, বাংলার রাজনীতি রং হারাল ‘মদনদা’র প্রয়াণে",
+   "source": "Ei Samay",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdmFCaDJMQ0syOXJaZVpRVlVoMVhlZXJRbjVpMEZvWmVERUdpMlQ1bngxTW5XZHZsd1VvVXRja1Z0dGJPNlZnU2xWODNSd1lBYjlaZkFWbmIyb0tna0JlVEE2ZGJDRVhhdHZLaElCZ096anc5OF9xV3BBYlVXM3ZMalhZZF9jRGZnNW42RjV6dF9QWnc4N1p5VmJCMW1qQVJuYVBkckV3RktaU0QzYVFYZFZLM0l5Z3cyNDM2T1YtLVZwM3IyQm9iVXhn0gHXAUFVX3lxTFB0X3prMkRraHFPZEIyejdKR3JKNmpXOEl4ajhQb2dIdkNNb295T3J2bmtUcEQtdDBCRU5NeUJKS0ZmQm9fdVVtcXlFcEcyM2RuaVhCRm5HLUVXRFlhemVMM3Q3Y3NISlpjZVFfTWRmM1NKanRsYXBtZ1l4ak5qcUs4N0hudjBneXdvWEF1YXpDT1FEV3oxWVFBeGgwaU5ibGRMNXhNV1pzd1AzdDgtLU5zMzRsRXMxd2NieXo1Q3FLcXcyTU5CWkIyaUZyN2dIZlZFYmtpaWFJ?oc=5",
+   "time": "2026-12-04T23:31:18+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
   },
   {
-   "title": "Bengal’s SDRF personnel undergo training on how to use Ham Radio",
-   "source": "The Statesman",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejBYc2x0M2Z2QnZWektfazNMdi1KaTRfMjV2aEhJSHJzUmt6MzFFYV9QdjJ4WFBNV2tzb2Q0WHpvZElxMTExdGdNSVlRU3M1RWZVT1NxOWx3ZHpMR2RtM01WSVJKeVhRamx1RnZGcEV1S2dFa2hXaHg2eS1GaGZoVnlfMEtXa1l2X2ZvaG1kNVpScDFFaEVpWmRpLVR4T2MxdjlockZ5SG4wd2RMQWdKYWxaOWRuSW14UHgxLWNDMUbSAcYBQVVfeXFMTjAxb1FRb3YxMmpVZDBXaUVJdms4a3BGbjkyWUJ2bVFUejB4Q3JEaXhWeS1DWllOWVlMNlBDUklWWmlxY1ZxeGN0OFhBWS1lc0hhTHhQVHlZM2tPUWNvNGNTalhiTU5JZVFCcVQ3WHJIdm1OZkMyWnF3VGNNdGFlTTJ5OVItcmZ1UElGbmtTLXk2UHRlUF9GNnZlZERrR2tRSWFxTlkya0RWMU83WjVXVDN6X3lOSVVFaEx3RG5qc1J1YXJDRlJB?oc=5",
-   "time": "2026-12-04T17:29:00+00:00",
+   "title": "Runaway prices: Bengal caps sugar, mustard retail rates",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeElLb1FRcVl0cEx1azYtNzFWeWw5cExmNjJYSlJVd1JtR1ZVV0JJc1ZMZE96c1ZPY2c4N3N4cExnU3otS3dVdThSVmF3aWVkSmxFY0VhUFEybHE1dkc3eHlwYXJaN0ZXMVJmLTdjenBpX0lSVkdpQmhDZ2ZFRDVyUF9obUJyRGV5OGI1OUR5eU1PaUdKenBNdWxuUHVJZEdoMmIwTFIybEcxMHZxZDItZjlNNHFvbFhnd3pnNVN2RUIyY1hoTzBv0gHMAUFVX3lxTE0xVGlLVW5xREUzY0hPZ0t4eVZ3ZEFfUHVZME5lQTlhR3FJY1RJVDgzMzhLVmgtTGFsZE1xR3hfeU9WTmJWNVVLT1J4bDlQSDBTRUZMU1NDQ0xtZFhjcUkzcmVZRF9saF9kOXE1RS0tTlkwWTZqR1RoS0FyQjRrenZqSnZkeWVzSmN5TVBScGdOaUhrTzhkLXNOZVRZUmdWOFE2SmdpcHYxSjJpY0gtMl9oNEpfc1E2Rlg4aURZQ3M4SktBMjM4Z1Zuejg1RQ?oc=5",
+   "time": "2026-12-04T22:34:00+00:00",
    "cat": "শীর্ষ",
    "lang": "en"
+  },
+  {
+   "title": "Curtailed Blue Line services on Sunday",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVowUWE0RWljQWtFOW5LZlZPWGlJdVp6dENmN3RPQkNua0VzR05JTU5idGMtUnZod1h2QVpTblV3Ml9tSExLcm1KbWdfanJ3bDZ4bW00VFg3UXczTnNXSlRsZUpMTVFnQVY4eEJZbTc5VzVJLVB6X3pHZGtVOGR6OHVRNzBKOUExeWJzc2g3TFF5T19fTHpqM0dVcDlaTzJJdGE4TW9hdTBydHpqeDFKXzZ6OU9Kb1hp0gG4AUFVX3lxTE1xWjBRYTRFaWNBa0U5bktmVk9YaUl1Wnp0Q2Y3dE9CQ25rRXNHTklNTmJ0Yy1Sdmh3WHZBWlNuVXcyX21ITEtybUptZ19qcndsNnhtbTRUWDdRdzNOc1dKVGxlSkxNUWdBVjh4QlltNzlXNUktUHpfekdka1U4ZHo4dVE3MEo5QTF5YnNzaDdMUXlPX19MemozR1VwOVpPMkl0YThNb2F1MHJ0emp4MUpfNno5T0pvWGk?oc=5",
+   "time": "2026-12-04T22:33:00+00:00",
+   "cat": "শহর",
+   "lang": "en"
+  },
+  {
+   "title": "বিল পাশের উদ্‌যাপনে মিছিল, নাচলেন অগ্নিমিত্রারা",
+   "source": "Aaro Ananda",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjZPaFhuVzlWTTl1WlROU2FKOUdReFQxdVdRSU5uZGMyMVFGNGo1ZmRrMzFINmFYSnVKMmpuVGNHeUNTeTZSRlhNY0k5eTdGd3llRXBqU09oNVptWG5NN0VYQ1R2dTdYRXllZ1FxWlNaMW05WEZnekNEVExfT3Q3NXFmWjRrVzBvb3J0TFExYjhfaExJUFBQS3Y1UmZodEdUYWlxOEZrQ043QVNXZEY5SDRjY0I?oc=5",
+   "time": "2026-12-04T22:24:23+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
+  },
+  {
+   "title": "App-biker robs passenger",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdjVMUTc5YXNqYzRkcy1TNjRiNGN4TEoyM3dmdFZOQXBMQzhsenJwTFVDV29SSTdWTll5Qld0R3oxUndYLVZWSFVaaG5NaU5HVXRmMXMyWU1Ib0RMQUUtWkJFOFFjTUVsd0hWeFFhWUVmQTZ3clYzQUpiOFVTNG5uVHBINk40MmVSX29nS3dsMXdhS1Y0YW51RGJDVDBSWVhI0gGmAUFVX3lxTFBJQXZkZFpMenBZcllFYXFrTVAtakRxcks2bWcwTDRGODd1TFNKY1lXRVcydkVLcDFTLXRoSHhudDhvbDlpcHJWOFVQRXJHZmZQMFFHdTUtOFVNajkyQXRGeEpuYnk0WHo0Rnl5emN3ZF9sSkNZRDF2ajd4QXp5Z3ZxdWdlMFRoVFNIZ0lHWDl4NnpHazJOclFIMk9UTm15MzNneUJVcHc?oc=5",
+   "time": "2026-12-04T22:17:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "পশ্চিমি ঝঞ্ঝার জেরে বাংলায় শীতের পরশ, রাতের তাপমাত্রায় পতন",
+   "source": "Ei Samay",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRE1ZZlkzRXZ2Smd3NXlaNjZ5em9zU3cwQU1ua3U3cFNNWkpOejVTeHFwV0s0akI4eXBJWmt4SFRUWGdDTnNSU3BTUG0tb3ZLdTZIRFFTR2tjYWFYaGlRVG5yS29VZXc2Qk9IZDc0WVhsMTB6b29md0pkMEpCVk5Sakw4U21QUXZvWHJiWUpjd3FxdG9GMW9JcVJzTE5ZZWk5RExSTC0zWlpCRmt2bmVKeDdvOUR4WVVCaGxnSm9scnNzeFRlWUY1dU01NlJ6R0NIYVNGOVhhMzVHSHZudTVUdTk4UVN3Z9IB5gFBVV95cUxNRE1ZZlkzRXZ2Smd3NXlaNjZ5em9zU3cwQU1ua3U3cFNNWkpOejVTeHFwV0s0akI4eXBJWmt4SFRUWGdDTnNSU3BTUG0tb3ZLdTZIRFFTR2tjYWFYaGlRVG5yS29VZXc2Qk9IZDc0WVhsMTB6b29md0pkMEpCVk5Sakw4U21QUXZvWHJiWUpjd3FxdG9GMW9JcVJzTE5ZZWk5RExSTC0zWlpCRmt2bmVKeDdvOUR4WVVCaGxnSm9scnNzeFRlWUY1dU01NlJ6R0NIYVNGOVhhMzVHSHZudTVUdTk4UVN3Zw?oc=5",
+   "time": "2026-12-04T22:12:00+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "bn"
+  },
+  {
+   "title": "Brutal endgame: Was Madan-da cut out for post-poll ‘realpolitik’?",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQlNCXzZneHRRNzdwYlE3UlV2Y3pIdE1URjZsMUwzbGVmbUVNUnlPdEo2STdnTDJWU1U0OWFtVmNiVzl1TmpaV0drYVFXZ0g3cDB6NDJlQUJKQjNsS1BjSU5oT190cWppenRZWlExMHgtT0pHNFN4dVUwNW1mN2JkLWxXMU1CRURZb01zaFhZMmFvdjhxRzhJdVB4dmU3NERJRHpqS0RrTWZDVXFyanpScFJrV2ZwTDUzb29Kbl9YVUJhOGVRSGNaQVJwRUw0c3lxanfSAdcBQVVfeXFMTlBwaW1oeFZrS3ViamJVaHZocXJpVVVuTjRmeGhMMW5nWHR6TTB5Z2t5QUpDSnVCX0VmbzdpSGFua3ZYd3poRzlhVHVRVy1XdlRIZ0VxTjZNeVJpc1RzUUU2dTBnSUhVTzdUZFlGd1FaM1otZjhEeDgtVXpLbVNnRGt0aEoyT1lJVkVybEp4c0x2LUg0OTdCTmRlYWZ4LWp5SjRCUXVBTUdwUExFZnZxUWNlWlg5dUs3V1l2eTVKTkNhVkRqY2tzNVV2N3hfNnREUlRnNU5BcmM?oc=5",
+   "time": "2026-12-04T21:21:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "‘Robin Hood’ neta started with insurance before ‘taking over’ SSKM Hosp, taxi and metro unions",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMk5rczdvSkg1VXF1UU1CbUZYUUE1VEMzYzBIcGhvdWtFY3JBczBTX24xOFRORHRZckpraE5RRG4tN1BJTU5JMnVHeWRxRWJmUVhTRUFESTkxXy1ZWUZlR1RXbWVEZ1BQWC1aZEpwSHk0ak5idlF0Z25vdzJWeGtudGlnRFlxNGQ1MlBVdzVISkhQeHhyWmYyaFZ3NW1qVXdGZkNSOVprZGdMMXFvYkI2VEJSb0xDZUJBWW9ubWxsOXlDclZzZmxmc2NicVVBb2ZmaXhBTmxmUmE2dVFPQlJNV2JWc2xUU21YVmR3TEVqUTI0ZGVxaURj0gH8AUFVX3lxTE1zZ3drNU5EMU9OSjVRUGZqUjFQVlZjVEZWdWFGTUdYZ19VUnFEaWtWRjk5dDQxMkE1VXUxUl9FeVk3blpMNlowQWxra1VlWXRjb3ZGOWJIcnE4bi10N05VeF9iV3c3NjVhbmlzbnNfMFBUSHZ3ejAzQjN1OC1lNU1zbElROVdHV05Lc0xMaDdRaWtQVXo2Vzh0NGpLaXBGWVUxWmxoTW5tck9WblkyRklpRTAzMTlTSi13Q2FqY3NxSmwxcXNQUTVhaUdvWFJwUVU5dklvZXh0cmJJZllXeVhVWm5NLXZBeFZxQ0luSTRkcndsTktPN3JUc3VCWA?oc=5",
+   "time": "2026-12-04T21:21:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Could not garland India’s 1st president’s statue, allege HC lawyers",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWHBBdm95NlhXaWd2akxoMXFlYkExdXBnM19DZE5sWjZhS01mMHlRTXMxLTZyYU42VWNKY1R4OFJWYkhHZ0k1X1JFc1VsZW1IbnhGUjVVc3J0SzhfcHZPa3R1UElMWWEtNXBJYVcxeUJmeXlYVklOQmtza2hrYmthVl80TXo4REdnMXQyWmktSDRGNWk4dUJpUEpOMTZFZnFiS2hfbFJDVXhRa1RCTHhwOFFQYTFXdWw3djhmd2xlNzM3M0xqcmNzTVRMV3F1eFU5Q3RLZUV30gHbAUFVX3lxTFBCY0pEczJwVGt4R0QyT25QRVUtcS1QTmFsTzk0dGo4ejZoU2lLM3k0OFp1TFlHQWFZQ0tnbldCSkFCUUFta2hoMXZTbzAyajVrRk0yc1NQRkVPNWlVUU9GYVZUemY4djNUWjVCTHhwZUp5OGprZlVUeFFWYi11em1XeTVrSzJBdEZjMURuWFBtOXZ0aVBFRmtLQVJDVFpzZkZDY2E3MzdXektSc0trTkRMNnNvaHF1MklZSXVvZHZTaFVqS29saG5TV24zdjE2MUlBdGNQWDZTUW1zNA?oc=5",
+   "time": "2026-12-04T21:20:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Gandhi statue vandalism triggers protests across party lines",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTRyVU95OXpsQW9OaVZfWE00N1NKcEE5NW1aZnJNc2dLVWJBczBJTVhuNEp0RHBRSnc5al9EaWV5RU1kdnN3YTF6NU11R3RobUFxWDdqVGp5bEJPUVA5UzZubmtDVGFHTzh1YUVncjNUT3c0ajNST2djdzBrX0pxcllpeVhZSzFqV2tjd3VBODNRRDMtS0VFRFZ5T2haYW51Ums5OFV2S1VkMThBYllwNFlPTW1pdUZaaWdNQ1NVYzFLaUlTV3pfdDVWVXVrZjYx0gHWAUFVX3lxTE1VcDFaQ2pWRVRkYUd3WUJPdlkzMm8tV3UyUE13ZUIwWE9ZOG5TX2pqODAydEJxSlpxRWZEVmxtYWtNQUcyNGFUazlvVW4xRTB6N2VuV005dlVVQ1hFVm9iLUtMYUVLYVdXdEpTaS1qdTdSNlVVMkZDeTl6R25nZmZkMzl6MFRLY2tEa0c2RXo2TklOeXNRdFJWZzhVV19KRVl2TzFzc2k1TlBtZW95bHI3VTFVZkh5Skw1Ni1OY2ZvZ2VaSGpIMXZoMmFOWXF5cW53RU9HSGc?oc=5",
+   "time": "2026-12-04T21:20:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Physical advances? Inmate under lens for Presidency Jail murder in Kolkata",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZnFhWTUwZmRlQjdZcWhFQmlSOUVuUjVFQklmLVlJa2tjT3NSQ0pkb0FuVG5UQWZEd1NPTHM0WjBSVDRzdWZhQmNmajl1M1ZncXRhLWVTSFAzY1cxbjdaOFRlS1dhalRVNi1WUDc3TUo1WUFKVVFWa1ZBdWRiUGg0TlhidW9IdEh1OFEyYTVfRk1nUmd2VTlWQWNoWkVLRUk1VnNCRklzWGY4dzN2YkxPb0VWaWtyMnljcnBQWDhMVFgzZW9pSzVBUXFKdURTRldXTmZHRWJGU28xbFkxbkdFY1FRMDl6bUnSAecBQVVfeXFMUGZxYVk1MGZkZUI3WXFoRUJpUjlFblI1RUJJZi1ZSWtrY09zUkNKZG9BblRuVEFmRHdTT0xzNFowUlQ0c3VmYUJjZmo5dTNWZ3F0YS1lU0hQM2NXMW43WjhUZUtXYWpUVTYtVlA3N01KNVlBSlVRVmtWQXVkYlBoNE5YYnVvSHRIdThRMmE1X0ZNZ1JndlU5VkFjaFpFS0VJNVZzQkZJc1hmOHczdmJMT29FVmlrcjJ5Y3JwUFg4TFRYM2VvaUs1QVFxSnVEU0ZXV05mR0ViRlNvMWxZMW5HRWNRUTA5em1J?oc=5",
+   "time": "2026-12-04T21:19:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "IIT maths student bags institute’s record Rs 5.2 crore job offer in HK",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHkxajlwSmRWUGF1Vmt5cFVzTFhSWldnQmtYZjNkdmhIVG5MRnNFc2JTTzNNV0ZDeDIxVVY2MnRWanVPLW5tV0o0Y3E0Tmh3ekdiTEwxN05ralRqWS1vWGZJajRBVS1WTkF5YUREWmtJWG5TTmFLeHFOY0tmNDNGeUVyVi1BUHJNSFZCOTBEQUltSGw3OEp6bmdCQWUyVEIzdlpsRTFMLXRBLXBVTHk1Q180Y0RtODZQTnRzc3BRWkNnTzZtTzZNbW1lRU9qSVl2T0ItYXdUV1NIem5I0gHiAUFVX3lxTE9zMzBteWRmaElpQUtVLUxJaVpmM05ra1d2aVpvcHllQXp2anlwQnpUai05NTdsazA5ald2emVBbEdNTlZ3RmVUZjJoQ01VX0xZYWhTWUlnSUVmZkh6Z1hiRENIcEQ3amxxUWJMOXlEN1BYdW1tZEMwY2I5UFVaOTFPWnJ2QkRzWFFnbjFLbllRSVFjdElFb3ZFckE5MkwwazJNNHNBOGQxTEtvQnBUREdjblZiS3NDQlJXc0t1Y2lvckNvc2NxWnFWaXR1ckI2dmtmRlZlNk50SXAxUjVHS3lsWVE?oc=5",
+   "time": "2026-12-04T21:11:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Sunil Narine IPL 2027: KKR Salary, Role and IPL 2026 Stats",
+   "source": "TechnoSports Media Group",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGSlJDVVAzWU9FSkpSSmZya2N6dVloQkltZ3ZtMk5UMXNDdHZwZlZYc3BoTXA1aTI5b0VNczZuMlJyc1VxNVlpcDhtVXZoMnJISDU2eTA1LWhfUWVBOUE?oc=5",
+   "time": "2026-12-04T21:10:27+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
+   "title": "Varun Chakaravarthy IPL 2027: KKR Salary, Role and IPL 2026 Stats",
+   "source": "TechnoSports Media Group",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xMGM2d2pWZ2pseEY3OV9IUXJxZlF1WVR3WUF2LXpocjIzX1Y0ZW1zSVVOR0c3QmpwT2JlYmZlTVRqbjh4cVhQU0YxanktdDNNS3BXS0xHSW5mV29PZnNtcVhYc1B1Szg?oc=5",
+   "time": "2026-12-04T21:10:27+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
+   "title": "Harshit Rana IPL 2027: KKR Salary, Role and IPL 2026 Stats",
+   "source": "TechnoSports Media Group",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HdkNnN2h1WlZXSHdGQ0tQOFpPVzcwMVBXZloxejZaaGt6bWN2TGRCaUJ1dWZiX0ZVSTY4aHBPc1B4cC1kRXdsVGR3M1NIQWYzT29LUXdIVGZZTGM0c0E?oc=5",
+   "time": "2026-12-04T21:10:27+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
+   "title": "CBI conducts searches in Kolkata and Howrah in connection with ₹94 crore bank fraud case",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2Vzcm83MmZFS2I3bC0yMU54OUxUSHFkMUs3WG9sOXpwM1RGcWZIZlpXejFYMzFzR2hHNEJSbDJYUFlSLWU1b3RSdkduYk5MWHFLUHF2Zmt3ZlZtMkdKYlV5ZkZFX3dLR25telNhTElGWlh6SHZlYnNFV1JNNG93VHdjbmdfQ1FqT3ZGWDJLM1lyeUQ4c2NIWjdHSXc2SjhIWWNQMDYtMUlZSEZxQUtIQW9sa2xnQmRLSlJsYmluTQ?oc=5",
+   "time": "2026-12-04T20:46:26+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "পুলিশ পরিচয়ে সার্জেন্টকে বিভ্রান্ত করার অভিযোগে ধৃত",
+   "source": "Aaro Ananda",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2U0ME8xcFgxZjgxSkN0WV9kNUxYdWY3cElkNEdtTlFhbXN6MFlPQkREX0diU1c4Y3hXWlJoYTNSNUc4MWhYaHpELWhjcE9obUNnN1dMSjBQaFVMZzhObWgyUlNUaWQ2UFVLcjFGRExNaDc4Vmt0dXZVREFJZkJpbE42UFBzVWxCT2dFX282cV9WUmZpVG5Fcmw0RWhDbS0xQUlYZnV6M25pam9waDNOOFdn?oc=5",
+   "time": "2026-12-04T19:49:04+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
+  },
+  {
+   "title": "Gold auction should be a 'last resort': RBI",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnN2ajVEZFI5cVlSZVlPWU5jbEppLThTdFdxRFN3THpUeGdndTVIT2NKcDFsSGZSQXQ3eGh3dXVPUXA1MlJpZ0VhU01yMmRROFozLVZBNG96Y2JSeUZPWEtCbDRyTWJpQzVfX2tOSmMzZ1pvaVVhQTNIN3pudlVCWlQxMm5tZTRQcWFpZmZvdkx5N3dXaGhfdmxtakwzekNaNkxGcHNTUkhwdDZUa0t5S3FEbHFYT1pMeVHSAboBQVVfeXFMTVZzdmo1RGRSOXFZUmVZT1lOY2xKaS04U3RXcURTd0x6VHhnZ3U1SE9jSnAxbEhmUkF0N3hod3V1T1FwNTJSaWdFYVNNcjJkUThaMy1WQTRvemNiUnlGT1hLQmw0ck1iaUM1X19rTkpjM2dab2lVYUEzSDd6bnZVQlpUMTJubWU0UHFhaWZmb3ZMeTd3V2hoX3ZsbWpMM3pDWjZMRnBzU1JIcHQ2VGtLeUtxRGxxWE9aTHlR?oc=5",
+   "time": "2026-12-04T19:34:00+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
+   "title": "এবার কলকাতায় শুভেন্দুর বাসভবন, মেট্রো ও স্টেডিয়ামে বোমা হামলার হুমকি",
+   "source": "OTN Bangla",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hQmF5bjRTWkQ0Y1NuWmxLUDBXMmFKSmNDem1vVUlKeXVaX0NRV2hLcWFldl9rUU1LN3Etam52RERBZEZUVk5VN0Vodw?oc=5",
+   "time": "2026-12-04T19:20:49+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
+  },
+  {
+   "title": "UK Biz Delegation On Two-Day Kolkata Visit Next Week",
+   "source": "Deccan Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejBMcUhZXzFBWXRiazBKR3NNODdKVnc2aGltM2pTRWk0Q00ybzM2c0hUZmMyMjZjMUNVQTQ2eFc3T2xSRXVmRVgzZGRIWk5Rblh2d1l5RldoNWUyeVZiU3h6QUtrbWw1Y3lFQ1VsMS1lMFJHQmZOb05zUWtkamQ5TTNyTGRaSTFsVGppS2gtMGZPMnppLUJQdGxQVVFnOThv0gGmAUFVX3lxTE9CNi1RYjVtSnhmbTNBb04tQ3ZWZzc5MXFZZk1teHVJVkpnTjlzUzZfNUt5OVp6MDVhWVdoLTMxU2M4LTZWRzdtOTJOWlNOamFhWFVmclRjaDk0OUl1a09nRUU4RnByQ2FFc3dPVHFYaU5janVCZERlWkd4czRiTmhIS2hxVHdLRC1mNVpta3NGeVlsQlNlLVkzMDBHanU2NFFmQkc3bHc?oc=5",
+   "time": "2026-12-04T19:20:42+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Kerala braces for rising daytime heat as rainfall tapers off; temperatures may climb by up to 3°C",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVk9xOXZjWGRIdjZqRS1aelJPWjc2cGVFZWcwaUZmQlI3T2FvQXVaWG5Tb0lYTVljM3pqeEtOM0hfWU1QakFyd1hLUHhWemwzVXExNEVsVE50d1JWMHlXS2VzSml6c0VjcDJvSlRwdUlUMmtGa2h0cF95OTBqQTdxR1pfaUFYaTY3Rlp5dUFHUm5WM3A3c1lrREw4bm9iYjNZ?oc=5",
+   "time": "2026-12-04T19:16:08+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
+  },
+  {
+   "title": "West Bengal Investment Promotion Policy, on 3rd December 2026 at The Lalit Great Eastern Kolkata",
+   "source": "AIMA Media",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56NjluWWFBQ2xYTV9KRGxNTTV0cW51RkN1Z0Nmc015M055SjdBaHJUR1pRbjhybnh3YXhLdzNtVGZCckpxOWlOZ0dkallrdG9lWmlBSk1nQTZnX2k4RXc?oc=5",
+   "time": "2026-12-04T19:10:10+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "2nd CII Ayush Manufacturing Conclave on 3rd December 2026 at The Park Hotel kolkata",
+   "source": "AIMA Media",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tTnJPSzBXYk1JYUlULUxqSkpfWFRHZ1pqX3BhcGpXcGhlczNTb3I1WnpVdFJVX2tRZV95bnpjbWtwbXJBdlJraUlwRUdCOGRBTjhaUWFwYmVfLS1UTEE?oc=5",
+   "time": "2026-12-04T19:10:05+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Looking for a quiet weekend plan? Try bamboo rafting through calm waters - LIFESTYLE - GENERAL",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlpNcW9GQjA0YUYwS2w5aVVWaWJ1eklDS0VHWE85VGlzMXV5VU9wUDQtcHhYY3NuS3Z6Wi1VQTdGQ2lEd09fekxhaHp6T0FNY0hlNDZyb3VoemxLajIzNUQxVDM2RG84YU1JRHp5RmUtOUcwNTNyNmJ6NncyX2M0NXJMOXhIQTl3amZBNktuYkhRckdkTlJDdVExbFh2NXRPOXJUNUZvMjRNRk9LSEE?oc=5",
+   "time": "2026-12-04T19:00:49+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
+  },
+  {
+   "title": "কলকাতায় শুভেন্দুর বাড়িসহ কলকাতার একাধিক স্থানে বোমা হামলার হুমকি",
+   "source": "dbcnews.tv",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6dF9CeG1mdVVlbjNpU0ZwZ0FGNEJIOGFNSEk4NVUydDdCNGQzaDkzTHJQVm0zcTN1clJERDZKT0dYSXlhQVdGVDJB?oc=5",
+   "time": "2026-12-04T19:00:12+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
+  },
+  {
+   "title": "Potato Crisis: West Bengal offers transport sops, storage extension",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ2o1VTlTajN5R0hqZWtLN0VaYjZxYjhTemoyeWZIakRteTV6cmFFaGREZm9aWWtsUHJXVFo2dXZUSVo2djMzUXByUnU2emZaOXh4MUJOb0NqTXRVejZBV3oyTGtlSWlhNFRiQzZSdGNVZVhLODRsejNnUkJoR3NBdXVfaDVNRGV5TG4wQWlLRl90RW04T1dYa1NOT050SGoybjZKdEREbmxZOExlc1JGbER1bW03Qm1mNlppQmNuRl90c1Q3dWJJbjNBcVJHR2JPV3BUU2VJT0IwT3dM0gHiAUFVX3lxTFBYanFEX3dBOHVtbHBRZENId2o1ekNhMF93T25lRnFJUWlWdlRqYVFoZk1ZaU5zNEZGSVhDbk9iTDI3dncyV3Z3NUVZeUpwQUJKd1ZQUjVrUGYwVF9iN3NLck9QWm8xMEhQX1RMdHROLUpvMUlQbVRQbmx4ZlFpSVlSREplLU5iemdUZThEUll4bktRSl9nR2FucXlXMGhoX2lTbTFUbktzaU1nTG50ck9hZDRaU2pNakJWR0tNal8yOThqZmZ1NXFjT2I5ZDRkYUdyV1laOGVtR3hWb3FYeGw2dWc?oc=5",
+   "time": "2026-12-04T18:52:29+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
+   "title": "Calcutta HC declares KMC closure of 8 hotels illegal",
+   "source": "MillenniumPost",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnFNdTdEcmtNR3M2OXZjeGtYVjdIaC04cUtyY0NaUTQ2QzJhckl2M1BZNEpJUzY4VjYwZEtUN3ZDSk8wX2U0SC15bkM1V3FQM2tiNnliYjVQTFhKaklZNE9kMHNHb0Z5aEZSMkNhN2dBRktEWXJQWGV5VDBvRVlWWmNqa3lhS1N4aWdyU0h3WlRtN2NqYjRFUmFhNEPSAaIBQVVfeXFMT3VGOTJXckdwNjd4VXZrLWdodFVIdE1aNllWanp1ZnV3YVBzQ29nYWo5b183elUtTW1ULTM0RUFmd2NBWE5WaVJJZ3FrSHNCVDJFdTVJWHNFcEFfc09UWms3a2RLOEJoUFdCSnJ4bXk3dk9GajZlZW1TMFp6RHcwYVY2MXk4NzBEN3QxT3c1aXZBOVB1Tkd3dDNkZVdUQXAzRl93?oc=5",
+   "time": "2026-12-04T18:51:18+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Why old trees deserve heritage status in Indian cities",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNlR3RWphdlF6c0tIOWhILWNCTE5jd04yamZvdWJmTG5maXBKQXZSZU1QNkVhdExIMUZmU2xtNkJzYldJNTBGcU9zaFpoQkhPV09YanFlRmlDWjdoNEpiTkhoS01IZXJFTlZBMERwYktvaHBhX3hqamZsVk9yeEU0WGpwX3pOMFc3VFU3RWJUVmpSNHlVVS1OTmtRVnJPSngwUnVoU1g1cDVLMnh0SjRicDV0b2JmN21obVBN0gHAAUFVX3lxTE1FNUtYZGxobW9yNC1zSFl2bWVVeXJSWmc1ZGRWb2dVWjZpTFBPR0pGMEhLZi1EeWsxbWhwQTBFYWI0LVFpRlByY0pHNXYwRGRNMGF0TEFBRHc3cDA1VG1GU0R5THhuMm5PcDVCMWlXSUNCUmQ3eU1aMU04OUtNLXNXTW9BeDhQNXlQZE1uYWZMQVItNFBfOTRPck00T2VaN0VkLWpLZXBKZC0wVnFsMG1EdDdjZEtId0pNNWdyYl9wRA?oc=5",
+   "time": "2026-12-04T18:50:52+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
+   "title": "Jeet designs 32nd Kolkata Int’l Film Festival Cine Bazaar logo",
+   "source": "MillenniumPost",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdURSU3g4X09zd2hEdS00aUtiR0g1Zi1WRkFOQ2ZuMnAxNHJ0ZVozdUhZUDlKdHJJYU1fblJNTXhwV1JmdVFRdEVENDhxRUZYRGQ4eTlwMk4zX0pIRWhYbHpWSzBTRVJGZ0ZCTEhvS1hGdnNYRURYN1pLN2tZTVJ3ZzB4MkdNbm9WVEt3aG1qdUthLVFMQk1EQXRXdkxENC1vT0x0Z1Q2WlXSAa4BQVVfeXFMTzBZQVBhcE9nOWVVQ3I2MURVSWIzcWd3QmpmVFVxZUlJbzY1ZVJtbVZBN3QxczNHVUNQalp6T2M0OW41VXNKZFQwc3ZDSG1MMGtuaDQ2cWlhQUctVEo0aHJSQVhvRWdHX0YwQ1VpNlJFeDVtRF9PYnRiVDdUanBGeE41RlBIVUtWV0dISjYzTEFLS2dqRERsTjc2VFM2a0Fwemkwb2xTUEY0TXg5Vlln?oc=5",
+   "time": "2026-12-04T18:43:55+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "পতঞ্জলিকে নির্দেশ",
+   "source": "Aaro Ananda",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWG5wU2stNlVoNWV6QlNMS1gyOE5FTzFZX1lCMV9PakxPdTRMaGhCenh3MnpRdlhtLW9rTGZwY3VqVk1GdGNZMC1rMFNDZFhGZlR2WEJidVp6SmVnc2FIa1JQUS1oalphUDR1RlZhQWgyMVd5M0ZlMDNIdWJjTEpTTE5LczJmdHlPbExITVhIbno5bHBVSVlha0JDOVZIMHVNRkhNbDlKVnlxelVrMktvUEM2WGU?oc=5",
+   "time": "2026-12-04T18:38:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
+  },
+  {
+   "title": "মুখ্যমন্ত্রীর বাড়ি-অফিসে হুমকি মেলে খলিস্তানি যোগ! গুগলের কাছে তথ্য তলব লালবাজারের",
+   "source": "Sangbad Pratidin",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdVNTWlRwWmxWV05tZm9zQjVsZkNOb013MlI1aHdDUkNxVGVycVB1QTVMZ1ktQkZweTllYldWSUtwcTNkRkw5OHppaGR0YlZIX1R6NGtBbk1HR1lqRExpWnA1UU1CLUQtUXB6Ny10XzIzaVVvbW52OEVvMXdDcUFJdExYQVNPMXZlRmhEbjJ6T2F2YlpDamQybGhEeWE4RmptMTB6LUN5MkQxYjRyTWgtaXh5bmdSTThwVEl5OU1TNU5GdFdZSEhaUS1oYTdEWkNqVnpxVkFFZ9IB1wFBVV95cUxQdVNTWlRwWmxWV05tZm9zQjVsZkNOb013MlI1aHdDUkNxVGVycVB1QTVMZ1ktQkZweTllYldWSUtwcTNkRkw5OHppaGR0YlZIX1R6NGtBbk1HR1lqRExpWnA1UU1CLUQtUXB6Ny10XzIzaVVvbW52OEVvMXdDcUFJdExYQVNPMXZlRmhEbjJ6T2F2YlpDamQybGhEeWE4RmptMTB6LUN5MkQxYjRyTWgtaXh5bmdSTThwVEl5OU1TNU5GdFdZSEhaUS1oYTdEWkNqVnpxVkFFZw?oc=5",
+   "time": "2026-12-04T18:28:29+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
+  },
+  {
+   "title": "মুখ্যমন্ত্রীর বাড়ি-অফিসে হুমকি মেলে খলিস্তানি যোগ! গুগলের কাছে তথ্য তলব লালবাজারের",
+   "source": "Sangbad Pratidin",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ240dC1hVmhzd2tuWFpNODdnZjNaUTl5bnI2eDEzVHNCeVc4UThTUW9tZWhqS1NVdV9qTk9fUUdKRzFLVkFNZzF0OThVQk5GeEFpVVFpcGNqamJrcXcxMkdtdl9TeDE3LWx3b05zaXZLQkJCVGpRVnBWN2xPX0hmaGFITFlxNmhPRXVKeDZ0ZlVyaTJveWVUODJUeG5vdklXWWpSR0JlZFllZU1hZ0dYaE04T0JodTdZLUUyV0ZDUUJTdw?oc=5",
+   "time": "2026-12-04T18:28:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
+  },
+  {
+   "title": "West Bengal Industry: শিল্পের জন্য ১৯টি জমি হস্তান্তরে রাজ্য মন্ত্রিসভার অনুমোদন",
+   "source": "Kolkata24x7",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHdfa2piUlk5SVJKLXlJYksyU2t1RGpnNW5TOGNXVFZJOVNReFo2cks3Y00zcmV5MjN6em11cnMxRUFUbVQteC1QQWFPeVp0bFlLY245Ylk4NjBDbHQ3S0Q2MmlsU3U3ZndCcmFVNnRSQnJrSHF3X3RmZjd3cWdXU0ZQMzNwcExhYXhsdWRRMjAzOF90cFBzbC1pRWtXZTI1bWxTRw?oc=5",
+   "time": "2026-12-04T18:03:01+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
+   "title": "কলকাতায় স্বাভাবিকের নীচে পারদ, ১৬ ডিগ্রির ঘরে তাপমাত্রা! দার্জিলিঙে বৃষ্টির সম্ভাবনা, কুয়াশার সতর্কতা",
+   "source": "Najarbandi",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQnpLZEVVakx4bXRhQV9XVnA5MTdPeUkxcFNTVkc2SERINEl4RWtpMHFaX2l0QmZlTk1XNGxFRTh3WVVKMk51NEZwekRwdzlDQUsxa0JjaDFRck9qbGViaXB6WFVqRXJnVU9pNkdGM2RRNlRmMmEwcW9nalkwcHRjOWlGSEJIZGh6elE?oc=5",
+   "time": "2026-12-04T17:57:17+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "bn"
+  },
+  {
+   "title": "West Bengal Investment: পরিবেশ ছাড়পত্রের জটে বাংলার ৬ হাজার কোটি টাকার বিনিয়োগ",
+   "source": "Kolkata24x7",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXAySEZud3BMSlZqcGVjaWhNc1F1bXJyTno5dllDWHZIbzJwaVhEMEFCa21oRVlzR3EtQ3h4Y2lhWEdIM043TG13Vll5OFNqdGVNTlVEcXc3amhwbVZXRFV3LTJRaUk5ZFVPZGFfYUt5aWsybHYzcURqdkdIYnEwbFU0eWhqcmV4NC1aVVZaNkFtVEpZME5waFMtQV9mNXNYYXdv?oc=5",
+   "time": "2026-12-04T17:56:00+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
+   "title": "Weather Update: ফের দুর্যোগের আশঙ্কা, সপ্তাহান্তে রাজ্য়জুড়ে বৃষ্টির পূর্বাভাস, কী বলছে IMD ?",
+   "source": "ABP Ananda",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2h6Z21RdzUwYTYwNlNYTjgwZ0E5R0J5SGpMWHVWVVZQbldQR3RfNUhadTZJc1I4dEtZck50T2tFMVVWSlg5YlRIcEsyWkJ5SzYtU0NLbGFqQWtHeFJUSmRfbVFObm5yemdzQXUyX0RvXzg1ajBwaUN4S3A4aE9NeFNDSGMwQ185MFR3TFRoZHFiWmRDRUFfYU9nZlhVcWU0VllDUWZxejNfUGM3NTU1WWdLM0t1US01Q2J3dG5WZlpkaWp4SFI1ZTRXSlppanpudklEQnFIOFNTZHowYXZseWRlQjFsQmV5bkE3WW8xeGU3clhNc3hhUDJyN0gzaTDSAf8BQVVfeXFMT2doemdtUXc1MGE2MDZTWE44MGdBOUdCeUhqTFh1VlVWUG5XUEd0XzVIWnU2SXNSOHRLWXJOdE9rRTFVVkpYOWJUSHBLMlpCeUs2LVNDS2xhakFrR3hSVEpkX21RTm5ucnpnc0F1Ml9Eb184NWowcGlDeEtwOGhPTXhTQ0hjMENfOTBUd0xUaGRxYlpkQ0VBX2FPZ2ZYVXFlNFZZQ1FmcXozX1BjNzU1NVlnSzNLdVEtNUNid3RuVmZaZGlqeEhSNWU0V0paaWp6bnZJREJxSDhTU2R6MGF2bHlkZUIxbEJleW5BN1lvMXhlN3JYTXN4YVAycjdIM2kw?oc=5",
+   "time": "2026-12-04T17:54:22+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
   },
   {
    "title": "কলকাতায় হওয়া আন্তর্জাতিক রেগাট্টায় চ্যাম্পিয়ন লন্ডনের রোয়িং ক্লাব",
    "source": "Anandabazar Patrika",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSXBlZmJZWWo2WW5qejlndU1ZcjU5OGtETGZueGNkb25xNS1hTmRuVm1DSFR0M1BpY1dUVUs5ZWpxam4wS0M2aFFhUGliZ05NLVY0bV91R1lUZ3Y2V2w1YV9WMlpCTW1YclB5QkV3c2pwWU9xX0xOdTJJWFhvb2tGemJOcWk4WDZBNDlDX1ExU0JqaG43ZTFNcjlpU3VOSlZ2TnNUaDc0U3h1UU1wMmdIU2FlNUZZLTgz0gG4AUFVX3lxTE5JcGVmYllZajZZbmp6OWd1TVlyNTk4a0RMZm54Y2RvbnE1LWFOZG5WbUNIVHQzUGljV1RVSzllanFqbjBLQzZoUWFQaWJnTk0tVjRtX3VHWVRndjZXbDVhX1YyWkJNbVhyUHlCRXdzanBZT3FfTE51MklYWG9va0Z6Yk5xaThYNkE0OUNfUTFTQmpobjdlMU1yOWlTdU5KVnZOc1RoNzRTeHVRTXAyZ0hTYWU1RlktODM?oc=5",
    "time": "2026-12-04T17:23:29+00:00",
-   "cat": "শীর্ষ",
-   "lang": "bn"
-  },
-  {
-   "title": "কেমন থাকবে রাজ্যের আবহাওয়া?\nবিস্তারিত কমেন্টে 👇\n#WestBengal #Weatherupdate",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxOdW5yNUdBdUNTdGxSWGRPWnRyX0cyQ3NKS29KZEZHcWxIczRuOW1vU3IxMF9YZmZ5OHRKbVFSTzN5dDRXTVFhQmJVRXRQSDhvRmpzTlBnU3hfbDVmSGZhZkFQd2NLYVdWU2Jib2tNTEk4bE00bmlwUE1xLUhKWEs0emg3U085R1JyS210VzUwWFc5WlNHSmIzLTZWLXk3NXBUYThMT2pXeC1lV1hiRnJEX1E2dkdPaFNVSkJFMDBPeWdzOWFReDBKN2hDM0d1alRfVGc1RE1kc2wwSGtxWUVSZFNaeFdyVGJkcm9EVFpZa083cVkxSFFVZWRZSnBUanFkT1UwQzNScUp5TXY4QmdXMjBlZlE2SS10bExtcmRTcW53MHppQmVvc3M2OEU2YkRHMVNNRzNyNTR1Zk1EMFBjOUFfVU9pZjRoQ3FiSXMxdXR1ZkxxZWQwbzRqZlREZHE1UHpZNi03VklDdm04SWt0Qmp3eTZJUjd4S0VSYlVHSzd3RjU0d3ZlOUdUN1pRMHQwOElLQzVWSHlFY3ZtenhQV1F3eGdmSUF5Mk5URktSdzRwWXdlQ3NGUmhjR0tBVC1mQWlGcEtncmlxd1Ixb3NRdlgxNWpyV1JRUUZfdG5EOFRyVDF1cWhvbWRWSl90NDAtdzBqRkdVSWozWmFCYVlOREhWTDBia3dxT2p6QWRDVHhYVUd4cVpRcFBTSHRlLVhTT1Vzakw2bTItbjZsb2N3NDZ5S3dYWkMwOVlQSS02MnB6WHBDLWtMQ2NiWHhKbHNwaFROZjZKenotYW8tdW10ZzZmODJRN2w1QUdUaXVxMVlqZw?oc=5",
-   "time": "2026-12-04T17:08:13+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
   },
@@ -50,20 +354,28 @@
    "lang": "en"
   },
   {
-   "title": "Zee 24 Ghanta. . Fake ID in FB | মুখ্যমন্ত্রীর নামে ফেক আইডি থেকে কুরুচিকর পোস্ট! কলকাতা থেকে গ্রেফতার মহিলা | Zee 24 Ghanta\n\n#SuvenduAdhikari #Zee24Ghanta #LatestNews",
+   "title": "England's London Rowing Club Dominates Kolkata Regatta",
+   "source": "Rediff.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFI0T3VGckktQlZibk9kYnZBNW5ySW1UUDd1X2huMzdmQzE2MzNjSF9MNlRhNEJJeVZoZU5IZXg2RUoyblFoclhiV2RyVTVuYjNsY3pOOEZBdkNpMXdSbnBhZWRxY29fS2c5cHh3ZHRtQ3dCY1JVa1VPR1J0UnVtYWFIMjFpVGpoNjN5VzQ5Y2ZKc1hVOUlZQWd6eEM2RThXTUNwT0xMVWRDUy1FMDlqQzZXY9IBtgFBVV95cUxQSUc2allGb0Q1RThvMFBhNWZ4ejN3eFZlVWRNSllqcFNRSmxNT2V3NDNmNUNUcVhuX3BCcFhmMFFsQ2ZfcDVMNVFXS2x6a1JQUi12Y0VCZ04tQlEzY0dCTTJ3TWFsdEltNnZLdERQQXJrT3pGRXd3aDBuTWdoM3Nja1pYeXJ2UnV2N1IwVW5WQk9YVDAtSkRGR0dvejBLUGRWcnQ0dHMwNEJQam0yVEY5UElSdjRQUQ?oc=5",
+   "time": "2026-12-04T17:03:57+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "Fake ID in FB | মুখ্যমন্ত্রীর নামে ফেক আইডি থেকে কুরুচিকর পোস্ট! কলকাতা থেকে গ্রেফতার মহিলা | Zee 24 Ghanta\n\n#SuvenduAdhikari #Zee24Ghanta #LatestNews",
    "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMiugZBVV95cUxQQXQ5TURtM09fbHVqOW5McWxaUERuMjEyeHU0czdkMk9XdVVsVzk1SkNRZzF4N09GdGtQUjZ1Sl82VFRNejdtTXR1Y1paQWZTTFZIMmNDWVVsOXBKM2xza2RWc19sbHZEbElpWndmNURwVFd4SkFyUHZSUmJDVVdaeE5XNmpnNUtlVEhSa3gzZS12S2hzSU1fTjd5STJORDBadEZsbUY4Zy1uZGJ2eHVuT0llcl9XTW9BaW5hN3hzYmpvRkEwYk9YT2NYcnlVMDZMZlppVVFvUllza0czbUUtaGNoYUVmcU8wLVVXQzJoNEtNeG9ZUWtNQkFRNTRFYXhUbmt2SndJX1VWWmJweTZNZHN5SzF6ZmtxLXNjeXFTLUxZQ29FY1dHaTNqa3hnaS1uNG1zRk45LVhENUNDNWVBTUFWSmFoUEp1M3U5cnROOGE4dTJhTHdEOEppaDVCbDhOejl5OVBpUy1IaklDSGRZOXhyY0NmMWtIUjJGTmlwYWFZem1nUFVYbUc5d2NZSzBTWGRZX05HMzFVTFR3MGlIMTY0VjBLT0R0RlFuMjZaS21vU0hicnZCUkZLWjdvQ2t3VExOSkJ4VFF0eHY5M0p2dUZMV18xYzlrUVk0RTZpM0RaSkU3QXJBWW92Q1BOeG5NU1pEb2duRWV1UU1Yb2plWEpJVC1mV1ZHS1F2dlk0RnYtSVBKMFJkdU1IUVZWTnJCaU8tT2xuYXpvajlqXzZXdUh1UndMWTNGSzZ4MXZDUW5lUGtmM0wyOXljY3R5eHJfZGozYmVVbkNuTnlWaUlpQVhsRWtzTGotUUN0YlhfcXBrbUtITzFPN2xnZzRhc1ZEeXBHNEFrVUZjd1NiV2tnbGRPY0xaZk9JbHlYWGdDMDVmSFlCckJQVWw2Vmk5a1F6SWxHdmlMYTBxSEZ3VGpqTWR4UGVjb19xWDNrbHZZd0p4cTNnZE1waWpVSnNyMFFUYVI0dlFycGo5RWVBdTF4YXYwTDdWd18wcVUyYzVvZ2puU0dSd2t5ZVg5dWlNWVU4MkJiVHVGTDdwUURKc3RFRTFhcEdITTJGbXROU2VSLW5iSjRuRFNVWEV3?oc=5",
-   "time": "2026-12-04T16:57:17+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuAZBVV95cUxQUDRHTVdQQ0UtaHNRUVlBcFJwRF91c3FnVVN2UEtSQkU4dk43RGJGdmRKZHJQQlA4MVVqLW9QZWdhX20xeElJQjRab3RQUFpLdXI5dmI2RGxPVVQxTW1pQXVseEs1NlViWHE4aWY0dFN4MzNNNW85TVBXeTllTG42LXlqMkRGZ3hFdHVTLU1nSXg2MXZzV1BHYy00Z2gyQ3c5cXJaTmk3SDFFNzhqTE5Bdk8zX1BKNGVQRW8wb2lFVlJvREkwNmN1S3VnekxfSHp5X2lnWUFBOGhCbkx2c3I5RTN5bWxhOVY5MF9ScW0zTF9wemU4WWRPSXItc29WWjhoSTBvVGJnMUp2R3BQYmNfeVo3RVFhdnA1ckhwbmFVVHNHdXl0anlmX091T3k3TXVoeUxqUk9pSnZTXzZvMHJlMzZvYTZiRTl4bUIwTDVHOUg3OXFObHNVbC1LMmpiX0c5ZWhKWjNsdm4xYkl1UzU3UTFsaU8waU8yWjRna3l0U1pRbEZvQjZSVERLQTN5QWVKQXM3UWNQc19rQkV2NkZId2FsNzFFLVd3NjU5b1FQbXZJUl9jQ3FsZ1BnVDA5cERabTJVNHcxN3ZtSWJ2bkEyY3oxSjg4RC1HcENtTFR1aEJ2QXhZRklQTTlFdFI4MmlNTVBYQWw2YTZSTFB4eHc5cHVWek5PX0xmdzEtRDVURUNBTXk4SWxnWnIyX2pCTUtBZkJCMjVXdjJXRzBlOE53YTJwSEY3SzhpdlNhWWs1OFRUYklTc29lWXZabE1xWHB4WGVidHo5anR6LXo2dUllNUdicUUwd1VNVWh0RmlWUGxBS20tV2ZsdlVlWHRrdlJlOHZrb1B6b0VRU1lnQTFqaGd3d3Z2eThpZW1oYWViWDc3MG5rWEoxU3NrSFFVeW13cG9mTzhnbVlzakFrNjE0bUI0TnBHdG1SbnhUXzVZOUZRVThFMm04b2g3NmlpcFB5bUZFSVFsemprWHFoOHMzdXR6bHRRREttQkl4TVFjUHhqcEVUWDFzRkJGSzZvWkVmdGRwbFJodWU3SDF0SUpueGk5eUgwbXhxYlc4eFhma1h1WDNfS2xMaA?oc=5",
+   "time": "2026-12-04T17:01:18+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
   },
   {
-   "title": "Kolkata to Host 18th IMME and Global Mining Summit 2026; Technology, Innovation and Global Partnerships in Focus",
-   "source": "IBG News",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLVNSWHdIaFRIQlJoU0RRQWh6c01NdUNiNTZpSDBBLVpCTmFNRjFDbEV4MS00cTBsN0xyUzhzQlF5YjBGRjlyN2dJNWt6bURwVmpSMmRVdzJ0NmFsM1pCTW1lVm4yR2dkTGdBa1RobXhPbGk5TEJRbGtvb3dIWnRpaWJEMWVMS0dEUmNDcXlDSjk2NVVEaVJyVjZOeXRsVHp3cmxRRmxDdFRxUVhudElBWGlvMXZtY1BrbC1pZ3JGbXpmN3JKd29Hem5CQWJmZ1BtQUJ1cWJuUUtqQQ?oc=5",
-   "time": "2026-12-04T16:42:14+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
+   "title": "ITC Sangeet Sammelan: শীতের কলকাতায় সুরের উষ্ণতা, মুগ্ধ আইটিসি সঙ্গীত সম্মেলন",
+   "source": "Kolkata24x7",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVFwZlFxc20xRkR4RnpRbHpMTXhWeHA1U3VidDNSd0dVbWdiSlFsZ19VYU00RldQbnNDN1dsYmwxUUNFZkVSc2lrYU9pbFU0U25RVGtSQWNtR0c5MTI0UFNyQWtBR2NqcWplcUpGaGlyc0wxdGExcG5uS1FxWEh1WWd5aGlYV29pcERpMzRqM2h1S2M?oc=5",
+   "time": "2026-12-04T16:54:00+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
   },
   {
    "title": "Katwa line trains cancelled on Saturday for subway work",
@@ -82,35 +394,43 @@
    "lang": "bn"
   },
   {
+   "title": "কলকাতায় শীতের আমেজ, জাঁকিয়ে ঠান্ডা পড়তে অপেক্ষা ১৩ ডিসেম্বর পর্যন্ত",
+   "source": "KhaborOnline",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWEhVbm8xa1NDWjdHSUZrdXZoTGNqTnZNZXY5NTFBXzBkaTBUdmVpSXNPVzAzQjFDMEtuaXpGSHJnVUpScG9sZHpJUXpodlk3andJTktKN1N2N0djeFFkamNOVzRMdGFzbmFxYUI4VDNoLVNxN1FPQW9XUkV1akR3TzdQSzZiNTAwdVVNYjljdUFWWHlBZThfd1NESmRZUDA?oc=5",
+   "time": "2026-12-04T16:35:57+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
    "title": "Man flashes fake police ID card when stopped for illegal bike parking, arrested",
    "source": "The Statesman",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelZobDE3ZVNaSnUzbnc3dG1XcF85WlVTMG5mbUhnSXhiaS1QV1docWZrdDRvckY1OU13Y1RkYThFaVVYa0xjU2JuOFUydzFiUEpTcTBDOWFRTGtYcHQ3Q051RlJTcWp3VklFb1pKdTl4UGVjN1ZmME4tRnJKbHhtTEtHYjBsZ1UtbnpaenR1YzVjcGZERVZvLXMzcVFSTGZzUWI0a1cwVFFYa1VqNkFYdUFGZHhxZS1aNVdoY3hTdnVoc2YyNzY5M2htNVE5ZzhveWRzYtIB2gFBVV95cUxOTUxWd0UwOHgzMmZ4N2NWMGhmeVlrei04TmtMSTd4MTdmaVVvS1BzTC1MYjNweVhaSmJ2ZkRqZHFNb3FzMU5rdng3dmdjOWgzZUZDT0VKTXd3TDhiRENFWGh0czdFWm50Z2dCd0JsdkJGSG5mRVFvdGVsTVVfUl9oOVJPZ3N6LXB3VHBpeHM5Vm03Rkh3T3V2ckhrd0V6Yk5JcGVFaVVhbmRnQkZ3WDZvTkptcWdnUUxpblZRVFlBWC1KVkswdS1RODg4Ympsc2UzaWk0NTFHZTdvQQ?oc=5",
    "time": "2026-12-04T16:35:00+00:00",
-   "cat": "শীর্ষ",
+   "cat": "আবহাওয়া",
    "lang": "en"
   },
   {
-   "title": "বিল পাশের উদ্‌যাপনে মিছিল, নাচলেন অগ্নিমিত্রারা",
-   "source": "Aaro Ananda",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjZPaFhuVzlWTTl1WlROU2FKOUdReFQxdVdRSU5uZGMyMVFGNGo1ZmRrMzFINmFYSnVKMmpuVGNHeUNTeTZSRlhNY0k5eTdGd3llRXBqU09oNVptWG5NN0VYQ1R2dTdYRXllZ1FxWlNaMW05WEZnekNEVExfT3Q3NXFmWjRrVzBvb3J0TFExYjhfaExJUFBQS3Y1UmZodEdUYWlxOEZrQ043QVNXZEY5SDRjY0I?oc=5",
-   "time": "2026-12-04T16:24:23+00:00",
-   "cat": "শীর্ষ",
+   "title": "ই-মেলের প্রেরক বাংলাদেশি নাগরিক তদন্তকারীদের নজরে, কলকাতায় সিরিয়াল ব্লাস্টের হুমকি",
+   "source": "Bartaman Patrika",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTXdsd3YyRzZkOVBnRHJld1hJWXVKVlE4N3J2c1gwRDBGdUV2YVJfRFhmYm5vRGJNV0lNbWlBcUl3ek16ZUwwNjdXeTktSnJsZDBDYkFiMnJKTVFDWjNPMGtNNGRVMktxTVViOFA0cjRyVW9adzRwelZLcnlKQm9HcW9PMVlib2h5VnVTNzBaM0JucTNyY29LcnFjMXE0ejFOMDItSHowOXBZaFVnSWlEY0JGUGpabkNfR2N2bjZocG9ub3QwQTZHZmxPOUxkTmRscFZPZHIxQnktQkpSbDVuN0dNZ2pVZ19TWmk0ZWdBQzJNWVdEVUg0RS1B?oc=5",
+   "time": "2026-12-04T16:18:19+00:00",
+   "cat": "শহর",
    "lang": "bn"
   },
   {
    "title": "কলকাতায় পারদ নেমেছে স্বাভাবিকের নীচে! দার্জিলিঙে রবিবার থেকে হতে পারে তুষারপাত, জেলায় জেলায় কুয়াশার দাপট",
    "source": "Anandabazar Patrika",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeEpkQklDdUdoZlNsSWVwdHc4ZnhkVjJvV0J5bURqd0FVaDl5UU5vU2tZeUd2RWFXUnlqQjRyd1ZuNG91Y0ZWXzBhOGtJOV9TemVIS1FveTdLdFFnYzhjbk95SkpGbFYxbU56RUdMUkZhWFNCNC1hOVZWWHdicXpkdVlvRzItYU1rZU5jbTZzdFpOb0pVOEVRY2htRTYzTnQ5bUVveU1JaFM3d2UxZmFjTVROQTRGTnNEREpKaWxNbDZPTHlOMEh3R9IByAFBVV95cUxQeEpkQklDdUdoZlNsSWVwdHc4ZnhkVjJvV0J5bURqd0FVaDl5UU5vU2tZeUd2RWFXUnlqQjRyd1ZuNG91Y0ZWXzBhOGtJOV9TemVIS1FveTdLdFFnYzhjbk95SkpGbFYxbU56RUdMUkZhWFNCNC1hOVZWWHdicXpkdVlvRzItYU1rZU5jbTZzdFpOb0pVOEVRY2htRTYzTnQ5bUVveU1JaFM3d2UxZmFjTVROQTRGTnNEREpKaWxNbDZPTHlOMEh3Rw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamNLcFNzQTdmQjZMQ3RadE9oazl1a29PeTlUSnBXTk5oa2VtQVVOUmpPYUgzQzJjZjVhNWg2X1lxamFCc0JWbEdmM0M3VXlzZXN4Y2drQjRGZU1tdTFOd1lOZk1NN1ZwVTM5U1NYc1VKT0ZnRXlpRnVycDU3VE1mR0lxTE52bTBmWk9vMThlSnB2Mjcxc3BrUDAyQUxCMDc2dDlSV1JJZ2JGVVE0ZHNDMW5zQXBVNENfWVpRSmN2TjlTeWvSAcgBQVVfeXFMUHhKZEJJQ3VHaGZTbEllcHR3OGZ4ZFYyb1dCeW1EandBVWg5eVFOb1NrWXlHdkVhV1J5akI0cndWbjRvdWNGVl8wYThrSTlfU3plSEtRb3k3S3RRZ2M4Y25PeUpKRmxWMW1OekVHTFJGYVhTQjQtYTlWVlh3YnF6ZHVZb0cyLWFNa2VOY202c3RaTm9KVThFUWNobUU2M050OW1Fb3lNSWhTN3dlMWZhY01UTkE0Rk5zRERKSmlsTWw2T0x5TjBId0c?oc=5",
    "time": "2026-12-04T16:09:50+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
   },
   {
-   "title": "32nd Kolkata film festival to include ‘Cine Bazaar’",
-   "source": "The Statesman",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUVRVXVuMFltaHpMN2pJOVNSYW1BaG5jX2NISDFta1I1RUlpNWJ0ZU10cEVLVmVxeXd0c20tV3Nzc3RHYkI1MDlNbF9oQk1vUERWVW95OThoWncyNW14SzNDZTM0SUFBRzhBRVVsN1NVaGlDMFdlVUFlMXMzSEZpYzVkQU9WZW5vQk5aS2VLQzNzd2NMUV9LVVR0bWhtZ0ZnTUIzMnVlRnItZmFNWWfSAbMBQVVfeXFMT2FrM3BvSmpkbEJkaGhUQ0R4OFUtNEJLSGd3ZGJNUl9WaFBJbUV0QnlMNDhnYWp3dTFVdVFUemQyN19TUEFZNzlQa1N3OExSODAzMTVXVVBPUWZod1VoQUdrTlFTeFJzTnA0bk5CUlUyQWFUV0xVQkllYlI3dEVWVTZOUmtnQ3hvTjhiamNNLUFOSTRCT29YTmUzb1BseGJhLUlxR2EwODNqcnJnNm5OaldUZXc?oc=5",
-   "time": "2026-12-04T15:58:00+00:00",
-   "cat": "শীর্ষ",
+   "title": "Why December 6th? DMK, CPM sceptical about PM Modi's upcoming Thirupparankundram visit",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzBoblBWN0NzZkt5YTFPRmVFU2t6Z2tVTGZ3eXBfWUc0cElQZTluMU12enFhVXdYNVNlN0xwcVdieVUyRmNWYlI4VTVuVi1MWlpDQVJ3cnh3bGJMZncxaHRudngxaVk5TEx0OUhyY1RpNmxUZ1ZGNkM3aUMxT2ZGVVkzUXViQW9mQ2ZyTlR1Z2dFR0owMmZjQ215OThaV1V4UUZDT1laVFY2VnI1UnV2N0JxaURYMzNXc1E?oc=5",
+   "time": "2026-12-04T16:06:05+00:00",
+   "cat": "আবহাওয়া",
    "lang": "en"
   },
   {
@@ -122,10 +442,34 @@
    "lang": "en"
   },
   {
-   "title": "INDIA Bloc ‘Indefinitely’ Postpones December 12 Bhopal Rally Amid Trust Crisis Over 10 MPs Backing Delimitation Bill; Ahmedabad, Kolkata Events Uncertain",
-   "source": "Pragativadi",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNR3dGZ2RmTGhKcW1DbUZTaW9MbEtpV1hSVDFnVTk3MWt6UnRmeHE0Y0o0VWxtbFlqY3JKeFlmQ2RiRmZ3akwtY3dYOXI1TTZxR2ExVVlsSEl3MDJ5WW5QZUpINDJHNDFxSWxsZXFUVHVNQ3NQREF1bjlkZm9nQVVCaWt1VzhMWU1mYkVrMUM5MnFuNGo5dVVWM056VWp5SmhKRXpNamE3SndtVlE5RGI0TWNMb29GNndvTURJUTk0UHYzNXB5V2RnZVZ6OEYtLVFlVVFzRHA1YlFQcHJ2d1diVzVkNHdVVnk3MkoxU0VqN2tjMjNGMllBWDZMTjI3ejRsU0I3dw?oc=5",
-   "time": "2026-12-04T15:45:00+00:00",
+   "title": "দেড় বছরের মধ্যে কলেজ-বিশ্ববিদ্যালয়ে সব শূন্যপদ পূরণের চেষ্টা, বড় আশ্বাস উচ্চ শিক্ষামন্ত্রীর",
+   "source": "Sangbad Pratidin",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNdmxTVjdUc1VQMGt5QnFLVUUyc2N3OFFTQW1lcHVOVUx1WW8wcVM4N2N0YTZUbUw2cXFpT2pfdVpUT1Z2RzBaaG83bF9GdFFkendNY1p2WkNqcmlxcmZ5em9oUDFtNFZ0YnQzXzhfem5nc3R5RGhEcVhGX0llR1dmWDBFS1psUm9vcUpUWU5qZnRKTVVvUTYyOURZV2xMSlV5SnZ3Q2Q4Z3JSQ3l6T3N3MncyX1R3dkZLUG56V0dkS2ZaRnFqc01DcUdNTnNpTlJ2eFBTU1VOejhJY1F0NEdxSW1zblI1cmI0OThMZXVnckloS042elRaRDdfaTFGWG4zd3BxczVnNkFyaXA1cVdWcV8zM1NzWFV4MzlvMDhGaFNCMnZmRjZsX0pXZ2oyMzVubDZLOWJEZEVwZzjSAbsCQVVfeXFMTXZsU1Y3VHNVUDBreUJxS1VFMnNjdzhRU0FtZXB1TlVMdVlvMHFTODdjdGE2VG1MNnFxaU9qX3VaVE9WdkcwWmhvN2xfRnRRZHp3TWNadlpDanJpcXJmeXpvaFAxbTRWdGJ0M184X3puZ3N0eURoRHFYRl9JZUdXZlgwRUtabFJvb3FKVFlOamZ0Sk1Vb1E2MjlEWVdsTEpVeUp2d0NkOGdyUkN5ek9zdzJ3Ml9Ud3ZGS1BueldHZEtmWkZxanNNQ3FHTU5zaU5SdnhQU1NVTno4SWNRdDRHcUltc25SNXJiNDk4TGV1Z3JJaEtONnpUWkQ3X2kxRlhuM3dwcXM1ZzZBcmlwNXFXVnFfMzNTc1hVeDM5bzA4RmhTQjJ2ZkY2bF9KV2dqMjM1bmw2SzliRGRFcGc4?oc=5",
+   "time": "2026-12-04T15:55:06+00:00",
+   "cat": "সংস্কৃতি",
+   "lang": "bn"
+  },
+  {
+   "title": "জেলা বইমেলাগুলিতে কোন ধরনের বই নিষিদ্ধ, নির্দিষ্ট করল রাজ্য সরকার",
+   "source": "Bartaman Patrika",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX0FpbTlPOWx3ajk1Z1QwcnF4eEFPbzI1UHdWQkwzUXRYQmkzdVhEYlMzSEc2R21PakxHYzY3MnFjZDNsbTlDaXRuTzd3VWR3cGJ4SkZHc3hzVzd3NkQ2dzJSVnU4cnl0akdqc1FsRlJWTGtzaXNPZlpvRllJenRPSHk1bi1vV3Bqa1I2NGYycDIwdV9DZU1LQmlYV185OHFZSG9HSE9ZVHM3a3NMdVpUMmV3UzI?oc=5",
+   "time": "2026-12-04T15:53:29+00:00",
+   "cat": "সংস্কৃতি",
+   "lang": "bn"
+  },
+  {
+   "title": "State cabinet approves handover of 19 land parcels to industries",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObXZ5VmJ4YXBzb05zd21BbGpmRHdVTkFvbWdhaFpoZ3VTMUdYZDNIVjlQMmtibDVMN1VocnQ0ZEZzTG15Z0Y1UGpFNmZ0NzdOQW5LcVlnNldtNHAzanN1WkFSNFdjZTM0N1p3T3hIZTJnUVlFZWY3NWFpTmVpMHcwcUUwcmZfM3lDZXhzM1pCWmVJWHBlcDhXREZiWFlCYlZydzZua3RuSkx2SW04SnZLNHpfM2YtNmtETDBkX0VvcV9WUnFuNTNJQkV3MjM5WTA4NFQwVkhPWDhYWVHSAdsBQVVfeXFMTm12eVZieGFwc29Oc3dtQWxqZkR3VU5Bb21nYWhaaGd1UzFHWGQzSFY5UDJrYmw1TDdVaHJ0NGRGc0xteWdGNVBqRTZmdDc3TkFuS3FZZzZXbTRwM2pzdVpBUjRXY2UzNDdad094SGUyZ1FZRWVmNzVhaU5laTB3MHFFMHJmXzN5Q2V4czNaQlplSVhwZXA4V0RGYlhZQmJWcnc2bmt0bkpMdkltOEp2SzR6XzNmLTZrREwwZF9Fb3FfVlJxbjUzSUJFdzIzOVkwODRUMFZIT1g4WFlR?oc=5",
+   "time": "2026-12-04T15:51:00+00:00",
+   "cat": "শীর্ষ",
+   "lang": "en"
+  },
+  {
+   "title": "3 civic cops in Garfa bizman abduction plot, 2 arrested",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV0o1a290Vi1naXJFbmFFX2txQUYwUFdDSG5HOXdrcUxXX2pHd2h5QkZGcEw2UW5taGg3enVOVmxGY3NNdTluZjNPWXpMcWctOXVqRzF1M0g0WFF2M2tLb0ZNOUxtUC1SZzZYU3h2bkhGQ0tCY1hWZk1DVjhJYWFTU0p6d0hOX2pJdmVtTExJV0lKNi1mV0tSanY1TDdtWkpNQTI3N2RRa3NZS1RseDZzWEtNZ2pCeERWNTdxQkU3eVhOSHJpZ2p0MmlHWDdHQdIBzgFBVV95cUxNV0o1a290Vi1naXJFbmFFX2txQUYwUFdDSG5HOXdrcUxXX2pHd2h5QkZGcEw2UW5taGg3enVOVmxGY3NNdTluZjNPWXpMcWctOXVqRzF1M0g0WFF2M2tLb0ZNOUxtUC1SZzZYU3h2bkhGQ0tCY1hWZk1DVjhJYWFTU0p6d0hOX2pJdmVtTExJV0lKNi1mV0tSanY1TDdtWkpNQTI3N2RRa3NZS1RseDZzWEtNZ2pCeERWNTdxQkU3eVhOSHJpZ2p0MmlHWDdHQQ?oc=5",
+   "time": "2026-12-04T15:51:00+00:00",
    "cat": "শীর্ষ",
    "lang": "en"
   },
@@ -133,17 +477,9 @@
    "title": "১৫ হাজার কোটি টাকা ব্যয়ে ২৫০ কিলোমিটার রিং রোডের পরিকল্পনা, যানজট কমার আশায় কলকাতা-সহ চার জেলা",
    "source": "हिन्दुस्थान समाचार",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTEtrTGdlQmo2Y2w1YUVycEUtNmt2Q09aWEtvbGJXVjRLcDdWNkFvTF9Ka3VQdU96aU9yVTNlSlQ4ZFZDTkVxUHBFcW45UFFOTi0xVDFLRS16ZXREM21VNzZraUR2Z1U1TjMtTEU4YzIxY1VjRExYYkRnNGFyX29MZHJKdnd2Y1dSTExkN0tuZw?oc=5",
-   "time": "2026-12-04T15:44:58+00:00",
+   "time": "2026-12-04T15:43:53+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
-  },
-  {
-   "title": "Naval NCC Units Celebrate Navy Day 2026 at Kolkata's Rabindra Sarobar, Honouring the Spirit of the Indian Navy",
-   "source": "IBG News",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUVIU2cxaE01blBsNnM1aXl4ZWp3dkpMS1QyNDdpN1VfMjBOaWFyZW9FU1I1ZFY5ZWc2N1hmYjNFQkFxX2Z2czJEeFdTYXc2Wm50OXlQZzUxYlZ6clBvYTBONjJqSUZEczVoT25qdldNeGttclJ4NXU1bFlrS3h1WTRRVmRNMGdscXFmS0tiTEh3N0dNdnBILWEwMF92bUotZ0gxUnZ3X0dQUC1HaGNrdzh2U0FtMXBTRURTOHdpdlE5ZWRhclVncnhIZ09weHRjYm5jeEtzOA?oc=5",
-   "time": "2026-12-04T15:43:52+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
   },
   {
    "title": "KIFF Cine Bazar: শুরু হচ্ছে কিফ সিনে বাজার, লোগো উদ্বোধন করলেন মিঠুন চক্রবর্তী",
@@ -154,68 +490,44 @@
    "lang": "bn"
   },
   {
-   "title": "কলকাতার হয়ে করেছেন ২০০০-এর বেশি রান, সেই ক্রিকেটারকে ফেরাতে পারে KKR",
-   "source": "India Hood",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGYxdVNvR3ViRDFFQWNvNDZ2aS1rS3ZWQXktaURfR0tUMWhscHhXNzhGeDBXd3ZiLU9xeTRsWk00UHAwZHFERUJRT0lBTUQ5Y19BV3g1cTd5UmNJRktGR0ZxU1FpN3d0MTY2U2ZoY2Zqb3dnYTI5cG1wVE5TVzBaN2FkVVlkOHhuTEw0OHpScjlqTXZkbGY5Y2N4d0JrQQ?oc=5",
-   "time": "2026-12-04T15:32:11+00:00",
-   "cat": "শীর্ষ",
-   "lang": "bn"
-  },
-  {
    "title": "Bengal team to study Magh Mela arrangements for Gangasagar",
    "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUDNlRWZld24xUUVTdVNwZ3BfOUJ2Y3RmVDlSVDRQOTdabFo4c3ROVTlxblluU0xBSDVDZDlfRm04SjBJTW10RFF2UW5BUHRGcE9XTWdldExTWS1jTThRb0JYSUFPX2FmVVdNTkJZaDZhM2tkZGlkc1FubVQxTkZqOTI4X2loWE9iR1RLRUZLNWFVWVBMMmpobWhGWWlrQkJJNVZ3S1hGU3NmS2dQLVRFTmNNV0kzbVRnTG82TUJVVmx2YTFjcVJkS1VpSnpwQdIB0wFBVV95cUxQeE9nQWhrSjZYTVRjSGluRDc2MUpYa2tQelFkZDBVc2djMGxJVmFYRlZ2OW4wS1BfM05XVHRkSERxQmd2dEE2UzNZVjl6cmF1MkpiNFZoYXA3QmktZzl3WW50ckhwUWg5MlhFRFdOWWFzeU9JZWFDOTRmX2o4YkVKQ2gtczktOWxQYmhIMHZYZGU1V200U05YQXp1anMzUkRTNlpRZnhkeV9STEhMOV9iX3lfRC10OFNSMTF6VkF4YkwycmtiUFRlOVc0dDBMWnZjTlZv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeE9nQWhrSjZYTVRjSGluRDc2MUpYa2tQelFkZDBVc2djMGxJVmFYRlZ2OW4wS1BfM05XVHRkSERxQmd2dEE2UzNZVjl6cmF1MkpiNFZoYXA3QmktZzl3WW50ckhwUWg5MlhFRFdOWWFzeU9JZWFDOTRmX2o4YkVKQ2gtczktOWxQYmhIMHZYZGU1V200U05YQXp1anMzUkRTNlpRZnhkeV9STEhMOV9iX3lfRC10OFNSMTF6VkF4YkwycmtiUFRlOVc0dDBMWnZjTlZv0gHTAUFVX3lxTFB4T2dBaGtKNlhNVGNIaW5ENzYxSlhra1B6UWRkMFVzZ2MwbElWYVhGVnY5bjBLUF8zTldUdGRIRHFCZ3Z0QTZTM1lWOXpyYXUySmI0VmhhcDdCaS1nOXdZbnRySHBRaDkyWEVEV05ZYXN5T0llYUM5NGZfajhiRUpDaC1zOS05bFBiaEgwdlhkZTVXbTRTTlhBenVqczNSRFM2WlFmeGR5X1JMSEw5X2JfeV9ELXQ4U1IxMXpWQXhiTDJya2JQVGU5VzR0MExadmNOVm8?oc=5",
    "time": "2026-12-04T15:28:00+00:00",
    "cat": "শীর্ষ",
    "lang": "en"
   },
   {
    "title": "রাতে জন্মদিন উদ্‌যাপন, পরদিনই মারা গেলেন মদন মিত্র",
-   "source": "Zoom Bangla News",
+   "source": "ZoomBangla",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOaEwzM3FFSHRCUW5sNlFJX1RQMkVGSW9FSFZCWUtmZzZndjFRZFktVGFBMmJKVFJOZXJHTWI4eGsxNnowaDE4cTcwbUlyX2o1MTZGMTBhNnFIZS1XNU9tTHZYZHBwQ0paUFlqYkJMTkZaY2VuSWtwbms4NHplNkRhMEcxUFl0N18xSldoTC10LXJtNmNRRXhJZ1lYbGlGTlRUQjFybk1oWkdLTjRxU2w3eFAycjdaUW1yOEFxYjhfb09oLTZYel8tcTEzendxbmtYUHBDaDRfZE1oZ1dDcURteDBYMmhnMElLX3dZWkxhTnd3Qm9iUWt0YmowMjFjb0t6QXpHdm41eC11bE9ubzhvcm1kOS1jVFk?oc=5",
    "time": "2026-12-04T15:22:55+00:00",
    "cat": "সংস্কৃতি",
    "lang": "bn"
   },
   {
-   "title": "FSSAI blocks sale of Patanjali vanaspati batch after Kolkata test failure",
-   "source": "food.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOFphTWVXdFUtMkx0djR3anZSQ3FxTVBRVEpLd1EyeG5USFJJUkhjYXhvbUd4UkxwUzg1WGh6alZydGVrNFdQd3BNeDVRd1c5OFVSMjNwTVhuSURXMjdnOVpiRnY3SDZqSmJSLWE3TlVUZFI1cjJ6dGltR3UtNzFZSFpVZmlwTGFJTGpPNnZ2czBUaDgyeDdTSzZXRHRGU3VXNzV6QzY4b1J2LXZVVVZMamctYXVkWGEzbzB4RzF5SnZpWlF0MTFPY0d6T3UzYmVO?oc=5",
-   "time": "2026-12-04T15:17:11+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "Can’t give govt jobs to all unemployed people, says Suvendu",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZnpwSmhpN2duZmFUMWNicUYwenFnN3VrZ3htUm13Sy1kZFlLWGM3ZmdKSHBoc3NhREUxaWdPUWF0d09Ka2tWb2JjczN3REdtcl9tTlVVcW9BbmRvOGhFTEZyZHNXOTA5YVU3a2s2bW55S0pLZ2ljSk5NcURKTW1iUmlYSmdnek11NkxTOURKZGQwZ1FJNVB1X2Q5SDhRMWd0a3NaZkNtNWlSUzR3R0JVVXJLUmNRYUM4UWFpNXB0bVNMVG93Yzhudnp4Q0PSAdIBQVVfeXFMTUxUbm43X1FTSGdlbGFwSGk2N3FwQ1BlVGY4RzZOblZGWGxOOVJFQVJCUEo3WS0zeWFKelQzMnB3VkpRZkQwQXBscUV3X2pmRWwwdlFiS1ZYRFZjbUFKbmNqNXpLc0dmOXozaUl1RUtjQ1Z3MUVOZWN2U21FTTBiZ1lrelhWTmxvaXNVVmE2N0Mtb29PbTkyeGpLYlU4cFhZVzVjSWJGMmItc3dMdmhmRGJKUEhJMFpQSWZ6YWhYWVNSV3pfRlY5NTllbXFVZlF5cS13?oc=5",
-   "time": "2026-12-04T15:11:00+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "Silver Rate Today in Kolkata (04 Dec 2026)",
-   "source": "Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HTnJ4cTJ3NVBwQTVCM0QxNzNKNURzMmF3V0pOTno3Q3RPZFNxN0tiakxmQU5rOEVLbGZ0el8yUzJiNmVBTTdEUnZPdU5EYXFRWk1vYy1KckdBX1FCbmtRLUFJMTY5Vzl4U2g0NDBYR3oxenpoWXc?oc=5",
-   "time": "2026-12-04T15:08:30+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "Kolkata revives Green Line extension to create Orange Line interchange near airport",
-   "source": "PropNewsTime",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNG9UQ2RzR2hzTFpQQUpyU05hdjZXdEIzZnl2akNQaG9Na21FbnVrZlJpOVN5cURQT09BOGRhTVA5QzFNQS00Y09BakJTd3BNbDJvc0Fpb3pxMGozRWg1aWFYN3VMUFEzdWtfWC0xMUdIZ0xkbHoxc0FhVlQxZ3RpRG9vaXljclhBUlk3a1N5dlhvdmtmalREcmg0YnJUbVJzTVBYVEU3dTNjcnNDdWYwa3B6Uk1TY0lKYU1sRUtfQXJ5Yl9IV1lsaTZNQ290WTJr?oc=5",
-   "time": "2026-12-04T15:00:51+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "অপহরণ ও তোলাবাজির অভিযোগ, গ্রেপ্তার কলকাতা পুলিশের দুই সিভিক ভলান্টিয়ার-সহ ৩, পলাতক আরও এক",
-   "source": "Aajkaal",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQmw3Vnh1T2lnM0lXZ3NNOUVEd3Y4Y0hnVEZpX0NfblZiTmM1Wmc4YnU4cHZtWlh3S25BUHhEbmdDZVVjWVNrTXM5OGZ5MUltaDJnSUxnMUJ5ZVM1b3VqOXAzT3VSd0luMjBEdEpya3ZHUWtoX29xMFJOd0tLVk1RbjdBcmRlMktJaFdCd3QzLUR5dFczYmJBNDlXbXcxVUZuV0VlaENxXzdGV3BjRm5odGNsaHV0YjJMSkx4c3lUSk5lcGVwS0JRTWpiaE9SNmQ2Z3k4SkJldF9wOUlPVmxPNFZoNU1DUk1JZTNnRTNDVDJrRG15WW1saG1fYTBubXpaNHZ5MkZWQQ?oc=5",
-   "time": "2026-12-04T14:55:00+00:00",
+   "title": "কম কাটাছেঁড়ায় জটিল অস্ত্রোপচার, কলকাতার এই হাসপাতালে চালু হল রোবটিক পরিষেবা",
+   "source": "Sangbad Pratidin",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQem5wbjJmSXlJdkhLVnYxSHJQelkxTkVrNVA1LW5rcHR4OVNtdXFJZFJ3d1lZeDlLMlhacElIUVFQc3FuT3BoSHVyWjB0dDBvQ1lPeGVIWVVvelJWQktWcmJiXzMyai1FY1VCWWliQ09NODRGQlMwcGdWVklvU0VDSlZubXVtby1idFU2SDVvRDQ0U2RxYUtoSHhKVTljcXNyLTJad0hsTXZzV2Y5NF9xOUpSeHlDUDhocGVpcDlWb9IBxwFBVV95cUxQTWZvSjR0aU5QUU1fdGNsbVgzQXZSdnlfenkwZEtOZ1VjSlMydVppSUFJVjFZdnBPZS10TzhxRzVvT1ZPckFyOURkVFhjVzJ3ZGRHU1J6RS1MUlZtT3J0Smw0RHVNelFmR0FZcFBRWDFBcmNUeW9wVTM5S2tRNkVQT2VhZnJ5UE5ndjB3anFhaTBlUEJIa2lOZVQ4Z3BKZVp1eW5RZTZIQ0FVR3pMMm81dFM3akdMdEZnYmlNR1ZlSENhMk1Rb3Aw?oc=5",
+   "time": "2026-12-04T15:16:55+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
+  },
+  {
+   "title": "রাজ্যে 1296টি নতুন পদে নিয়োগ, শিল্পের জন্য আরও 19টি জমিতে ছাড়পত্র",
+   "source": "ETV Bharat",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc182NmR5MTJZaDZJYUNXWEdqUGdkV3NDOEpxa2lFY3RoZDBRQ1pDd2pQNnZUX251cERVNWJvVmYwRk1zS0Q0SUlpMHBLRWN2MlVFZEJNVkpxd1VxS0VzMTZLS1Axc2dyQ0RHbmVGb2hKdy1OdlN2OWdBUGQ0ZEgzX29iVHU0Z2I3ZDZzNTJWOGlqcDdjYVBPM2x3MDV5QlhYd2ZpQmZYbm9hYTF0bkNV0gG0AUFVX3lxTFBCZm5YZURUdjJCTUkzR1ZKTndhUkw0YmF4S0tuYXU1TklCWE1DLUkwU1hsaEhiLThhdWhFbnh6TEZ0SnpvanhidUw0RnpSTkVmbWVNNjJ2Ri1XYnBQNXliSTBaRjlRZTZ5dVdRcXFzZ0c1LWQ1QUxLeTBFbERBWWhTOEJrVkdkeDN1SUxMSnlpUmpjT2E4eEtzdVNONnp1c084eWItMnJ4MWpKMGJoZkVzVGVEcA?oc=5",
+   "time": "2026-12-04T15:12:13+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
+   "title": "Parliament’s Winter Session to run for 10 days from December 21 - INDIA - GENERAL",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5DX2hsdWFDaDkwWUJzU1F5N3VwTkVaajNrbTB3anFyc25TVWo4WEdUMl9qdkQ3UlR4TmIzR1BwV1JQQ3lXbHNyRUtiV3A2dC1PM015WjkxNmFmWmJ6TFpfQjdZS0J5QS1jaG9WVGVSU3lSQ2QyQVg4UGpHUWc4MnhmajZfU2RYZ2dMTU9wZzRqR2VBM1lvUlhqWTlHZjBHaTJ2UnRybUIzUQ?oc=5",
+   "time": "2026-12-04T14:56:01+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
   },
   {
    "title": "আগামীকাল বাংলায় হাড়কাপানো ঠান্ডা, ১১ ডিগ্রিতে নামবে পারদ! রবিবার বৃষ্টির পূর্বাভাস",
@@ -230,7 +542,7 @@
    "source": "The Times of India",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd19UallyWkthbG5nV1N4bG1IQjlySTRBSEx1c2ctVmtERnRqT2xPTDgyREdVWFhSaUxqTFRCZFZNTmU4ZWJhRjZKazNwYVVER2o2algycldnYXZuakJGb0tYMjFJN18wWktRVklBRVdvTGNrQ3dwQ1lrd2NvU09EZjdIbU5PU1ltbHkyRWd2bFhscHNveWh0eEJtdFNpSmRTU3pZcjVLSkt5Uy1GWmFzLdIBtgFBVV95cUxOaVBNZ1llOElmN1pUNWlKa19rN0FEQUtpTFdmRUYtTk5Sc3ZBYTRKbHdPSXFjcWx3aV9SVXhNZWwydFVaM3M3WmluLUNJSWFxVjh2VWpYeFFqV0hmUFZSS2llSkwzNEJ3UUxjT2xWQ2gzM3Zxcm5sYkJfNXhrRXAxbVAtNzJXUVF6R092aXJnOHlnbjJMYXhsV25RSTVibGViRE1tSGhSS2tRRU5SaWU1MWstRDBCdw?oc=5",
    "time": "2026-12-04T14:53:00+00:00",
-   "cat": "শীর্ষ",
+   "cat": "শহর",
    "lang": "en"
   },
   {
@@ -242,20 +554,12 @@
    "lang": "en"
   },
   {
-   "title": "এবার কলকাতায় শুভেন্দুর বাসভবন, মেট্রো ও স্টেডিয়ামে বোমা হামলার হুমকি",
-   "source": "OTN Bangla",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hQmF5bjRTWkQ0Y1NuWmxLUDBXMmFKSmNDem1vVUlKeXVaX0NRV2hLcWFldl9rUU1LN3Etam52RERBZEZUVk5VN0Vodw?oc=5",
-   "time": "2026-12-04T14:50:46+00:00",
-   "cat": "শীর্ষ",
+   "title": "পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দুকে হত্যার হুমকি, নেপথ্যে দিলজিতের কনসার্ট?",
+   "source": "parbattanews",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZHhYNXVJdDI5Xzk3SVdXMXFBdExSbTc4NTRVNjZkUWVIbzlKNVM0VTBCVVo3MG5VMVhpYXpKRDVFNVhTS25ZU1h0cXBYU2d1TTZ4X1lLNlNHeHNrQ2tRc2pxa1JONnJCM2FDb3FseGRKMWtGUHFjTVZqeXpJTXd5b3NmWjBGNEhDQjM1M0RIdnNTaXVUbjhRX0V1VE1vZlVIWFNrRHg1S2JQd3Z6NFVuSjNNYzlJYnJyNmtjbEc2cG9QTWxINjQwSlN4TXlDMFdNZWVIMnhqd0U0QUdtRGxDR3UzUU1jMnhKMXBxdy0tak5IcU85ZkpKc3dSbjNWZTYwWXBKU0JxX1lDRVgtM0pNd2tQcDdadTJmb3c5M1lscW1pQVB6Z1lSQlhQSDZSLU16VkNWTTZTeVJuTlY0SWc3dENMYzXSAcoCQVVfeXFMTlRhdk9Xa2FGQUJnRkZfLTlhVXNnY3I3Qi1XTnVqU28zREtlZHZMWW9xTnd5bFZWSjFZN0dXUkREU1l1V0RYM2VYMXV1VG1RU3ktUm5kTGdGQnBGcHNuNUpWNWxEZm9xTjJpUk5aU0NYMjllbXctVFk5SjYxeDZaQVllNzJmYlJfOW5Wd1MzazFlSlpaalBha21lUGdqWmxleXRWZ0xIcEU2bkFHRjBPUGZiNF9iLWo1akxyc0hfdjNmWEVLZ2d1R1lBbk9kVk1HNkFKaGFDVVhhMGhzZ1E2VFVyNlRybE1hZU9FRmtBVndNemhIYUZaVzI5Rjhyd21RQ3RJcmY5V1NReXFyRXlMc1FTTXVqc2RYZ0lYUElsX29MY1hLQ09NN2ZheVg1S1dDYnEyeFo1eG1Ibl9SSGdWME9TOU5NdmtFQU13?oc=5",
+   "time": "2026-12-04T14:40:55+00:00",
+   "cat": "শহর",
    "lang": "bn"
-  },
-  {
-   "title": "CBI conducts searches in Kolkata and Howrah in connection with ₹94 crore bank fraud case",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2Vzcm83MmZFS2I3bC0yMU54OUxUSHFkMUs3WG9sOXpwM1RGcWZIZlpXejFYMzFzR2hHNEJSbDJYUFlSLWU1b3RSdkduYk5MWHFLUHF2Zmt3ZlZtMkdKYlV5ZkZFX3dLR25telNhTElGWlh6SHZlYnNFV1JNNG93VHdjbmdfQ1FqT3ZGWDJLM1lyeUQ4c2NIWjdHSXc2SjhIWWNQMDYtMUlZSEZxQUtIQW9sa2xnQmRLSlJsYmluTQ?oc=5",
-   "time": "2026-12-04T14:44:36+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
   },
   {
    "title": "Garfa Kidnapping Case: অপহরণের অভিযোগে গ্রেফতার ২ সিভিক ভলান্টিয়ার-সহ তিন, বাজেয়াপ্ত করে নেওয়া",
@@ -264,6 +568,14 @@
    "time": "2026-12-04T14:35:50+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
+  },
+  {
+   "title": "Sanju Samson left out, Ishan Kishan named wicketkeeper; BCCI announces Indian team for T20 series against Sri Lanka",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGhISDBBbUlqRkdJdXhuaVdlY2RZQXgwS2FQT1pSOFJEMkVJTF9kTkJpSVp5X19YTkY3M0hRRkg3UVFpclBtMUNLdjJDRHVFWjhQb3VwemliM3EzS0RPeUREMzZxLUd3ZFhhNHFjM2I2bzN3NFRramhoTm9rX0R2eGFDMENiX05YN1RkOW1ocjVabUxIblZ3ZExoLVRQenFnN0ZqaVJRd3MzUQ?oc=5",
+   "time": "2026-12-04T14:30:22+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
   },
   {
    "title": "কলকাতার নবান্নের নতুন নাম ‘সেবা ভবন’",
@@ -282,36 +594,12 @@
    "lang": "bn"
   },
   {
-   "title": "In pics: Ogaan Kolkata hosts the exclusive showcase of Studio Medium's festive collection",
-   "source": "IndulgExpress",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTjJMa2w4MlIwTWNvb2ItXzZBWUYwZ09ZWDNNNmlrQm5ibXZlWmpici1vWGdmV0VWaVNkYTRNNGlnRkE0SEdtQU9DSzVnTmtsbkJXZUJJNDdvSVFZS3ZVelZoUEZqQ1EycTFGWmxSNmJ6LUgtS0JIOUZFclRPM3Bkd2hlWXZob09ybnU2SnNaZ1JnRFVzanNWQml2Z3FXZVhXelhxM0NOUkVNaV9vNTcwaDJuY2hPdFpoLTNCd1FuM3h4X1JUU1FhSkQzZzItSjM1bEFoRkN30gHjAUFVX3lxTE0zN25tYXY0aG05N1ZKbnhsZi1UMDFNOUFnQ1lWaXBRdFYxZVBXak1QTlIxam5oUHR2eUNyOWtZZ1ZBVVQzZXV0Y2p4UmduZXRqbjFUMlRTdUt4RkhlT3BwLXVvUEhLVGNSc29DMW82UXZSWTlRakZnZnFNd1NwSWZDbmlfOEZuVE9Sbkk5TEhIbXVpUnVvR3dPTEJKd2xaSGFvci00eUpxbURZREJ6N2RhSWlFWklpV2pMNVZwRWQ4cXExajlSbWZheE5xemJzT084UlA2Z1FyZTRmVVJDeWxhZkI0?oc=5",
-   "time": "2026-12-04T14:23:35+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "Jalpaiguri lawyer arrested in Rs 200 cr land fraud case",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbWRPeFl5X0Y4WTU3MnNwaFBjTjlrWGlxclphMWJSVmdCdzEzUXdNdGI5X3RwbGpCbkUzRlJ6WE05emhOY2FqcDdDODc3Mk53LTFVV015VExCR3EydU1oNVdDMDNaU3ExMG5CRGxlaDZMTGtVMWdHbEt2dWk0X2Z2anNfZmVVeTI0aGVVNWg2WHNpbmpvdXpQcmJfQ1VxYjBxemZZQjI5STcyQ3B2cDZXN0psdUVuOFVoRkM4ank2SzI5cXhHN1NpNnd30gHPAUFVX3lxTE01c2lldDltV3IxV1hBRHRuaUw1YVVXc2laU282cDhDLTlFZjBrMnkyUncxOUhmSGRoSlkzNTJWa1p1Z1pkaUJsbDZNM2xydHdqcDBXanNpT2l4OEZPLU1UWEtwN0FmNGZ2cThmUGtBMVpZSmFWWndCQWpnTFdGb3VxS3BBYV9JbnIwaUFhRl9YY01HalBWNm9scVRmTjFzYjIydHZYOU94dHkyWnNCMS1jdGhhM0hKSkxjQ1d5QnotNW82NUZoektBSGNnQzdraw?oc=5",
-   "time": "2026-12-04T14:08:00+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "পুলিশ পরিচয়ে সার্জেন্টকে বিভ্রান্ত করার অভিযোগে ধৃত",
-   "source": "Aaro Ananda",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2U0ME8xcFgxZjgxSkN0WV9kNUxYdWY3cElkNEdtTlFhbXN6MFlPQkREX0diU1c4Y3hXWlJoYTNSNUc4MWhYaHpELWhjcE9obUNnN1dMSjBQaFVMZzhObWgyUlNUaWQ2UFVLcjFGRExNaDc4Vmt0dXZVREFJZkJpbE42UFBzVWxCT2dFX282cV9WUmZpVG5Fcmw0RWhDbS0xQUlYZnV6M25pam9waDNOOFdn?oc=5",
-   "time": "2026-12-04T13:49:04+00:00",
+   "title": "মেরামতির কাজের জন্য রবিবার ছ’ঘণ্টা বন্ধ থাকবে বিদ্যাসাগর সেতু, যান চলাচলে একাধিক বিধিনিষেধ",
+   "source": "हिन्दुस्थान समाचार",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1RTeUozU3JPaV9XS05uampodW9TdzFhR2NoVmVlb3RkS1VhUUN6MmhQNVd0c1gyR2xFOFUtcDNpNkRiTGtIWmZ2UG5va2pvR1NxbVF3cEc0VWUxZVJSWUgwS3RHOWc3OTJ6b0doemhQZ2haNTJNUm5TWDltaUdQRUVPdlZUVFhpdUR5Zjc4NE8?oc=5",
+   "time": "2026-12-04T14:05:54+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
-  },
-  {
-   "title": "Mithun Chakraborty unveils KIFF Cine Bazaar logo designed by Jeet",
-   "source": "Telegraph India",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVlgxbEFKN0R4NFI4UmVUdUtTaWYwT0xDTU1OWUw4V3lqUVg4Y0hXUHcxU3A3N3FJSV85VmY0dkZtalNwU3dqVzBOYUxvam9pZmJBYnVYX1RGWGZMTTUwNzRCY1pYS0ZfT01vMXFjSndGTmhxandleGZkNTlPV0xZaEtvQ0N5ck9vQVdVTHp3ckNzMmRRWEQxN3JYMVRlTVNxUW1DbDd6a2hDazN0T1dDSTJEa2gtMXRnSGlvUmo1ONIBxAFBVV95cUxNbDNETzRac0JYMDU3dmxOck1FaF9EaTBuY2VScXZmbmFxZGxPLU5nbzFrOHZLa2h6MW9yYnFVTmYtUWVvRzV5b3BzM0pOdzVjNl9HZklDajdFUnROMnpab3Y0U0ltSXpzX0oxV1VuMFlSNGdMSXJYRUI4cXN0amZaUnVjd0pkT3A3QkdqQjJsLVNybW5fYjNORjlQbDN6UDBoUTVmUEkwM3pWYl8tNWxvUTJwV09WT2xEblE5emx6WjV3eVFM?oc=5",
-   "time": "2026-12-04T13:48:25+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
   },
   {
    "title": "কলকাতা চলচ্চিত্র উৎসবে প্রথম বার সিনে বাজার",
@@ -322,11 +610,27 @@
    "lang": "bn"
   },
   {
-   "title": "Madan Mitra Last Rites: বেলভিউ থেকে বিধানসভা হয়ে কেওড়াতলা, পঞ্চভূতে বিলীন মদন মিত্রের নশ্বর দেহ! 'বেরং' বঙ্গ-রাজনীতি",
-   "source": "News18 Bengali",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUFQZEhsUDFxQVV2QlM0RVVZaHlZdjFLckc3NmJQYXRYSUJKM2JyeXFMeUxVZzVNVHpTN0hRbGltNFVJSmpaaVVtWWt2UVBaVldnbTNlR2oxcFV3UHdjYldqcVZkYThLUWpsaUtQWi1xWFZraWRIbFJSTUlJdURBNmhmT3dUMjF0ZUhYRXBGUHk4bEZFNmNXc1pNSVl2YlVHVW00QTg3T2czZkVhVWYtc3FqaDAzRTNNTTZSZg?oc=5",
-   "time": "2026-12-04T13:34:00+00:00",
-   "cat": "শীর্ষ",
+   "title": "East Bengal FC vs Punjab FC Live Score: Both Teams Eye Crucial Three Points After Consecutive Setbacks",
+   "source": "The Daily Jagran",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOXzZfQi0wMW55ZFZtTG5ObU1yZFExM2R5TWRjSUo4RG5hUkVXX0pyekpSWFVQWEJsR1JYNmQtWHlZOUdTWm9YazlLZld3eW45ZlNoZVJXbkpOTklfYmk4RmpFRWtFU2s1bmhhVDdqTnBGNWpZejBJX0s4NWxqMVNFR3ctaEgtdS1CLTVHelQwSENreE5yZVVkOFFfaEl3NG50MG1pU1FsdUpYbDg3aDE3cWZPX3ZWMGJqcUNBYnhnVHJkdTBjUW85amxXTXNhQUxYYnJaNXhabV9KbW9hdUNjWjdTZUFuRTB2SzFPWW9fMFRvdGZBUWNz0gH3AUFVX3lxTE5fNl9CLTAxbnlkVm1Mbk5tTXJkUTEzZHlNZGNJSjhEbmFSRVdfSnJ6SlJYVVBYQmxHUlg2ZC1YeVk5R1Nab1hrOUtmV3d5bjlmU2hlUlduSk5OSV9iaThGakVFa0VTazVuaGFUN2pOcEY1all6MElfSzg1bGoxU0VHdy1oSC11LUItNUd6VDBIQ2t4TnJlVWQ4UV9oSXc0bnQwbWlTUWx1SlhsODdoMTdxZk9fdlYwYmpxQ0FieGdUcmR1MGNRbzlqbFdNc2FBTFhiclo1eFptX0ptb2F1Q2NaN1NlQW5FMHZLMU9Zb18wVG90ZkFRY3M?oc=5",
+   "time": "2026-12-04T13:40:00+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
+  },
+  {
+   "title": "Gold-leaf Banarasi paan, 100 varieties and a cricketing guest list: Inside Rinku Singh and Priya Saroj’s Lucknow wedding",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVhQSGUxU3lWNWxZb1JWU3V5OGhLR1Q5RkJYOTBybElrYW4yNDU3UkVZbXpEWEZjWHdPTFFNTzFWZndJRlF1SVQ4cFdfSFlWNzdXWHp2MWhfYWlLMVlJOHBObDMxXzVGaXEybXJrU2twYUR3THFmazBrV3JaNXE1bUxRNWV0TlUwcldaNmNyczQxRzRsVXBfcnlybXFVRjFEM0VnQmFZbk9NOUZJVEpXb1l0c0VRdw?oc=5",
+   "time": "2026-12-04T13:29:36+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
+  },
+  {
+   "title": "দিল্লি-কলকাতায় ঘুরে লাভ নেই, বাংলাদেশে ফিরতে পারবেন না: ব্যারিস্টার ফুয়াদ",
+   "source": "https://www.dainiksokal.com/",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56WlhtSEtWRjN2aU5qTGh1dGlfRjNUNnBCUndURVh3YTJZSFhicDJLZ2lnSW5hS1ZtLS1ld0RHUWN0amtFUVRNUTJWUkcteGRiYndmS3dpcw?oc=5",
+   "time": "2026-12-04T13:28:18+00:00",
+   "cat": "ব্যবসা",
    "lang": "bn"
   },
   {
@@ -374,16 +678,8 @@
    "source": "Connected to India",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUVB1YTFSTnkwSlZldzd6YWJkNXpmMUJjVjVZclF5Q1NiRmhhNGpLbVdDeno0eHg4M1Rpb05qSGZIR2twT1hyQWwzZFNGWkhaMkxxeHFEQjktVjNtaUhreG8zY2JZUGRCY1pfeFh0WFRZM0lXWUUya3QxN2R5Y0NON0FLTWtVQnc3VEhNVDgtQktfUjZId2FmaUlIS01pRkNoRmRoalNKaUV2eWlJcmVkR3U5ZnUtdU9KdkpvYzFQSExTRmFuVFpWbm5MUXJLY1Fr?oc=5",
    "time": "2026-12-04T13:09:02+00:00",
-   "cat": "শীর্ষ",
+   "cat": "ব্যবসা",
    "lang": "en"
-  },
-  {
-   "title": "নবান্নের নাম বদলে হল 'সেবা ভবন', বড় সিদ্ধান্ত রাজ্য মন্ত্রিসভার",
-   "source": "News18 Bengali",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2NxcDFUTTg2dFlNWk42TkRKb3hzMzN3SUo5ZE1tMDI0VVJya1k1Z3Uyek9pbHdUV0R2QkdlemYtMmx2U0lhRUZTRVBwb0lrOHVGeV9TOWhYSWFnWGx5cjJIZjhOY284YXQxdmk3Wk5SdlRGcDBfVDRENi10Wkc3NXVOLVpZRUNwVDE3Q2dDMEZyaG1yM1E?oc=5",
-   "time": "2026-12-04T13:05:00+00:00",
-   "cat": "শীর্ষ",
-   "lang": "bn"
   },
   {
    "title": "দিল্লির হাসপাতাল থেকে ছাড়া পেলেন বাইরন",
@@ -394,51 +690,19 @@
    "lang": "bn"
   },
   {
-   "title": "TMC MLA and ex-minister Madan Mitra passes away in Kolkata",
-   "source": "FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzMwYjdqaFhNNm1XTkluc19KdWduYTZTUGhuamhCMFNQU195QmtiTy1XTWdrV1JEaV9NWXhHWW1CM1VJLUhScndiRGVwMmp2ZEdaWmdDS043NHRGNFhhc2N0U0puSmpETlNveU1RVzFlLXNUeUJmRGl4S2Jxa1VSX01rMWlNa05PM05mQUNR?oc=5",
-   "time": "2026-12-04T12:57:02+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "শুঁটকি মাছ বন্ধ, ভিআইপিদের ভিড়েও ‘না’...! গঙ্গাসাগর মেলা নিয়ে একগুচ্ছ নির্দেশ মুখ্যমন্ত্রীর",
-   "source": "News18 Bengali",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPcUFFQ1Vab3ZKbGxlWk9BeTdvUWpMRmpUOGxuT3ExZ3JOV213ZDlZaHpxV2JsSDk5ZElSaEZueDVwVkI4ZjRzdkR4ZGt2TEVsNDZ0Yi04UWF3WU5seHhFb1ZBUkJuTlVZSXNjdnJNSTkzQnM0U3JGZnd4OUhodWNPX2dZQ25NV2dQSE5LOVNtd0ZkMkszQi1LaWZXN25za3p6T2ZOVU0xSG5Lb2RWLVY4ZzI1LXYwRENYTktrZmluWFR3TlBkSVZIdDZtWUlGdnRXclNRTTN5ZEQ3cmlKVkhQQWxFeXFRWG1rVVZrY2dxVHR0YTZPUGhaQlFERWd2djM2X3YxWC0zbFZxa3Fla3FTSWVZMnhubkFpR3BIRHpqOXl6MVBkMWQtcg?oc=5",
-   "time": "2026-12-04T12:52:00+00:00",
+   "title": "বাংলা ছবিকে বিশ্বমঞ্চে তুলে ধরার লক্ষ্যে ৩২তম কলকাতা আন্তর্জাতিক চলচ্চিত্র উৎসব",
+   "source": "Calcutta Television Network",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSnh1TkhsTExWNFYxdE5DWEplcHZnU3RBRkpHMWlGWW9RYXVPWlpoT3RqM1o5Q1dmM1NsTkg4dmc4akdGckhYMEtGdGlfMF9scnktMVhnR0RSOVEzZGRzeEljN1dpTUtuMXl4bTBIQVVaVDA5STh1Q0JnbjgyTE0zOXYycmR1UTBHcENycU1Falo0X3JLT0lhSTdCYlFpRGpmTFZGY2czRURqM04yWllkMjVQaHJzNjFwNmNBM01yR0xuNkstY3RlZFI4OV9Ec0ZfeF9Rak1FR2hKQlBfaC1weFpqX1FyZnRicy1hRQ?oc=5",
+   "time": "2026-12-04T12:49:37+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
-  },
-  {
-   "title": "Is your vanaspati safe? FSSAI flags Patanjali Foods batch in Kolkata",
-   "source": "The Week",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3BvN3RFVm9URl90WWRkbUVIaVZpa2xiQTVERm5feWloZTlOc0Q3VXRqTDI2QXRBTW1hZ0JRcW5tN2lZUUJVM2Zpcmh4bGRPT3lSLUNUdTVEOWFfS0hWTTlqbHpHZVNnbVhjcUs5UE9SNHBHTTR2X2drYWh6T0FkRXZyS3c0QUY5bTJRNU91ZkE0RFhmX1djVVFwOV9JWVpHMnJ1TWlOMzloRXM4Xy1vSGJHUzJJZkgtcWfSAb8BQVVfeXFMTmRBZzBBR3ZudWgta0M2OHBJT1dMc2R4OVlidmNweVNFUGREcTdIbzdYRmdRa3JrS1hmbEVjNl8yMFV4LWFZYWQtUWJqY1haWnExeVFfU3EtUFkwZE8yNGZUYW5fTDczRWxoVnc4QnFZUUJ3MWpuQ0NaMndUNFlzVGRyYWlHS3U3S085WDVwTDNtSUtxclFJeFFySld0TjBRLXhXRU4ydkxreFVBVkp4T0xOeXhUSlZNenFYNTBZSVU?oc=5",
-   "time": "2026-12-04T12:52:00+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "ED seizes gold, silver worth Rs 5.53 crore across Chennai, Rajkot, Kolkata in fake gold export scam searches",
-   "source": "DT Next",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREViZWEyOTd2blVrN0VXVWpBbUxlM2JsbmJiU3ZNVFRpRzZGak5ZRWxzWmd3YmxfTXNLd21sWTdUNEh4RHpSUXRxSmJUVmdQSk4tSFk2R2hiWVMtU3NOT1A5b1lpWHBYTHVRQWFNVVZ6X184X19GWUwtREplaVZfbTl3cERXZ3lkYlhwcnlyVURWYlJSRVA3NmMzSXRwdE10NTAzMkplS2FwZFZUY2d3Z1doN2JrSlRxb2c3ZHpPaTRGalhEeTFsbnFFMlhPWm1sTjFGblV30gHjAUFVX3lxTE8wZ1ZrbmRrUkZheWs4LWxTTzZIM3pERG5Nci1HWHU5YllQbU9HS01zVDlreWlnTkFhV3N5Szh2bTczNzIyNUJSNHpRaHhmb1E1LWhDUS1Xd3BrTldDeGhsaXhCVk5Rb0RDQ2NrdkczUXc2SEpENkE4alRjd01HTjluYXJVU3RHaXViZ2RuNFUwdG9vdDN6azNqdTY0VUc2eDBpTkRzeTVxQ3lwQ1lmUkZ4QkVJWVFqOVB3UnQ0OW1XWVFQWWhkUU5iZW44ZFZBNUx1ZGVmUXpJV0N1OFhPNjlXYVRz?oc=5",
-   "time": "2026-12-04T12:39:11+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
-  },
-  {
-   "title": "BJP Organises 'Nari Shakti Vandan Abhinandan Yatra' in Kolkata to Celebrate Passage of Delimitation-Linked Women's Reservation Bills",
-   "source": "Hindusthan Samachar English",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTzFzbFpVak1RbFVXS1RTVjgxV29Ha3FPYWcwNUs4bU42eWJaUVQtekhVREIxQUw4c2F3Y3hHR2JlT3NmYldCMERpbENOdjE4MFdNUnFuNkpLRzA1RDZacHNycHZnRTZSY3dKWWNEanFBT1JUdnp1OTZxVExxSnZ0Y1U2QlctQ3FmRXRIaDdYbl8?oc=5",
-   "time": "2026-12-04T12:26:42+00:00",
-   "cat": "শীর্ষ",
-   "lang": "en"
   },
   {
    "title": "FSSAI bans sale of Patanjali vanaspati batch after Kolkata sample fails safety test",
    "source": "The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc0hicmEyOUE4djk4bWM5eS1pSDZTMVYwY1hJSGhjdmVCMEh5LXE2NHJJWjNyZ040bzFCaVFqZ1hpbjNGREYzUTRxanRYZU05djRhSmRMTlV3RWRGOU12akVQWTcwS0thWEVuNGROQTRhLXBocTNQcmRBenhNTTU5cnlsUTF3QmQ2Und2MFB2Y1VyeC1ORFpHRlc2YmRlWHgyd2JrbnZmQ0U1NG1XczR3ZXJqTVV4YnR0RDU0NjcwYV9heFFDVklHWmdJTHZVM2xMSjhjSFprczFiUGtzTXBKWl9sT2h1OXVaMDdoWnp6Mm4ydzZqOHcyY9IB_gFBVV95cUxPV3B6MFJkMW5oSjBGTzZob1UtV2ZUQVdQNG9BRk5YY2UxRXFqM19HeENXMy10d0QyZDZfeG16UF9kWlhGYlBINFNqZUwwN0M0UWgwek5KdUJfY3FkTDFyaGQ3Mko2bmZXMkd1YzlDdGRLWkN5VEtBSmI5VzBhWHFSV2U3R2tHSEpqaXFZck9ha2dpaFdrMTJiam91VDhENnNSd3V3Ynk3M2kxMXg2Z0JZRzItcG14Yy1fRHRQVldjMjVubkNmTEJuNnFGcjBQQTY4TjhFQV83RDh5YVNIaXRMU212b3FqZTJiOUloVGNQTy1FdlhEZ0gxdnJ4X3ZvUQ?oc=5",
    "time": "2026-12-04T12:22:21+00:00",
-   "cat": "শীর্ষ",
+   "cat": "ব্যবসা",
    "lang": "en"
   },
   {
@@ -450,28 +714,20 @@
    "lang": "bn"
   },
   {
-   "title": "বড় আপডেট! আগামী রবিবার টানা ছ'ঘণ্টা বন্ধ থাকবে বিদ্যাসাগর সেতু, কোন পথে চলবে গাড়ি? জেনে নিন ট্রাফিক নির্দেশিকা",
-   "source": "Aajkaal",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOblo4WDg0TDY4ZGhXS3RsbW1YN1pHbVpoemJFT1BQeWpvQzQwSkFsYkQ3Wjg2VHNuVnNERVFtWFN1LTB6eDNRVGxIVG1qM1ByTHFydVJMcWdrUklfdnF4dkVCcUJrOTN4UjlYeGRoU29ad3hvWU93eG9pbWZHWllRSlROZUY2RGtSOGVOV3daTndUMW5ETUVSaWZCRHlJcno5aWlud3VoZXFIbzNGQzVaZDFOMk1CU3VZZnAyZTZBVTNrUWhoU29sRVhMQy1BcEk5UHI4SmpzRHEyLXpmY2c?oc=5",
-   "time": "2026-12-04T12:03:00+00:00",
-   "cat": "শীর্ষ",
+   "title": "এক মাসে দুইজনের পদত্যাগ, কলকাতা ট্রাইব্যুনাল ছাড়লেন ৪ বিচারপতি",
+   "source": "SAMAKAL",
+   "link": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxOa2FUQ2dIYWdrbE5weDhNUDhBcm5CZmZucXd5ZFRHTFpidUc4dFI3UUl6WUhnSFRMLU1hRGhZSXJ0NWlLdEhDbXJyTlhScXZjcktxR1pHSkNTVWJDeUpiMWFjZkMwa0dvdFJZM3RUdXFqTkx3dHB1TFpaMEZtRUVKZExUbnVWUmZlTlR0enpBQ3dvYXRlSmJqQXdoTmpzUzJlMVlQeExOYU50b0Zyck9RVmUweU0xYVNrdkMxYnVYTWJ6dHpfSS1RdUpzMFBGRUphVWxBUFFkaVZ1UTlnRkJjTk55R1k1NlBOM25aUXZiYzlMeGFWZ0tWSFZhTm1RXzN3cl9kSXROcFFpLXlDN1JpS1lPMHBJSnJhUldfMnNreXpTNVdBeHNqUF9taVhObDI4RDd6VkZ4bjV0LUZkN0FRdlB3b0dXUS1aXy1xLUF3ZXNoUUtYalFxdVhiT2oyTGNCdmVqb3FUUWhVTTZmRlQzVXlKUEhMcVktMl9UckJrR19CZHNkYXlJRXhvcnJBX3ZETmVVNjNQaEpZSVJxVWpqVU52NzZnRXBxaE12UHUxU0J4MkZzZm5ETDJyMjFWOEFUTmd4VHBUS0tRc0Y0UnBTeTZJZURFeDRBUlc5YkVtV0EyUDlGTTBTdnUteVZVWmpSd25wcnBlRGZVX19yWjdnWXNOWE9QWWRSRzNodWFvOW4wX3J0T0FoZXltRTE2S25xUmI4LU9LdFA0NkxjdmxEQTNtZEtOSVNvNU1lSHBrNXB3SHptYUYtdmZobnRNLU1USVd0eDlCajZob3pjdW1kdkFRSjhIdmNmTndVUFZrV2JaM0k1MjNVYWxjZi1WZF85QU5JMXZOd2FfWVp4YlVRQnJ4ZGpEU19PdDctRFNxNEVGWUlsekRndXVvVFNabk9LcWZRdDU2MWhzM045WEduUWhERXdyQks3d1NuVDZoSWdmM1N6RE40T0tnbWR3VFdUTTJzdC1XU0d1Y1RrZ3JR?oc=5",
+   "time": "2026-12-04T12:03:43+00:00",
+   "cat": "সংস্কৃতি",
    "lang": "bn"
   },
   {
-   "title": "Patanjali Vanaspati Unsafe in Kolkata, FSSAI Bans Batch",
-   "source": "Rediff MoneyWiz",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHZ4MWpidjNROG83QjBXQ2hIZXJIdHJETzU2dTZVMTdIODE1bWszSlgzc2pXVzU5a21ONDY1eG9QLXJ1TWg5MkhNSTlIeEhvZUFkNjdEVmFnU3g5TTlWUmI3YTdoZTNtODR0YlJHOHAzRnNtalJkczVDeXZGNXpSMXYwWHVpY04xay1qUkRKb25FS240UUhlYXlVd1I1LVhkemtpeXBkdVFnZ9IBrwFBVV95cUxQQng2NklhZllteXZjSTZaSTNzVzFNeWFGVHFLaU5DUTN0aFA5OWpVZUFZN21nd21WdTVmdlNmUUhnRzhSMjNsMFhXdTdxeThiZklyNkJCMjF3NmR4NHNYUFVuRVAtTEVHeGtZSjRXMDZURmcyV1A3c0ZDT2ZBWlZQeVNVS1V6OUNFOG95NDJiZzRlbzl1NWZtRzJxUkI5TlRpVlpmNWtSOEdZQTJDYTk4?oc=5",
-   "time": "2026-12-04T11:58:05+00:00",
-   "cat": "শীর্ষ",
+   "title": "Mamata apologises after Delimitation Bill passes: Says Bengal voted for TMC, but 20 MPs betrayed their trust",
+   "source": "Bhaskar English",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaHhXSzVreXJHeGljMGxEZG1ENXpCWUtGTDVWendLNFJOdFVOMk1vdnNCQWFyZy0yc1N1VWpaYkxSYVlDMDAxbGRXVUtlZm5qbzlMbGw0czg3T3ZiNXE4bEYtSi1YRVRWZ1ByMDZaM2p5ZmkyNjJsMV9oOERBVDdUUlYtekJDeXBlYndNVWpxX2Fobkh4Z2h4c2VkblRyWUpUNnFwODB6NVVfMnludmxqSUxXOVRRTGJhNXk4RDFSYjlud0V50gHEAUFVX3lxTE5oeFdLNWt5ckd4aWMwbERkbUQ1ekJZS0ZMNVZ6d0s0Uk50VU4yTW92c0JBYXJnLTJzU3VValpiTFJhWUMwMDFsZFdVS2VmbmpvOUxsbDRzODdPdmI1cThsRi1KLVhFVFZnUHIwNlozanlmaTI2MmwxX2g4REFUN1RSVi16QkN5cGVid01VanFfYWhuSHhnaHhzZWRuVHJZSlQ2cXA4MHo1VV8yeW52bGpJTFc5VFFMYmE1eThEMVJiOW53RXk?oc=5",
+   "time": "2026-12-04T11:37:51+00:00",
+   "cat": "আবহাওয়া",
    "lang": "en"
-  },
-  {
-   "title": "Suvendu Adhikari on Madan Mitra: 'যাঁদের জন্য এত করেছেন...', মদনের শেষযাত্রায় নেই মমতা শিবিরের কেউ, নাম না করে প্রশ্ন শুভেন্দুর",
-   "source": "News18 Bengali",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUzh3T1BlT09YSE1pd3VydURaVW5oX0RrVFhoM3VyejlZUEQ3M3d2ZXlqRlUtMHVKdTZxTmQ3N0QzSzhjb2huUmt0Mk9rUTU4UUtodFdMc0U4ekVSYVNjbEJIVzVtdmtibC11UUJGRG1EWjlCaFpKdlhocmd3Qm9aRGNHR3JOVGhHNEFtR19qMVJ6NGZrT2Q5aGp2MzJ5cjBXb1F1Z0VfNzlzQUJZVDNnNGpwUHdaT1VJSkN6Q2FEbHBrS2l1SDdQMmpNRVpQdw?oc=5",
-   "time": "2026-12-04T11:58:00+00:00",
-   "cat": "শীর্ষ",
-   "lang": "bn"
   },
   {
    "title": "কলকাতায় প্রথম মেসি ম্যাচের কারিগর, 'ম্যান ম্যানেজমেন্টে' দক্ষ মদনের প্রয়াণে মিত্রহীন ময়দান",
@@ -480,6 +736,22 @@
    "time": "2026-12-04T11:37:35+00:00",
    "cat": "শীর্ষ",
    "lang": "bn"
+  },
+  {
+   "title": "Kolkata's hotel moment: Why national capital is finally heading east",
+   "source": "ETHospitalityWorld",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdDd6am5iVTdaaWg3cmFsWTBicXlhQ19OLWlwanJ0bDJWdmE0RlBaMG5yLTNGYm5HX0hOclduSmQ0SG5MWHllcTZ2SWVmMGVCRDY4MThveXJVUHlXSnJkc3ZtNXphUnI5UTB0bmJyMFI0RmxSc2dSYkJIeXA4MThmaG5VVEFIRDdaWkdjU1FBNXFZU2p5eVdQY1F2bTJncGdCMnhNeWlTZkQ3Ml9rMW1PUXFwNldKQ1VaQ1BPcjdOdzdfS1dwWGhCeEpoN3hYc094Nkw0YWhXc2xxY2NJSkHSAeMBQVVfeXFMTkNkTnoxY25fUS1nZGpYUUZldzVvdVdtbVMyUnhJYzNrWVJ1X1pqLXJYZklaRGpKdWN3N2ZCSnh4Mi1Wb2w1RHRkLVhrVWstXzZWTkptbXBzdVRLb2NSVjI0V3VUMVZKZmwxaWIyWng4SnF0aXFkb0pJZ2paVjlPUnBPT0U1WGlpTmc2dTJqcEtOSGNBVzdGMTlMd0duOWdwUW5YSXVlUzhvWHFRYnB5a01CNzdmclMzdVdCakswc3pCbHFZenYtY2VaMmphRnJBbS0zZFFuQWJfWURNb0wwd2JaRGM?oc=5",
+   "time": "2026-12-04T11:37:11+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
+   "title": "Lift crashes down after blast, bodies in scattered state, was gas the only cause of blast?",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTZJdWdTQmxHeldzVWRIcVlyb2JaRlVNMzhUNWVfVmFQRmdUa1NjSXlkcnhURWt1NVZpQVNOU2ZycGdUeGJyaVdDbE12Y2pGV0ZhTDNpemlHZ1gwMl9DU1ZDcE1oeWhNRVB5MWYtLTFwaFRTTFh2anA1QVVLc0I3QnJpcWZBSGVBanNxUTVyVUZZNFlLQzNTUFBtajJWSFhqTGpyd091Z2F5Z1Iwa09BdDI1WjdzTFJpSGRNWnRRbS01R0Exd3pfV2tSZXhLZVBRcUJQQXZiYndsV1U?oc=5",
+   "time": "2026-12-04T11:13:16+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
   },
   {
    "title": "Exclusive: রাজনীতির ঊর্ধ্বে মানুষ মদন মিত্র, রামকমলের স্মৃতিতে এক বর্ণময় অধ্যায়",
@@ -506,12 +778,28 @@
    "lang": "en"
   },
   {
+   "title": "Blast in Guruvayur flat; Dead identified as siblings from Kozhikode, relative critically injured",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMW4yODN3NkdIYV92d3h3azN3N3M5VWlrMWl3X0g0V3RIQmlPMFQ2ZGl5cW9NVC1LalNkcUkySEJBcWVVWE5zQ2ZYLTJlUmMtU3JKM0VCQkNoTk1id1ktY0xFUU8tdFNTeFhhZXRQMzBRSXNla0cxR0ZnVVlqNU5KOWp6NHdaejRWcC1iUS1EUHFUTEh2ZmJicWxoWHhBSFI4dnRNUXlGenVvNlVXY3V4b3VjdkNxbmJGQVpwVTBycDMtb2xMRjlGQUhVSFZEQl9qLUdUZ19TQ3I2Z21hODNB?oc=5",
+   "time": "2026-12-04T10:46:42+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
+  },
+  {
    "title": "Suvendu pitches easier access to subsidised loans for youth",
    "source": "The Statesman",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXA1UnJqWm1RSm1vYnZMSnNkcXdEWnBnem5ZOEJmTFZsbTFaOG9nMWgyUm10M3pIZkUwZXJ6ZHV5ZnluLVZtNUxDN3VkTjRCT2NtM1QtZ3AyTmVqZzRoRmtVbkw1RU5DMFpJMmtwYXprWTNIaTQ1bnd5VWJlaUFBbmNfNFRaX0Rycl9SM0dLa3o2NGpoSmZiNi1zY0gwN3hhdkRPY1VPdHBXbWwzYVNHX3J1SWQ3TmV6U3Vn0gHAAUFVX3lxTE9nUHZqWExoYTZDZWZCQVFCRUdRMjhoaHVrdl9TZDZIaC1mM1JyNWNHZGhWbmpSaWRGSnV2NGgxZFo3c0JleEp4Yk9LdUdhU253Mm4yd0lHWjFZR09pd256ZDU1X0ttUm1Ja3h5aDFtNkVFN29fblR1QWE4Qmk1T04xc2s4UGtwU2N2TGxKNU5xbmNvYnFBdlNKQUVPRVhUOUNnQW1Xa0lnTlRYS0gzTzNLREJJYTB4dTRyVEZQMXpENA?oc=5",
    "time": "2026-12-04T10:39:00+00:00",
    "cat": "ব্যবসা",
    "lang": "en"
+  },
+  {
+   "title": "কলকাতায় শুরু হচ্ছে ১৪তম ‘স্বর সম্রাট ফেস্টিভ্যাল’, জেনে নিন তিন দিনের মেগা লাইন-আপ",
+   "source": "BiswaBangla Sangbad",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVNuRG1obDU2eWxRREF3Y3BmaWg1SFd3Zmt2VHpieG9KVzg2QXhhQXR4Q0Z4cGRtcERDS3hjb1pHbm9zazVEcGh4N2JhWEpMVmlJQnhuZEIzN05VczdWSWM0TUd1UWRJcTJHWDFEMEJNR0duWGFwaTAwa0RNM3hoVm5wMXRjeG4zQ2h3U3g4T2dUeWsxRHBjblB2N1pDXzdxSEFRQ0VPbHBDZFJZTHpic1dwTG54LXgwTE83Ym53TlAwci1VekgtVQ?oc=5",
+   "time": "2026-12-04T10:21:25+00:00",
+   "cat": "শীর্ষ",
+   "lang": "bn"
   },
   {
    "title": "পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারীকে হত্যার হুমকি",
@@ -526,8 +814,16 @@
    "source": "nilkantho.in",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRaXc2Uy1wTEt0S29NclJtdXRtUkRndDdhS0ZtTlo5VlZHRUZhM3lBdzhjRkRTLTdlblRUQXVCQlViXzNaSTFUTm1GOEZ6RHE00gFWQVVfeXFMT0VyYTFacFhfUklFcFFSOWU5dzZFX0JVZDI2WUotcUNqTy0zQjJoZDNycE9lbHgwc0k4bjFJbC05aW9YcDZuWGRXT1N5WlRkNjdFTGhUN1E?oc=5",
    "time": "2026-12-04T10:14:08+00:00",
-   "cat": "আবহাওয়া",
+   "cat": "ব্যবসা",
    "lang": "bn"
+  },
+  {
+   "title": "RBI Rate Hike: Bengal Realtors Warn of Housing Affordability Hit",
+   "source": "Rediff MoneyWiz",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVG0yS0NRNWhRYTdyZU1oUWRIZkFRQnVSUl9lTlNzWVZGeG95OGlUN0lUbXpGLVVpOE03RHFzamF0TzMtenVNUzZ3QnJ6NFFmTXJvWnV6ZUVpcTVyYWFwTEVWa3FqUndUQV85VE13aWExVDQ0bWtpRmJUTk9jZ09JNTgzTHVXemRLTmI2NWFpckR2WHcyQkJBRllJUlVvSmdWa0IyemFNdThPbGlEZ1hKVDJsMmdQOEZZRWFV0gG7AUFVX3lxTE1UbTJLQ1E1aFFhN3JlTWhRZEhmQVFCdVJSX2VOU3NZVkZ4b3k4aVQ3SVRtekYtVWk4TTdEcXNqYXRPMy16dU1TNndCcno0UWZNcm9adXplRWlxNXJhYXBMRVZrcWpSd1RBXzlUTXdpYTFUNDRta2lGYlROT2NnT0k1ODNMdVd6ZEtOYjY1YWlyRHZYdzJCQkFGWUlSVW9KZ1ZrQjJ6YU11OE9saURnWEpUMmwyZ1A4RllFYVU?oc=5",
+   "time": "2026-12-04T10:03:36+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
   },
   {
    "title": "Agnimita Paul: পার্ক সার্কাসে আচমকা পরিদর্শনে অগ্নিমিত্রা, প্রকাশ্যে প্রস্রাব করায় গুনতে হল জরিমানা!",
@@ -536,14 +832,6 @@
    "time": "2026-12-04T10:01:35+00:00",
    "cat": "শহর",
    "lang": "bn"
-  },
-  {
-   "title": "RBI Rate Hike: Bengal Realtors Warn of Housing Affordability Hit",
-   "source": "Rediff MoneyWiz",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRDctUkNGaEgyRnJKWS1NM2VWTlQ0RElPd2tPelZmSEQ0SzBfdVJ3SmUwSHQ3VUkzSmhPYTZSa1FaYWtjblROb0tOVHlaNFE4Szcta0YzaUJtQTBNRGJDSzg0ZTlWMHFWWE5FREY0N1FBQWxzTzNPOHVZQmlOTWFPLXpLNDhfZGNzTGxQcF93RkNYeU1nZFkwUGQ3WmkwVXRZU0RjNGFIblROSVVaSktWQThVWXdWQdIBuwFBVV95cUxNVG0yS0NRNWhRYTdyZU1oUWRIZkFRQnVSUl9lTlNzWVZGeG95OGlUN0lUbXpGLVVpOE03RHFzamF0TzMtenVNUzZ3QnJ6NFFmTXJvWnV6ZUVpcTVyYWFwTEVWa3FqUndUQV85VE13aWExVDQ0bWtpRmJUTk9jZ09JNTgzTHVXemRLTmI2NWFpckR2WHcyQkJBRllJUlVvSmdWa0IyemFNdThPbGlEZ1hKVDJsMmdQOEZZRWFV?oc=5",
-   "time": "2026-12-04T09:56:56+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
   },
   {
    "title": "UK Business Delegation to Visit Kolkata to Strengthen Critical Minerals and Sustainable Mining Partnership with India",
@@ -578,14 +866,6 @@
    "lang": "bn"
   },
   {
-   "title": "TMC MLA Madan Mitra Passes Away In Kolkata, Hours After Celebrating 72nd Birthday",
-   "source": "Dynamite News",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnVpc2Vpb2N4UnpuWU0waUN2eTM0VEtFM1J5T2UxcS1aQlVtNGZlem1EQ1ZEdjVXT1JnRGY2VzVYNklTQmtfSmQyTTVvZHd3WEFyQ2E0YXZvcmNfUUFhS1U2bHk3a2I5c2ZBRW9TSWoxMW5DX2N1Y21wWEtNSEd1eXI0eGRKTGRZdmRhVGZyaFZCNXgzbXRhTVhZZ0RaNjRtTUpJSS1BaE9iWEJLVmhBcUVaY0JWeW1FaVHSAb8BQVVfeXFMTmRnNE5aY0FWQzE3RTlpRnlJb2ZkaTVxLXBZblliWVhzVmUwRTNXRU9xVTNxX3JYZjRTUTJmajU2STZ5NTAxM09lNUpzcld2VGtJcGRWemxqQk5QYm50bXdSa3RmNl9MTVRnbmhBZVl2RUlkMnZXV1lmVE9BdzN1bUZKRFlJU01ienNEWlBiTmhkeW9fOVgwVTV1X21ua2FvU2Q0d2ZEa1dvTjNMV21ZRzJ0TWJKU1VkNFJQMzJfUGs?oc=5",
-   "time": "2026-12-04T09:22:30+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
    "title": "শুভেন্দু অধিকারীকে হত্যার হুমকি",
    "source": "Jagonews24",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FdUdSdHZqN2REUW5SWlhVWWU5NUh0aWR3d1JXSzA5VUxOUmpOVnBpS1RGOTFoTHhsN192Y1RIYTd2M3dtZWROUERWNnZGLUJsYnV1d1FwdVh2cnpCSmx5Q2pVdw?oc=5",
@@ -602,6 +882,30 @@
    "lang": "en"
   },
   {
+   "title": "‘CPM-এর প্রাসঙ্গিকতা ফিরে পাওয়া বিপজ্জনক...’ বামেদের নিয়ে বিস্ফোরক স্বপন",
+   "source": "Calcutta Television Network",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1JBdTRHc04zYjJYU2hOY2JGYk1pQ2xiN0hENUFWSWlTdW5zaE5zSnB2X2xCbzJaS3BTR19maU5vcy16VlpiSlBRRVdVd2JTV3NhbjN4b1BaYXBSWFRvZ2V3bmVDWVg4ZnF3YlViTzdmelMwWUFzQnBwNjNrbXRQRjBXa1AxZw?oc=5",
+   "time": "2026-12-04T09:01:16+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
+   "title": "Veteran West Bengal Politician Madan Mitra Passes Away At Age 72",
+   "source": "Asianet Newsable",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT25yaXBjSTJSM1o1bXFoM2JnNHQwa1pBS296UG5nUF9uWEItekJsTENUcXJvTDJxWGdxU1ZNMFhKTE9OMERmQUF5NU8zRmRQQlRFaHU3U0pabl94SGI2dWtFU0Z4b1EtTlNvSjB2VVpYRDFiYkt2VjJJVVhweXRfcWtVY1lKUWdLako4TEtucE85N3dXNl9zakZub1NLWFhZSTlOeGxKc2xUdjVuMlFOZ3JtOVpWOXFNTk4tTFZpeEvSAcYBQVVfeXFMUEEtT1JrVUlyZVduMTB6eDlYd1EtM1I0QVIxd2NsMGlzMVpxT1VNenh2clNJNE01RUZzZ2xQaUJTUlVwM3RVUUh3cFh1SmNIeTFmWTlaVElpSGVCNlRnVUlFOW5qVEpqU09tOEFUaGRmOTZGT0N5Zkk0TlRrdy1peXIyN0JjelprZ0F0dlJpbEZ2RVBGMVVjbU15OVBKQk1FTm1ydGxJUEJYa1R6NnQ2Y1p4QlpIZ0E3LVRjaGx5eWhONUR1TW9B?oc=5",
+   "time": "2026-12-04T09:00:05+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
+  },
+  {
+   "title": "Oh, lovely! Madan Mitra, the Bengal politician who was always ready for his close-up",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxORDZaVjh4MEp3LTllLW92WG0xR2oxU1VnMnI3YnVrRElMQW02MUdDSEdlRXVaMWdvZVhSbGpVRjU3blJEejFoWVA4Y3ZpdDZ4ei1lamhVU25OOFk2d3ZxNzJfSmstQVZ5MzFPZGZwZVlhMF9RTlNXaXNOcWtiUktXTDlfeWt0MnVSR1RXendzUTJDdnhPRThUTThZLVdoSXZUS0ZjZGZfU25KV3lod3VlcERKRGV6ejR0c190WDVVeDBBMmluclFtT1JTM2xnN0JjYnduT2NlelZBVzRlMFB3c1VHN3Z5NU9SNjEzU3hlWmwySHFGSzNZZ0pBeXJmWjNubF9HbU16VW9KSm56eXVsRVZLUk56MS1ZU2NfZmdTWEN3V0d4QVhDRTFJYlN6S3YwUjNXSGk5dU9ZZ09QZlp3T2diY2FUT0xaOGJqV3BHZ2lBNm8wbG53X1U3bE02dUVfYlNvanFKUzRPcWxjNHJR0gHvAkFVX3lxTE5ENlpWOHgwSnctOWUtb3ZYbTFHajFTVWcycjdidWtESUxBbTYxR0NIR2VFdVoxZ29lWFJsalVGNTduUkR6MWhZUDhjdml0Nnh6LWVqaFVTbk44WTZ3dnE3Ml9Kay1BVnkzMU9kZnBlWWEwX1FOU1dpc05xa2JSS1dMOV95a3QydVJHVFd6d3NRMkN2eE9FOFRNOFktV2hJdlRLRmNkZl9TbkpXeWh3dWVwREpEZXp6NHRzX3RYNVV4MEEyaW5yUW1PUlMzbGc3QmNid25PY2V6VkFXNGUwUHdzVUc3dnk1T1I2MTNTeGVabDJIcUZLM1lnSkF5cmZaM25sX0dtTXpVb0pKbnp5dWxFVktSTnoxLVlTY19mZ1NYQ3dXR3hBWENFMUliU3pLdjBSM1dIaTl1T1lnT1BmWndPZ2JjYVRPTFo4YmpXcEdnaUE2bzBsbndfVTdsTTZ1RV9iU29qcUpTNE9xbGM0clE?oc=5",
+   "time": "2026-12-04T08:53:00+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
    "title": "'Colourful' Ex-Bengal Minister Madan Mitra Dies A Day After 72nd Birthday",
    "source": "ETV Bharat",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHlFTS00YmlBU0I3RjA3LXprNHFxOUw3YTdlbGVQNnh4U2FxMnZmM2ZIRlVEelRXZ3hSMEo2dUtQM2wweGdqU2FvTmp2VS1DaXN1dFV0T2xSdF9UUWFyNWVQdFBSYUVEbTc3QUNNRWZzMDNkdVYtQkxYYUNrSjRNaHVCN1piUV9CSFJhVEttcnVBbU84dHJLakZHaHhwRXdrN1E2MXVCSTFmb25NcmptdTF2TkYzUW9VU0VwMEFR0gHDAUFVX3lxTE9vNm1JMEh6NGRPckJMdVVRMFZBbTF1NllfOXBwaF8wUW10LVZiZ0Z6WTE3SkNSOHVadGlia3lIVldCRFR0OHBHbnJSeWJFelhNTTJ4eVNXRllMOWIwN0Raek5yOTBacFgxY043cHJBajFYSENrX2NVRDUxWF9ET1pXVG9HOXE1TVVpZmNRRTNzMkFmX2Q1VVVEZEdORm9FcEJCOXAwenZhOGd0N0xCNnJhMHB5YS00SkdMeWt2WXVxR2ZHUQ?oc=5",
@@ -612,9 +916,17 @@
   {
    "title": "India joins multinational UNESCO henna inscription, raising its intangible heritage tally to 17",
    "source": "The Tribune",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ29aQVo1SjdjaWFxS0VqRFpwMHR5dTdVNXR2YXk2Y1BxUk55dnhTSkVYckFSVmJJUWdaWmxESXVrVm81SC01c3hjb3BhTUJlNHpvV0pOVlJYeUFCeU1YNjdfdVZjYjZTQ1V0NktPUjllR2V0ZzlWWnVjTUpMal9TOE1OZFFBcDVhaEtSSHltY2tHb0szNHB1MDFIYzBqZVk3R2lmWXlHdFpLdDB4WUhRbHpvcGpVeUhaY2FaREJ2X1FtaGZWMWRfQXFnQVctYk9OQmJxR2IxV3ZhZ3dzTURj0gHUAUFVX3lxTE5aRkh0azJBODN3WXFNMjRtTVhLekVESGRLc3FCcHFlMEVxOTFGYS1rVmRYMEZ5YVZ4WkRza1pVeXJQY1hFNmFYYVFER3dPcHhiUUFTdllfYjlRcDdweTdrSjZmc0ZQLV9mR3RFVmNrWVctRVJveFd5QTlJZFczUWU5MTJ2b2JweGhRdVpaUXZHY3E4OEttNnFRcVM1dEJaYlJKU2tRV3ZFWVV4SVVuRklCMjA5TVhqOHlYNFZzSEdORGRYaHNFbEhTdFlrZi13VzB0MGhF?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWkZIdGsyQTgzd1lxTTI0bU1YS3pFREhkS3NxQnBxZTBFcTkxRmEta1ZkWDBGeWFWeFpEc2taVXlyUGNYRTZhWGFRREd3T3B4YlFBU3ZZX2I5UXA3cHk3a0o2ZnNGUC1fZkd0RVZja1lXLUVSb3hXeUE5SWRXM1FlOTEydm9icHhoUXVaWlF2R2NxODhLbTZxUXFTNXRCWmJSSlNrUVd2RVlVeElVbkZJQjIwOU1Yajh5WDRWc0hHTkRkWGhzRWxIU3RZa2Ytd1cwdDBoRdIB1AFBVV95cUxOWkZIdGsyQTgzd1lxTTI0bU1YS3pFREhkS3NxQnBxZTBFcTkxRmEta1ZkWDBGeWFWeFpEc2taVXlyUGNYRTZhWGFRREd3T3B4YlFBU3ZZX2I5UXA3cHk3a0o2ZnNGUC1fZkd0RVZja1lXLUVSb3hXeUE5SWRXM1FlOTEydm9icHhoUXVaWlF2R2NxODhLbTZxUXFTNXRCWmJSSlNrUVd2RVlVeElVbkZJQjIwOU1Yajh5WDRWc0hHTkRkWGhzRWxIU3RZa2Ytd1cwdDBoRQ?oc=5",
    "time": "2026-12-04T08:17:14+00:00",
    "cat": "সংস্কৃতি",
+   "lang": "en"
+  },
+  {
+   "title": "Who Was Madan Mitra? A Look at His Political Career, Saradha Case, Controversies, Personal Life and More",
+   "source": "Asianet Newsable",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNnY3YnNzcVZ1Z1JVSUNaTlAyaEVEdFg1QzhENWNHYWFLQzd3WDJUZ2VzVGhXVWZrQ0N2UnNYOXlhQ0hsaFFfSUJTVjcwM3hndEY5SWJ3Zm5rSUVQWXdpYVRjdHVPU3BncnZ6cDdzMmVxZWV4b0hGLVU1dTNORUdWeWlDMmJ6MWdGSTNqSDFPLW9WU2Q3ZEJLV3FOdkw0VkpobmlNNlQtbFRzZTZtcWxIbTM2NHM4Mll5d1A2Mk9RYUlhUjF3N2xjTzE5OGQxT2tvemsyVlliYVQtQ29HbE53Z0FWU3o2SUZqZVVuZHZtYUjSAfYBQVVfeXFMTkZPc3VzRTFmUjJCdE01d1dHT3A4ZnBxTHNSS0JxTzJCZVdtX3FkZkpKYmZidF9pR3pFa2JUOExxUk95TlBVRk1jLUM1emtnTW9hZHRrV0ltUFUzbWpkVUo1M0oxVGFjZVZPR0Ffb2dlcXV4X0t0YnJyTFpqcjlncl9URTM1SE56MUdqZ2NoN3JMb2lBdXdtWEh3bkNlVmk2YnptZkNfOGk0NFBXVk5HX251OTFBMGJ1d25QVFpxamI1TGZCS3FfSHcwaGVYdk5sVFlwTzg2UHY5WkJ3X2FDUDJ0SWd5dm5vZTBSYmRLbE5Cdmdlb0NB?oc=5",
+   "time": "2026-12-04T08:16:57+00:00",
+   "cat": "আবহাওয়া",
    "lang": "en"
   },
   {
@@ -626,7 +938,7 @@
    "lang": "en"
   },
   {
-   "title": "Zee 24 Ghanta. . ট্রাইসাইকেল চালিয়ে হাইকোর্টে বিশেষভাবে সক্ষম যুবক! পেনশনের দাবিতে লড়াই! | Zee 24 Ghanta\n\n#CalcuttaHighCourt #Ghatal #Medinipur #KolkataNews #Zee24Ghanta",
+   "title": "Zee 24 Ghanta. . ট্রাইসাইকেল চালিয়ে হাইকোর্টে বিশেষভাবে সক্ষম যুবক! পেনশনের দাবিতে লড়াই! | Zee 24 Ghanta #CalcuttaHighCourt #Ghatal #Medinipur #KolkataNews #Zee24Ghanta",
    "source": "Facebook",
    "link": "https://news.google.com/rss/articles/CBMi-gZBVV95cUxQN3ppTzZzT2hUMzFiU1lBckRNa1JFeHZVM1BDdTM0VGpPRlVrNTEtYTRZdDdtbVVrcUFKSnQwUGdoV2tpcENKWTJPR0FFUzdJc1BQLWRGX3hhR0FEeEhwVUpGQ3VtMXY1Z1hpTEdET08zZzBxRHExTDRBNi1zRlVxenJuR01jWk81bUNPQ2ozdlBBVS1WeFp5X1FVMVluc2xqR0VjZElmbmZ4YlcxQnFkTkdRZl9IeEt5UGw0UHRER0tFaWVWZndxVFVmQkVBTmp0dmRvanBvTFdhbktvYWc0alM1M3BtWnhMVGRtWDhUeENvVTVYb2ZSWGUwZW1jS0lYOUwxbnRxS2wzUTRfNGt4WkIwYXVMUmhaWkFvQl9ndXVTb1k4V0Z2M3h0S0dPcnU3V0JIbjA2MnB6RU1fV1F0NC1NbzRQNmh5cWJNb3pFVUVwTFBPdTBiN19TQkNlbFl4d3BxOHJ6aHFqOXpYcVM2MFNtT3NlUmxIdVBUQ1dUeW85QUN4MHloRzdxMXkzLTRtdWFOS3lfNlhERGI3eElIVWRxTFZtNXJ3elhxWVJDQXVBbUhXbDh6Sjg1RlhRaWxPM09qLXhJUTlQVHZUTGJIc3RiVm02eEl3bFZxSk4zaVJpMHZ3UmtFZGtDb3pVUF9VaVg1TkJxVjdnSlZGZ0YyUjNqNF9QVzlpVlhscVdmVDJDZl9HWW9ZcmhhaTBjQWRxSEMzcE1wZnNTcWk2cE9ON1pBUFQ5N3VNRkc2cm95V2g4cEUwUmJOMTQzYXNseXFwN0tQTHJNUFlXcXBYZ0VzRFF2a2QwN0w4TDJKQ1oxWl8zanp4VlhVQzhJZ191TGd0NF9JUTZtcTBoVTZ1cE12eFpEZEYzMWVBcHpNZHNqTXdxTlRMall0Y2Fqd19zRWtxRlpUUTAtYnFjNXBlRzlGbzRoQU51eWZLaktPVGN4YmIyTHBmVWc3aVJhSVIxUkRlOTNrd0tQX0lscUV0M21GNHBvSXVLS0RYdEZ3eVRnMlktV1Vxa2xab2dhS1RtRHNHMXlIb1BMSU5NWXBWZHMyRldOOUk4NnZva1paRklyYWsyV1MwdWJJc2ZtOFA1R2ZnTUx6TldiYlZWQVRxQ29vaVF5QnBqSmpjYV90OHFBYzFoYUVpY3VtZDl5d3ZHMVFCcUZsRG5fRGdHdw?oc=5",
    "time": "2026-12-04T08:08:41+00:00",
@@ -642,19 +954,19 @@
    "lang": "en"
   },
   {
-   "title": "Madan Mitra, ex-Bengal minister, dies hours after 72nd birthday celebration",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRGVjVlpzVlJ5ZDUzZDNONUVkQ1ZGQ19qZ1dCeGQyVzg4Ujk4Q1ZjdGVWRjR5UXlxSzVtUkdVc1JWQ2NKRnRiOTNHSGRVNWFTeVNOUnh0XzQ1LTFmTTNSa1Bnanhab25rY0xxTGV5V0hwdEZVS3ZqcVdrZEhQUXJpdkpTVnNZTXctY2dKMGp1MUN1bzItZERnLUV5LXdhbWlTTW42eTlYYTFXVlAzVGdZZE5jOFViQnQ2M0JZZ19MZmFoVFJieC1vRkJrOGgzbnQ3ejBXVURkamtTcVXSAeIBQVVfeXFMTXhiSGhzblNjZjNMUUFuaG9jUnNoNzJPWUs1OUl0cjdIalk1ZmVKTjFHQ29uUnF5QmhFTjhDdElrNThCSTlRYlE1YXpFUF9meENYUVJtZG92MU1YZThjeHpUNXVkZmozNTh6YXRaYkw0QlJkUUVsTFZ6a3VaYXVaRTEtNkstVG5VcmFucnFxWXVGMzIxMlpFdW8zTXVSSklJUUhYc2lfSUFwTUdCMzN4RkQySHA2RE5LNDJxcWMzd1lWeWlqMnlaWmlHVXlHa0RnLWY5TFlrWk10c3YtdnVmMFI5UQ?oc=5",
-   "time": "2026-12-04T07:59:14+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
-  },
-  {
    "title": "ছুটিতে কাটছাঁট! পুজো থেকে কালীপুজো, প্রকাশিত বছরভর ছুটির তালিকা",
    "source": "Kolkata24x7",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWxodWJ2SEhrcXFsRnNvV2NBQ21ydHpZT3VoVmxGeVVQVFp2LWVIby1GX3BIZTJ4Nnh3TmxzSFJGRnZLRldMbm9IU3NqVWI3MXhhd25QbHFVSGZySDdhNzJZUTRsZkszbk1nRG5YT3dIVmJ0V3FPaVh5Mzc5WFdvZUVn?oc=5",
    "time": "2026-12-04T07:59:00+00:00",
    "cat": "সংস্কৃতি",
+   "lang": "bn"
+  },
+  {
+   "title": "ডিজিটাল শিক্ষায় ভাঙছে সময়-দূরত্বের বাধা, কলকাতার সম্মেলনে কী বললেন মন্ত্রী জগন্নাথ?",
+   "source": "Calcutta Television Network",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT2R0c2lCMDRkNU1YRzB6NFJhSVlodHRvR1Z0czJ5MFB6N2ZhZXctdzNrSkxlU25NTFppXzBKejhlM2c3REZxZnd2Vks1UFRCWTN1cWhxWTlxazBCdlRfV0QyZGRxYnN0NDh6cElwSV9ZM3M3SWpWNHRxMVpuVnlvWjZoaklSbDlkY1NrMnlGSVdaMDAwcUE2RVVEZnNqczJfb3JLT1NqNkVTb2lnN1pTZVZtNTU0XzN2MHBTOU8wZHkyR3hvTWxlZlBFYXYwTHp4UFE3dGVjUWlieTF3cVFXcnhtMTNqUnV5c3V5MVB4TjlhWWJtQVpMU05R?oc=5",
+   "time": "2026-12-04T07:49:46+00:00",
+   "cat": "ব্যবসা",
    "lang": "bn"
   },
   {
@@ -674,12 +986,28 @@
    "lang": "en"
   },
   {
-   "title": "Cyclone Arnab 2026, IMD Tracker, Landfall, Latest Updates",
-   "source": "Vajiram & Ravi",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0b3NjanVQRTlnclFpLTZ4N2FkSHNQQkRLWGs5TVZIaTNudTJ0S2pRQjlBZm9OSnhkam5Rb1c3TFJmY09wWVRZdzJhTDl0Xy1tekNUejZDNWxBVmVTTjctRmUyQzFaQ1ZQM3c?oc=5",
-   "time": "2026-12-04T07:38:10+00:00",
+   "title": "Madan Mitra dies at 72 in Kolkata following cardiac arrest: Ex-West Bengal minister was admitted in a criti...",
+   "source": "Bhaskar English",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXA2clJVSDJwb1Zoc013Qi1ZZm1TSVBmb2xPSWJpYXhlVEtnc19DbFRTSmd2MGZ1R00wWmJwQkdzcU9WNVV2LTR5ejAzOTdKa0twZ21oZ0dCS2pCNGxmZFYtR095M1BzU0k2SmZEdU1YQlhSS3MwZ0dJY3NBS2d6UkZMV3kzX09VVkN2YU1FVVV3bkotYVNKZUpQbF9ZOXRPSEVDemZPMjJmYWpSdGdDYk9TNEZOTFJYUHpDRNIBvAFBVV95cUxOSXA2clJVSDJwb1Zoc013Qi1ZZm1TSVBmb2xPSWJpYXhlVEtnc19DbFRTSmd2MGZ1R00wWmJwQkdzcU9WNVV2LTR5ejAzOTdKa0twZ21oZ0dCS2pCNGxmZFYtR095M1BzU0k2SmZEdU1YQlhSS3MwZ0dJY3NBS2d6UkZMV3kzX09VVkN2YU1FVVV3bkotYVNKZUpQbF9ZOXRPSEVDemZPMjJmYWpSdGdDYk9TNEZOTFJYUHpDRA?oc=5",
+   "time": "2026-12-04T07:43:13+00:00",
    "cat": "আবহাওয়া",
    "lang": "en"
+  },
+  {
+   "title": "Two killed, three injured in major blast at flat in Guruvayur",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVg1S0tmVzlDZ1JjSnVna0xMQTdhVmNiMVZSUDhSR2FwMzVOR0hHTXF1eGFtRHJkNGZacGlTaW9oTWs2ZF84YUdXZW5UUUpuNXQtcXczNFdkdUl3eUp3U1c3dUdEdC0yRV81QzJBaWZUU2tDQjg4ajNoOUstLVJsM0lkNk1XX0cxaFRvRWJUdmpMbjdiQk4xaTd2X0RHSjNTS0ZIa1pqZS1vVFNtdVZtbF93?oc=5",
+   "time": "2026-12-04T07:42:38+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
+  },
+  {
+   "title": "প্রয়াত মদন মিত্র! রাতে কেক কেটে জন্মদিন পালনের পর হঠাৎ অসুস্থ সকালে, হাসপাতালে নিয়ে গিয়েও বাঁচানো গেল না",
+   "source": "Anandabazar Patrika",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXczRVlHZktCX0lJc3NOQzB4TUotT1FWWjFvc2RpUjJFb2tGcTFjRlVLY09WS0hxVVZZZmtzM0g2RFBrU054THk2T2otQ2xJUUhIZG5ibXotb0RfMngzcERNMkJ4aGtsQkpSTGl1MDZtT1V6SWE2bFVMMkxrNW9hZVRlcC15VklvX09Ra2EtLUxZOUxrM1NOeGJvRENIbGo2X3FhRzJuNGxPdWhlZ3BLa3JOakRwUzjSAbwBQVVfeXFMTnRjcWZZODNCamlpYzJ0ME1JRHI4T0pfTjhGY0k2RWtvZFk1NFpScEFrZXhLY2VHQllIMURtc09IM2tCQzJVeTU2RlM1UWdkd3pueDBEQ0V4d1I5UVRoR3NIVHdlN3lxWUNwc09uWkRyd0puN2hwMGJheTZBb0diZ0hlUDYzNS1vUjRQS2g2VkNUcjJNVXpzQWJjQmVSZ3AwLVpLazNVN0ltSWV4Q3Bpbl8zVlhTT2RPVmZoc3c?oc=5",
+   "time": "2026-12-04T07:38:18+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
   },
   {
    "title": "RBI hikes repo rate by 50 basis points to 6%, flags entrenched inflation",
@@ -706,6 +1034,22 @@
    "lang": "bn"
   },
   {
+   "title": "Lodha Developers raises ₹350 crore via private placement of secured NCDs",
+   "source": "ET Realty",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdFNNemswUnlFWHZEcjBVRWdNNTAwaGUzRkhxUHczR05SZDVxMWJ3bUhMcHE1TXluQnRCaEk1Njd3eElYVGJYdE9mT1RVY2g5NTNQTmI2eUlvZVEyZk5fX0lZdnZ2aW5aajA4MWFGOWxJRUl1eG5WVFlyNDJpeVRmVFZnMkhjLWp0UTRaYmtCNTFoREFCZ0NlUkc4c0w1RHQ0RjJzX2pITVRCVWJidHpMcC1lSi13Z1RvV1gxdzV1cnBnTENxcGFROTNudUhlOFRKVVY2OWFIdzJHYUlhV3F3dWFmckRvUWRlNFRPWjdTbVJINmFYLTlUdnEwZlo5VEx2TGpDNnJwSnVISW9jMlln0gHbAUFVX3lxTE95S2w5Z29WQWJSRkNxMHl3QmxWOXFRcW9nLURfWDRNaURmQTh0Wkd2NXVTb1VrOHBlbmQ3MWN1Vkt5c0hIVHZkb3R5NGhYMEJCWUNKQUlOdWlyWEl1SzZ4UUppR29uUDY0N0t1NVZCVkVSSUxfTHFReG81bnItN05GRXd6TGtvTEZFM3JYWm9nS0V3emE2bHNrZ1dleWNpUUEyQWhPNVJTdU1IQ0x5Rlo5NmxUdFlfSHppeVRNbklfcjBNbUZaWTJGTGN0Wk05TEZXay1PdWg2MFhlYw?oc=5",
+   "time": "2026-12-04T07:24:22+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
+   "title": "RBI MPC meeting decision on bonds, fintech companies: What Governor Sanjay Malhotra said in rate hike speech",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUmthOGhhWHhFUTBsUC1iVVg2X3AzcFhfUEhiRnRaRDRqN3dHRjlFUnpqWGlxNzNfVFZROHNNb0ZZdDd2eDM4bWhPMFFEclBkTnRLMzdBT2pUNFl1OHoyYndGRWhDelVYOEpoc0E0RnFNb1YtN0daM0R3dFZRbExOSkY1RllyTGQ1Mmh1TzlRTVZQMlN4UEZZVk5hcDR2eS1qUlJYMzk0RWd0dDFMTDE0OGdFanpaWllBbTNJSjYxRUlpajdzU1BKQmZPQjhqT1JiMU1TRWJjM2VRRHN6QzhYQW4yenJrbWdUQ1FsZVNxQ1l0WlRXRnY3SG5JdEk3bXRFdjhIX9IBhAJBVV95cUxQUmthOGhhWHhFUTBsUC1iVVg2X3AzcFhfUEhiRnRaRDRqN3dHRjlFUnpqWGlxNzNfVFZROHNNb0ZZdDd2eDM4bWhPMFFEclBkTnRLMzdBT2pUNFl1OHoyYndGRWhDelVYOEpoc0E0RnFNb1YtN0daM0R3dFZRbExOSkY1RllyTGQ1Mmh1TzlRTVZQMlN4UEZZVk5hcDR2eS1qUlJYMzk0RWd0dDFMTDE0OGdFanpaWllBbTNJSjYxRUlpajdzU1BKQmZPQjhqT1JiMU1TRWJjM2VRRHN6QzhYQW4yenJrbWdUQ1FsZVNxQ1l0WlRXRnY3SG5JdEk3bXRFdjhIXw?oc=5",
+   "time": "2026-12-04T07:21:52+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
    "title": "কলকাতায় পাঁচ দিনে প্রায় ৫ ডিগ্রি নামল পারদ, কী জানাল হাওয়া অফিস?",
    "source": "TheWall",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeXVxSTlXOFQ0cU1ScWVRT29yeURTVVhGc1o0ZHBMMnE5TEhaNFRYMjdwVzNycnktdnFheWJabThZdG9oVUNMVzdaWmYtN3BPQ1VjOXhsTl9NWm56MXA1c1JGTTJzTnI5Z2JiYjc3aXN6Vlg2anUtMldBMVFXQ0FiZHZxdklyNWxldlEtUHo2cXYxM0ZBREhKeHpxN21hU1pzN1lwNmJpOVFOZ0RSQzdVZlpaZE9rSklOZ2ZUQjJaTGY2LUJpd3hqaElLS01WRk1JZ1FKcnluTmU4QWFnMGk2SzlSS2labWhYWlQ3V1lYRWt4OU5UMGfSAfsBQVVfeXFMTkJPZ21LYVhUWEN3M1pzZVNia3loVzU3a21rQWFxamhjZmdmZHUzNk82ZHBZd0prSVlSWjZJZ3VObTI0bGJJYmc4T3JYQkRpM3dfM3J4OFFzNEszbUZPSkpQaW4yXzh3cjRjTXh5QW5UQm1DVWZyRGRubDQ0VzJWSTBMNjFjTm1RNU55aFF5MGY2UTI1NzRlamROc0lFY1RuV1gxT2FMOXlYNEdFTDRpQmZLcm1NTjYyaEJua1I0MjlycTBNM2NnVHJZaHNxbGtiX1RUTjdBVmhiZ2lUaC1Hc2JycTVYWkdTMDk1WjdRWmU4TkJXdk0zX3dBYUU?oc=5",
@@ -714,19 +1058,11 @@
    "lang": "bn"
   },
   {
-   "title": "কলকাতায় শুভেন্দুর বাড়িসহ কলকাতার একাধিক স্থানে বোমা হামলার হুমকি",
-   "source": "dbcnews.tv",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6dF9CeG1mdVVlbjNpU0ZwZ0FGNEJIOGFNSEk4NVUydDdCNGQzaDkzTHJQVm0zcTN1clJERDZKT0dYSXlhQVdGVDJB?oc=5",
-   "time": "2026-12-04T07:02:32+00:00",
-   "cat": "শহর",
-   "lang": "bn"
-  },
-  {
-   "title": "কেমন থাকবে আবহাওয়া? #shorts \n\n#WestBengalWeather #KolkataWeather #WinterForecast #WeatherUpdate #Zee24Ghanta",
+   "title": "Anandabazar Patrika. . এ যেন দেশ, বিদেশের শিল্পী ও শিল্পের মিলনক্ষেত্র #BengalBiennale #Biennale #Art #Kolkata [Bengal Biennale, Contemporary art]",
    "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUmllc1RvZUVpNEMwdzRkeExDMkoyYkx4TjlDVFNTV2lOdVJKcHF2MTVuX05UUGROekF3Qm9sOWhKOE9DZUhHbVpVdzctNDBLNGNxeWdHWEEzcEwwVXBNOTFMOG9DVjdtVjBIVm9OOXZ1RGViVzlzTjFTdEVpNTZxTllfUTM0SHU3OTFQNmNWVDB5Ni1FV082TVQ5TzBpcUZ1QnFuR2NNWW96UWxCUDVnV0hmaWM0V0FTUUYxREh1X0g1UjZWaUpGV1h5MmVVVjMyTDg3YmtLZk5QdVZWcU1wSXlFZUp2Y1lmR05xeGxiSFZWY3VMM1I4LTZtUWlqZ3lTVS1QeGlZeTFucnpZcFNvREtoVVpKcG5teHBmd3lzb2V6SE1HVEtFeVFwVTE4VW5WQ0VQUjk0RXpjaWUxX2tteVcwWTRXbDF2d3JMSDVZOThiY1RlSGJyRDFGTVgxVDVWcDEwU0FlU2FpZURldDd2M2xxTVBQYW9xVmtvNTlzTGZIM1o1?oc=5",
-   "time": "2026-12-04T07:00:03+00:00",
-   "cat": "আবহাওয়া",
+   "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxOaGY3VTZfcnZ0eGltdGZaZC1BUW96ZTlQZkVzd1dYTjFuZDV5NFRxQ1dTMmx5bjFtSzhkSGdZMEc5bHJnb3hLRUJFcFVTaEdQcHhSTlljbWZINHF4dnNkRjl6Rlc1UTJoVFFYcGQ2VlNnLUk5dThUN2lsTUpUc1dpQlY5UGNfOXFnT25GTmtVTHhZRWxhSlFNdnpUOHhiMm8zdE9Vb0xWVmpyLXdDeWZUSzQyU29fWnhRc3pYX3U3VEtPUmw2b3o2RVpBemRTREJoeldTSDRNU2VLTW1EWkR2WkFScXl1WV9jcUlHQ3lnbmk3dUlzZnQ4ZlZJYTJzT2IxaTFMU2pXQWVFbzZuTURjcktHR1FrQVN6ZjdNaHdwSWNuSHZfcDA1cUhFRktYdXlwWG5uMVdWbU53aDRlN245eGc5YzIzTzJaVE5ObXFFdXc5NEwyVnRLX09RTWFmZUhtaGZmdEFRZHlFWXpfRWVDcjd5aGlNLW1CSV9URWtEZk02aFhjQzBIeWtIbl9PdjBUdUtoVEozQVdFNFFrVlBEZlJoUXVZam51TEktWmU3YTZKVU40bkZ6YV9OSzh5dWtDbXNaT1BYRlFDbnIydEdEZk1BR0Vid0FKdjB3NDBYMFNsdS1vcU5TNEEzbGN0V2dXeTM1TnRyNUJ5LWM5eEY3dzJ5Q0FxT0Vyc0VyUVZqX2tlS2NNZXFxVkdFOEdnaFRCNHhNNzVFeU8yWThKZGZIYUliVmU1S2JzZDJxOG5VcGRvOW9wNm83THFuZW9uYkgtUE52dEhweXJETkFxTTVKaGNjRVNPanBhVWp0aEVLWUc5bDlpdDN6NHhBSjYtZk5XZnc?oc=5",
+   "time": "2026-12-04T06:54:49+00:00",
+   "cat": "ব্যবসা",
    "lang": "bn"
   },
   {
@@ -746,11 +1082,11 @@
    "lang": "bn"
   },
   {
-   "title": "Bengal factor behind BJP’s delimitation bill victory in Lok Sabha",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQZ3hVNkR4cFY1b2c1SEJhX1BuUk1maFFpSHJJdXJMSWF6ZXVkaFhIcnM0WHZkZzRDb1psVnR4dHVfSWpNaG5oN0QxU3MxTW8xR3Y5ZjVnQTJLRWZ2Y0tkbmtyWE1MbjAweXdwT3Q4aEtWSzVLUlJnWW9iT1QxWF9LRUdtcXZGcVZVQ3k3THNvbGZGcnhoZlVRdWZyMXZjcFhabWRsWWxtazBEVXNUTWY1UjdXOWp0eUNTZDBmSEMwMW01Tmp3bWlXNGg4dmN1OVBuWGNPYjMtaUYxdzhKR2NwamFLZDVqX3E1SHZhOVlPc0VMR28wVUJSUWM5QThndkdFVEFNUDd4VGhEQk5JcE9BdGFOOHV6eUhSNndXSHp1YnJ3QUNCZ1FObXpBdFktNWpDYWgzM1U1bHhubjF2WEpvWFBWR01LZmxHNkJ1dVNfSVgybGhoR1V1QnN0X1pURVF1MVE?oc=5",
-   "time": "2026-12-04T06:20:00+00:00",
-   "cat": "আবহাওয়া",
+   "title": "RBI sees healthy BoP surplus in FY27 as capital inflows outpace financing needs",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTThCcjE5NjYzMEZOSEdCNHB2WE93cG54bDU2bDdSUUJfR3hSTkFIekt4bW1fSlFHcXVjUEU5ei1pVVdhaWpaMXFBRmFQZDZHVHp6eTdDbVlnMzdVekZhc1ZPM0RrQjNtVGFvTTdrRXdOWWl2S0ZXYkU5S1ItZU9Udkp2cklEY1NBZWRzS3hBQTZ6S0JqM3VBTFR2N2JvdEMzbmpPZFdmV1NiSGoxeTNFdHhBTlVRUHMwWng2V0NlWVA1LWNxS01EN2RybnNETHg2dXliTE1fX0JVMl9ZZ2tLeE9ERUpRdTlaeXY2YTZ30gHzAUFVX3lxTE93QlpCV25RaXU1VEQ3TWctMEptSXNFcEFFdlAycUQ3VmlLVXY1RnlfWXlXVExEVWctVEszOVlzdnBaaE5Va3F3a3JlTmVLUnhkOEpVVzdUcWNTT2J4b0dWVWdWcEIxVThxc3FDRXJBcGxLUUVqdEZGdjFBLVl1c29Sc2s5bk4wdERDYVhzZUxxMHFjNkNmTTJkX2N3UG5vVTVCZmdYRWZodTNDdVFUaUpHS2tvMVNyMGNYOE1iLW8wYktmakdJVVhQUWF4MEdyRlQwNWpUai1pNHBYZmxrZlE5ZC1aazcyQ3FMUXFXODhuZ09HWQ?oc=5",
+   "time": "2026-12-04T06:16:50+00:00",
+   "cat": "ব্যবসা",
    "lang": "en"
   },
   {
@@ -763,7 +1099,7 @@
   },
   {
    "title": "Hooghly Gets Its Grandest Clubhouse As Alcove Realty Unveils Indraprastha At New Kolkata Sangam",
-   "source": "menafn",
+   "source": "Mena FN",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZV84MUExSnJaeVdTcTJBTHNyWVhxdEdsZnZxWGN5YnBLdXJ1c3otM001QVFwTFpaQm56UjRFS1R0ajJQZjEzT0d0RmY3ZmpnN2liRy13Nm9KOVl3TWdwZ3ZMbFNEV0hFVldWSXFlaUQ2b3VEY0pSQWM0azJ0c1owT2FBbmc5dGx0RHFDSG00SnBIM3AxeXVxaE9SV0RFbC1HLWpxLW5WM0VneGtrN1FqVFc4M2xRR1ZlMmpHZEhaWWluV0E?oc=5",
    "time": "2026-12-04T06:02:19+00:00",
    "cat": "শহর",
@@ -786,6 +1122,22 @@
    "lang": "bn"
   },
   {
+   "title": "KIFF 2026ৰ ৰাষ্ট্ৰীয় প্ৰতিযোগিতা শাখালৈ মঞ্জু বৰাৰ ৰূপতীৰ্থৰ যাত্ৰী",
+   "source": "ETV Bharat",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlZqeTZDUVprb1JWckthdy14cURLcTdhQmV5cWpUN1FoWGl6ZWlXVkRTSU1jTm5ZUk02cEpGVEJjTXpKV0R6Y05DQTNIT3RoYXlUXzlmY21nVEhLYklZVkh4aEYwZnh3R2daOHh1bUlpQU14Si1JZkg4NEhOUjF2aDBySEpTczJ6a3VNV212WmwzRHNzYmpZMG0tVm5yb2ZkRC1sRmZzV0pfRlczUjZkUHlzQWZacG1xcFRYWHlqd19kX3R3aEhWZDRneXYwXzBkd05VUXVR0gHbAUFVX3lxTE9rMG1jOG9kTkJSWmxNdkE5UGRuS3BwREZoX2I1YVZydDJJaHZIcHBKdjBjbXgxVF83OFJvX2YwTkIta3pZbFd0VTdFaUlRNC1Bc1o2enN3MHFoOTZJcVlMazFnblNsVkxLcXFnTmdrZ0kxdmdlYi1iZnRLZnVYN3d0WjY4d2hvV1FNTnhua2hLQllOeXYxWFVjcHI2WG03alNKblBrek4wLXZRYnpwRTAwdXVIdDNXdmFVYy01QlVPcDE1ZTdJNmFfOGlGaHNuX2JJQzhmaGNnUnNRUQ?oc=5",
+   "time": "2026-12-04T05:56:15+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
+   "title": "Odisha government allots flats to 509 slum-dwelling families in Bhubaneswar",
+   "source": "ET Realty",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc0RKNThkSWNXV1dCcVZaNmRmeU9XaHRmRkowRUgyakRFU2ZhNXp5dzhpR3ltbFhBSmZ4Z3h1QlFjZXlWQTk4bTh0dE9iMVE1QzhOOWI0UGthdTdVUzJoajJ2c2NXUkk1WF9JTHhRVzdvVnBjYkkxeVNYWGZNOHB6LXFvSjlIeExGNlRFRWFrZms2V01IZFVaQ1VKa3dUbUE2ZjJ6TFVHNzY4RS1XYk1BeXgyS04zY004czNSZFhvNW9FbE1JLXFaVE5QYWZ0Tmp0OVFWaG93cGx3UmNQRlhJ0gHkAUFVX3lxTE01U19pckFJOFNmTzZJVFlYdXpEbU11NndyTDZEWm5KRW9XSl96Mi1IVmszSXBVM2c5bzNQSUZJTkR4Um1QVzlHZ1BBV0JCekJ5QThrdTJfejBpZzhhQUpFN0VRSUc5MjNWMW1iUmRpcHZWeDA2ZGhYU18zVnBONDlIdDFpRWc2ejN5YjJZWEJSUW01NmFhZGo1dmx2YlVKenVtbGhseUd4enpoeE1xZ19QMG1XdnRfb1pjVWlrY3NUQXo3WFplNDQ1blVVeDdMNV96d0tvUkkzRDNWRTZCYlJpWHIxRQ?oc=5",
+   "time": "2026-12-04T05:46:45+00:00",
+   "cat": "ব্যবসা",
+   "lang": "en"
+  },
+  {
    "title": "জেলায় জেলায় শীতের দাপট! রেকর্ড পারদ পতনের মাঝে বৃষ্টির ভ্রুকুটি",
    "source": "BiswaBangla Sangbad",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHZaUmVXWl95N2dVUDMtb1BMNlRLeWRLcXFKTnpCd3RKUnlybVNkM0tIYktlY2pTY1lCWjlhSzNCWmE0bGMxWEdQUVhjODVHNlA4UVBCZF9aMEFoSHFQRW05ejJ3Q0N0VzFJX2F6RVdIdmRvQ0QxYWIwQ3lDVkZSWGQ5ZTJ1MHplbFlvY3g0TS1tb2diZ3c?oc=5",
@@ -799,6 +1151,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0b2pGWnlXUG5PVl9HVzJoUjZhREVXMGk4YmxKV3NXVVBlVkwxOHgyOV85NFhkNnBtZGpVNWg0MG5vdEdwQU9BYzRPT0xjNVBBN1lQYUYtQzloaGVPLWtGcnZlSEJJd9IBa0FVX3lxTE9zYjlRVHMySHpBRVV2RjhKdU9sTUJLRHREcE40RkUwaFVYNWltbTEtVWItMEFQdXNCcFRLUUc0VTdVWlBRVU51MXQ2UllWVHhVdzFhVEFISEdXSE1IdXNDVlZhMHprVFozTWdJ?oc=5",
    "time": "2026-12-04T05:39:34+00:00",
    "cat": "শহর",
+   "lang": "bn"
+  },
+  {
+   "title": "Gold Price Today: শুক্রবার কলকাতায় সোনার দামে বড় পরিবর্তন, ২২ ও ১৮ ক্যারেটের নতুন দর কত?",
+   "source": "ABP Ananda",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmV5TGViaVFsZjhDUEN1SlhJS2JRc0pWXzNNcjNPdWIyWHUxa2xoVm5tYzcwNk5tSGZMQWxGRnRGSkVtdl91cGVLYTJicExNNUxGYnc4eVUxSlpDekFXYmlkaFJaaGxpaXhHT0xOcVhsNGx5ZWt1RnVpcmo3VWNIakdwamt1V1d3YzBsSkYwbmluUl8zTFpuTXVHbmVJVDB2RzNFWHAzZndEbEJyT0lLbWFhbmHSAbQBQVVfeXFMTVpleUxlYmlRbGY4Q1BDdUpYSUtiUXNKVl8zTXIzT3ViMlh1MWtsaFZubWM3MDZObUhmTEFsRkZ0RkpFbXZfdXBlS2EyYnBMTTVMRmJ3OHlVMUpaQ3pBV2JpZGhSWmhsaWl4R09MTnFYbDRseWVrdUZ1aXJqN1VjSGpHcGprdVdXd2MwbEpGMG5pblJfM0xabk11R25lSVQwdkczRVhwM2Z3RGxCck9JS21hYW5h?oc=5",
+   "time": "2026-12-04T05:32:54+00:00",
+   "cat": "ব্যবসা",
    "lang": "bn"
   },
   {
@@ -818,7 +1178,7 @@
    "lang": "bn"
   },
   {
-   "title": "Winter Update | আরও কমবে পারদ, নাকি শীতের আমেজে কাঁটা হবে পশ্চিমী ঝঞ্ঝা? | Zee 24 Ghanta\n\n#WestBengalWeather #WinterUpdate #KolkataWeather",
+   "title": "Winter Update | আরও কমবে পারদ, নাকি শীতের আমেজে কাঁটা হবে পশ্চিমী ঝঞ্ঝা? | Zee 24 Ghanta #WestBengalWeather #WinterUpdate #KolkataWeather",
    "source": "Facebook",
    "link": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxPZjNxVkhpSklPV08yVUdYUDZNRnMzZTFXOFo5ZzhYS01hUDIwdEVQU2dPSVZ2NkVQdFFLcGRndnhpSDVZVGM1dGsySElQNzQ2blVBbkY5d1kwNkR6R1RXdVhCUDh2YzNmbXY1eW0zd3kxTkpqcFNRMGpVbS1UUDBBN1Vfc0Q4Q2MyamxvZVFYcnpsN0Q2VzZDX0x3UVl2d1hLdWJjMVJzS29saTFPdkJGaGtRQ2cxWUg2REhOS1pCZ2xVQnFFX0ljaTFRNlVUMldyZ2ZuY2pra2Q0V1N5S0NuU1lSSjUxR2V2ay1iNDc0OEF0RWEzWDZ2S3pKNkVMRXBjR0pXMXIydTBZTDBjSkRPUkRTMG9MMDFtTUJNSHhmNXdtS2ZLQ3lNVGRlXzdJOUgzN3FmTlNfSUhabGIyTlh1Q00wTWhDb01lNHY0V0pZWDY0Z2c3bHBSSEFmdTN2S3dCSnBiS0V2M1kzaUxIVFl4d0wtdzdqMmtUS0dHOGtPSVpVNEJtM1Jzc1RUTVRkX0k4eHM4SXUtRTlqSVZSYjlqUjhkbWJJT1ExOWt2bnNMbmRScFVPM0V1clhfS3pGckVMYmkwX0o5aEo3eldsMFNEdll6RWpROWhIWDc4MjRvM3RVUDd2ZVRJaXI5NW5qOW9nM0NFSWoxdXdTQUZ0WjFMejZiWno4Vi1sUVRERnJJcEdndTQzV3R6ek02WE5xbDVUZlY5MGtmNEZvLVhGc2Rib3I0ZHE1Z2RZZEYwWkNETVk0ZEZWdjhjcnRrcHZ2ZHhWRHFMRXlNYS1mN0NGa3ZaOG0xUXNQOHEya1M0N1ZEQkJUdWh3ekplQlY5amtxREtNUlUzMjhOSVVCQjNadHBkLWhrMEh3VG5nLWtQMk5wVmRsYzZzb1VDYy1CaFpDWnNiMGtCekwzZTY?oc=5",
    "time": "2026-12-04T05:04:09+00:00",
@@ -826,11 +1186,11 @@
    "lang": "bn"
   },
   {
-   "title": "Gold Rate Today (December 4, 2026): Gold Prices Fall Over 2%; Check 24K, 22K And 18K Rates In Delhi, Mumbai, K",
-   "source": "Times Now",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVFI1bWFSVnlzVFhHR3hVb2VrTFhnUnpKQ0xkSFlfR29QX2FXT25SbDZid0syU3hWWGl3WEdvR2Z5emZpSW0zZlJPVXVnWFBNT0VmbFVVRW5xbXZNaW1MQ3VfOTYtaWlHNUp1XzZTRzMxVHVIYXBDeEZvYUJCR1hfTXJDX2xkX3I5bzZEckpFdlBkbXNlaHdRVy1fTTRiYURyRmtrdVd4Qmw1SVg4bm1KcjdOcWFuZ2NwQURwcnk5RzBhS2l5TlR4dko4ODNXdXBkS1Y3ZGc3YmdsOEc4LUtQdU1mWmdTVGpoZ2UtV21LYUdtRU1KR2d5VmxZTFRvUC1iYkhCMlE4cVRWZDF2ZDJ5Wmxud2tSRkU4VElHYm9ZN1owY1NkeXBYdXphV05TY1JmTXJWNnVHTjTSAb4CQVVfeXFMTUkwM1EwVEhGSDV4SXliUlhIQlNLcHlDOUhLTWpIZUtWV19kTkNwZzVBMnA5WGVYeko4Y2JtSkRaN01aWnZFYzZiVERSaWFsZTBVbk5Fd3BjSGMtanFlbm42cjdMR0pRbFE4eHVkSW13c01hWUpuVGhXWllYYklzblZ0MjM2ajk5ci0xVmlSNmtQQ1FESmtBTzVwZWVLZ3ZyQ2dCNEdnR1Bac1p3TG9lWUUwN2RvcGRNV19neHUxdi15QjlzcW1ZV2hWeEpGb2drWXhlOEM1RVhYR1lNNGI2Z09ScVNUYWtHWlVrVWpDX1p5anZPWE12eEVuc0ZySVNmeDl0V3JKd2FUdnRJSnpKVUJMbE8tVW5Vc0xWVEdEd1FTQUJXcjRZbVZKQm9PalBfWXVQMEhmWTlMc0I5SmRn?oc=5",
-   "time": "2026-12-04T05:00:16+00:00",
-   "cat": "ব্যবসা",
+   "title": "Milk prices remain unchanged, but quantity will be reduced; Milma's odd step",
+   "source": "Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDJKakFfRlloTk1yNEI1SlVXTWpqTkw4TEduSFFoVnhfMkRvZ1ZmcklkVG1ORUVHbTBKZ2UwTjF5dDZYd2xhSk5kZlYzUm5VY0NuYnI1cHBCbXRBMmxnNUk4bjVRaF9iMmZjV1ExcUQ2aHlVelU4SEpkSlpZRE04TWxRVnluRFNMVEEteXZfOVQ3SDBzVUVsR0ZLR2pXbFJibUlodFczUDVfdFdNYmUxbFdpeW5kLTdpWkhtel9rMnRHaVU?oc=5",
+   "time": "2026-12-04T05:02:32+00:00",
+   "cat": "আবহাওয়া",
    "lang": "en"
   },
   {
@@ -874,11 +1234,19 @@
    "lang": "bn"
   },
   {
-   "title": "IMD Weather Alert: আইএমডি অ্যালার্টে হুঁশিয়ারি, দার্জিলিংয়ে তুষারপাতের সম্ভবনা, হু হু করে ঠান্ডা হাওয়া ঢুকছে কলকাতায়, এটাই কি জমিয়ে ঠান্ডা",
+   "title": "SpiceJet Flights Cancelled: কলকাতা থেকে শুক্রবারও স্পাইসজেটের জোড়া ফ্লাইট বাতিল, চরম আর্থিক সঙ্কটে বিমানসংস্থা",
    "source": "News18 Bengali",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQXpuRjdsc0k3ZE9HRWJFYUdQWHlOU3NuSWY3cHZhM183YUZuUENmZFdidlNoYzRld3hnT0dFazk4S1pQVzZTbWM3TkF3U2hHellueGxncC1nSktFOGhTSFBFcmt0cXNFSWtleEZGN1lKcmFyZ3NJazlBX1FzS1dTV3d6RTMzdEpJT2xzS0J0ZTJ1QlpuSVl0OEZNLVRLeldUblE1V2w1UlcyMncxNHZJOFZaMGREX00tSC05VXAxcnhoVzRhVDIzeEd2UkNZcWxwRXpXYzFULU9JN3E4UVFoQ3JMcnVPU3dNUUpGdGlBY19kWjhHZlZUX3JJdnJZNUJi?oc=5",
-   "time": "2026-12-04T04:11:00+00:00",
-   "cat": "আবহাওয়া",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQblVWSjVVZ0gtdEtDM3BjdDJjUUIyUkFoSHhxVGRkNEh0SUNHcWhEUWRKR3IzcmQwOXhtZDIwdmtWUkJLUUdLYnZjY0ZReUp4ejRrbWNuU0hFV2hVUWJqYWhXRnd0UjdUeGxvQWdsc2lSTjRiRHhvd2NGUms5eG94UUtpaHExbFYtQmExdUR6bmxiVVpsR2h6MUxQeDNJVXV5Z18wRm14TTE3VlVOb1V6Y180TmR0WURUeWZDNG1OcWFoOXkzeHp0dTh0WXNqQ2hHU25nQkllU3NfN09hMzBVYnlzLWhPQUlvbjBBdUdoME41VHh1dnhYeVRPLWpYLTBiZ2J5emx1YTlUd1U?oc=5",
+   "time": "2026-12-04T04:20:00+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
+   "title": "আলোকচিত্রের মাধ্যমে শিল্পীসত্তার প্রকাশ, অপর্ণার নজরবন্দি মুহূর্তদের কোলাজ",
+   "source": "Ei Samay",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMjBpNndjTXRMWmp3cG9OejcydU5YeEFYV0RILVNtcUZPNDFMejRqOUVxcEFENzRma2l3T2NtaFJTNUMwZHZ6S3JaVmFfa2NjTTdnTElIMWVGTmdfZmlKbi01bVVnSk1VVEpaa3Y3b0tIS0xqeEx3ZFp3Y1pUV2RSdTJJdEpiYkNRalhBNEhrMG9vYmVUTFluNE1xQkJwUmdFX1dXR9IBpAFBVV95cUxNMjBpNndjTXRMWmp3cG9OejcydU5YeEFYV0RILVNtcUZPNDFMejRqOUVxcEFENzRma2l3T2NtaFJTNUMwZHZ6S3JaVmFfa2NjTTdnTElIMWVGTmdfZmlKbi01bVVnSk1VVEpaa3Y3b0tIS0xqeEx3ZFp3Y1pUV2RSdTJJdEpiYkNRalhBNEhrMG9vYmVUTFluNE1xQkJwUmdFX1dXRw?oc=5",
+   "time": "2026-12-04T04:09:00+00:00",
+   "cat": "ব্যবসা",
    "lang": "bn"
   },
   {
@@ -888,6 +1256,14 @@
    "time": "2026-12-04T04:07:53+00:00",
    "cat": "আবহাওয়া",
    "lang": "en"
+  },
+  {
+   "title": "দুই মেট্রোপথের জন্য আসছে নতুন রেক",
+   "source": "Anandabazar Patrika",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUtpNHJIRnNtNmlhbGc5dm5sdG1DYW9FVkdXTE5LbkxCc01vb1pEY01SQ0lvS0J2NTNBTUFaakdXVUlSMzBtMWRfY3lMa2RoVWRSUS1sbHAxNjc5S2xLcWlVY3RXb2hyUW4wWnFGeDBGdExYNW92VTFTWWtKMlN4UHd6Q2dUN005dHdTcWtrS1Q2Vk1MNzQ4Y1paQkRlYk9WV0Z2WHcxRHFYZTVUNlBB?oc=5",
+   "time": "2026-12-04T04:04:39+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
   },
   {
    "title": "Diljit Dosanjh Kolkata Concert: দিলজিতের কলকাতা কনসার্ট ডিসেম্বরেই, তার আগে বোমা হামলার হুমকি-মেল, ঠিক কী ঘটেছে?",
@@ -914,20 +1290,20 @@
    "lang": "bn"
   },
   {
-   "title": "পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দুকে হত্যার হুমকি, নেপথ্যে দিলজিতের কনসার্ট?",
-   "source": "দেশ রূপান্তর",
-   "link": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQbUZlZEZ6SEpkRTkzZVpkbm9CMlByT2VTN3ZCTlU3VU9KRTY5dDNEZFFBRDl2Wkg2SmVoMmcyRUFISmtKWWxnRTNldGhuWFNDTDFuNHo1aWV4TUYxMDRQVU90ZzNjc2I5cGFmNVV0TUxXck96c3IxZnpHQnV5OExvY1BiR3ptZG1LVTZMelZlQjNGQXFWUnVnX2J3THJxZE0ySTdDUU9WaENGNUFPTUktU3BUWWlQVFdFZ3dhbDV0dC1FcHRVdWtXalh2amhnWU1rWjlELXFZQUVXazh1VU5RT0VNUklWbkRzMDZ2ak5tVkRrNVY4UDNhQnFoM1hJd1BHbmQ3Q1M2Q0FlQjBWUUxPSTd1V2hkNEVlMmpOd0w2TWhjTldSN0R5YmtJczBzc0ptRmpMdFJhbFFWblJGSkJoVVlvTXZfZEs0WjhGZ0w2Z1Z2VXRwXzF1WWRONlBQdF9xb0lDeE5TZ2VSM1hMUGNZNlYxczNickVZMnpNd0d0dlg4eE5LZ1RZblZSNkRRV1NDT052cF83WlgxWTZLYk9qZE5BQlQ2S2VQSEFTOHdTUjVQQndjV0MxSkdGdGJYbVBSSVNEN25iU2c5ckY2RXlvTlhma25uUEVvdmVGcGhManFicE0zdVRYQVJ1cndlTmg0QmlrbXI1a1Q0NmdFV1BoNE1OeTVCTXFER3V1ODNhVzNEYmgwUk9hR25nbnluX3JQSk9mRFh5Y0ZUNm0xOC1YdTBFbzcyX1VMQmVERWVILWFHbFlqUVUtRWR6dVY1d1RNXy16QlZGWWxuRTZTRDZOUGNkN0FrVkxxWHNGRXcxYWVYOG_SAfMEQVVfeXFMUG1GZWRGekhKZEU5M2VaZG5vQjJQck9lUzd2Qk5VN1VPSkU2OXQzRGRRQUQ5dlpINkplaDJnMkVBSEprSllsZ0UzZXRoblhTQ0wxbjR6NWlleE1GMTA0UFVPdGczY3NiOXBhZjVVdE1MV3JPenNyMWZ6R0J1eThMb2NQYkd6bWRtS1U2THpWZUIzRkFxVlJ1Z19id0xycWRNMkk3Q1FPVmhDRjVBT01JLVNwVFlpUFRXRWd3YWw1dHQtRXB0VXVrV2pYdmpoZ1lNa1o5RC1xWUFFV2s4dVVOUU9FTVJJVm5EczA2dmpObVZEazVWOFAzYUJxaDNYSXdQR25kN0NTNkNBZUIwVlFMT0k3dVdoZDRFZTJqTndMNk1oY05XUjdEeWJrSXMwc3NKbUZqTHRSYWxRVm5SRkpCaFVZb012X2RLNFo4RmdMNmdWdlV0cF8xdVlkTjZQUHRfcW9JQ3hOU2dlUjNYTFBjWTZWMXMzYnJFWTJ6TXdHdHZYOHhOS2dUWW5WUjZEUVdTQ09OdnBfN1pYMVk2S2JPamROQUJUNktlUEhBUzh3U1I1UEJ3Y1dDMUpHRnRiWG1QUklTRDduYlNnOXJGNkV5b05YZmtublBFb3ZlRnBoTGpxYnBNM3VUWEFSdXJ3ZU5oNEJpa21yNWtUNDZnRVdQaDRNTnk1Qk1xREd1dTgzYVczRGJoMFJPYUduZ255bl9yUEpPZkRYeWNGVDZtMTgtWHUwRW83Ml9VTEJlREVlSC1hR2xZalFVLUVkenVWNXdUTV8tekJWRllsbkU2U0Q2TlBjZDdBa1ZMcVhzRkV3MWFlWDhv?oc=5",
-   "time": "2026-12-04T03:40:06+00:00",
-   "cat": "শহর",
-   "lang": "bn"
-  },
-  {
    "title": "West Bengal Weather: শীতের ধামাকা এন্ট্রি! ১৬ ডিগ্রিতে কলকাতা, সপ্তাহান্তে কাঁপুনি ধরানো ঠান্ডায় কাবু হতে চলেছে গোটা বঙ্গ?",
    "source": "Indian Express Bengali",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSTY1Snl4SW5GczBoUklNMlM4R1JWYlo0aGQxX0o5bVF3bXBiaDcxVW84VXAxVy1GMzUwenRFQk9aaHNOanNERVg2M2p4eDU1SXduZE5tYUstMVhwdFRlVWstaEV2Q2ZSTGFqd2Rvdk90OTFNalNnaEhqbWdrcDhreVJNcDVLQUN2TkdQTUhWWTRxQjB4Q2FKVDdTdjlWSS1KLXR3NjVBdEJhenZoaDBsZk5Eek9jbjBfS1k1dEdlYnQtOXBNV0QxaXNTUWowU2lXX2fSAdIBQVVfeXFMTkk2NUp5eEluRnMwaFJJTTJTOEdSVmJaNGhkMV9KOW1Rd21wYmg3MVVvOFVwMVctRjM1MHp0RUJPWmhzTmpzREVYNjNqeHg1NUl3bmRObWFLLTFYcHRUZVVrLWhFdkNmUkxhandkb3ZPdDkxTWpTZ2hIam1na3A4a3lSTXA1S0FDdk5HUE1IVlk0cUIweENhSlQ3U3Y5VkktSi10dzY1QXRCYXp2aGgwbGZORHpPY24wX0tZNXRHZWJ0LTlwTVdEMWlzU1FqMFNpV19n?oc=5",
    "time": "2026-12-04T03:39:39+00:00",
    "cat": "আবহাওয়া",
    "lang": "bn"
+  },
+  {
+   "title": "Andhra Pradesh, Telangana Weather LATEST Update: Rain, Cold Wave Forecast Issued",
+   "source": "Asianet Newsable",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1VUUk5kZXFwLXBLd0JmNEVWeTVYOTJtV1pJbUZJcVVlWWg5Sy14WjE2MzIxbDRYNE1qRUlYLXhFdzBhUGxyaG5xZ1NwcXcxWmZnelVoQVZKcXZJOGlpc0hFR3pycnBuc0RLUGQtdnRBSVRrNEo1aDdyd3BJX2tGZ3djbGlHLVoxc1p1TGRFeVI3TmlhQzBEQS12MzAyenZSWDZLbE5qcEx5WEJzcmVLXzdYbi1jcmJlOWxQRjhPb0d6aDl6SnVHaUJCQm5lRVpBRXfSAdcBQVVfeXFMTktmY1JZTnlfU3BSTVRISjNIYzBBWFpIVF9EZ09iY0ZtSWtwMjFNWlE0RTRLVzA4QnZyMHQ2LWlDdktnUnRzMVBQNjhGdjRETjVtVmw4cUFvb280RE03c21UVlRiLVRvU0x4WktoZWU2RWRXNThEZjJiQUJKYUxyMURhNVBvczg5U3lnd05LdEFjNVRwTFBuUmxfdUg0Ykd6VGJDZTZNcENYaGpubFJ4Y0NxdWtSZ3FVZlJTaDZjZHJXZ242N1RwQXE2ckZRNXp1NGVRM0NNVkk?oc=5",
+   "time": "2026-12-04T03:38:05+00:00",
+   "cat": "আবহাওয়া",
+   "lang": "en"
   },
   {
    "title": "বকেয়া ডিএ মেটাতে রাজ্যকে দ্রুত পদক্ষেপের আর্জি, পাঠানো হল ই-মেইল",
@@ -958,14 +1334,6 @@
    "source": "ABP Ananda",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUltQjFCek9fbnQwTmNnNmpybV9EdENVeVR5WlprcXpRbURDbzMyOFVWRl9fazVqcXR1aURwZE5melp4dmxMRjN6ZUxIdFJDNGloWnNacnc1TjhfMlpCeXNvbGFBU0ZZUnNJWnlRMmVlUmVVR0NMYmN1RzU3M2FiLTFTalFGOVJQbnQ3SU1BeXQwM2xYbTFHb2xpQk1hc1R5Tk9IdHFpanMtRUlZdnlySNIBtgFBVV95cUxPT2tiSUZVRjFNTWNjVzlSeWt3TFM1bWlzc1ZoOWUzWW9IYXp1SzJab1piUU9COVRQNE1fcUZmaExjWDZuNi1TVGU3RkV6QWdyMTVOT2d3QmVwcXBpNTNSOC1TUndZVHpTMTd5WVNNOFBZWTVqSGI0SkE1OXZ5LURQTkUtSTVfUTF5YlNmbnpTVXRBTElFa015M29TMVU3WkIzRlQ3T090OHpTS3JGblRBWGRCYkhIZw?oc=5",
    "time": "2026-12-04T03:26:30+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "bn"
-  },
-  {
-   "title": "Zee 24 Ghanta. . Weather Update | বঙ্গে এবার শীতের স্পেল! উইকেন্ডে জমিয়ে ঠান্ডা, ১৬-র ঘরে নামল রাতের পারদ | Zee 24 Ghanta \n\n#WestBengalWeather #KolkataWeather #WinterUpdate #AliporeWeatherOffice #Zee24Ghanta",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMijwZBVV95cUxQTF92Q19VR1g1bGwtNS1jQzVxaGpGeDNfclVmajR5b0FuYzBiWkYzSDczVUhwNzVLQkpwLTZRanh6VWE3eHpuRURmNnMzX0EwTkxCNDZyV3ExWUtJM0V5ai1mbVc2RDZpT3NBYzcxbVdRaGo1OEJVZlZHNTdvck5ldldnYXRMWTdQbXJBekI4R2Jrbm5MTVBkZ01UZGZwM0FhekpiM1pqUFhJOG9jcVNPcTUzYk1Cb0ZhYVVHSGx5NXNxUk1vQjVqODg3WlVCc09KLXJEbHg3Z2ZqcWxMa3VqdjZrdzZleEsxYzBGRXpRWE4ySHRwdWhYVS1XUHRYbWgyZEEzczZGTy0zaWRnWVczeS1xZEoyQ2Y1dnIyN3IwU0dQRFZmMTJmVXY0Qkl6eEFXRVFnMUo5R0c0Z0JSdDJRRHMyVkNBY0UtSzNpcnd5ZmJkazRFNmlOQzc0YTBORXc0LVdDbE8xOEczdVdPNXo3QXpUY2pBYWhCWUZQMDNKakpnVllvNmhWTXJuX09QRFdsaC02RE5kOWlKZ0pDV1JDUFJ6T3BVM1RTZ29od2dWTU5TTWo2QlhCZmFTclc4elhNc2F3OVEtVFRxbFhoQmlOZ2JGT0VHX01wMl9leGtlR2tSTEZNcGVFZzlGdlR4THdlNG1QazUtRVozMXFvRzhZOEJiNGVycUJDdUlhenJkN1dTRE1xWFpfVi1YdWtCOVdEeDNHYkFNaTVPVU02cDJCZmR5TURmbnNZNEswdGpTQWpsdHJoWXJMclZVWkJ1Ry1xYmE4U3dOX2pack9qZGVWS2w0RzI3MUZNanY5SFFmblN6ZDEwcXVqczQ5VlZWQzA5SGExUC1JSkxXSnlrY0F4R2JpLW9SV2UxTVF0eTg1aUR5LXZDb2hLb1VPNTFvWjBKTk9HbjFGeGY2d0U3VU52d2ZhWVliRkxDeWZvTlVIT055MjFzNzJxdS1GU09xMHRuT1NfME5FTV9Wc3prZDhHdWZoWHJHY1NjbXhYbE05bFZrWnh1TVpxeDlfNGtldVE?oc=5",
-   "time": "2026-12-04T03:24:40+00:00",
    "cat": "আবহাওয়া",
    "lang": "bn"
   },
@@ -1026,22 +1394,6 @@
    "lang": "bn"
   },
   {
-   "title": "Gold And Silver Rates Today, December 4: Check 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Kolkata, Bengaluru",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMEJyUnFJMzNFamludWs2LXZkcmQ3SDJRZXpCQ1dZS1VnQ3YxR1dlaEhaaWI5WmxQVUVBeTBWRGFOQTZpbzdyQkpfOFNQaVBPNzVuQ2dOY0dIalVLUTdqTWxPdzRCY1pWUllBV3ZyNDFtVTY3OFA1V0dhQUtDWk5ma2VISVFjNDFYZ0lVaW1VcVZfT3lpYmRwNGIxS1pTWVplcEpRQ1h3aWtLaHFaVWI3WGpuOE9HY2l1LXRITGVyWlJIdE92dzRZVkZ3VUtGT2VtRGtBZ3dRSznSAeABQVVfeXFMT3U3ZC1JTWZQUE5TX2ppR2tZZWpTU0NSalRPM0ljYzRzTlFNZHhjd2c0a0s4ZlY3Sk4zUmVmUWREWU5sVUJZRXo3bG00WVFNV290V3cxYXE1Yk5MX0NFVWFNU3E2VHFJZUNwT0lzUmFiS3NJaTJpeHMtRXB5dW1BMzlzN2RCVDREaTBZZm1DU2o5QmxCdHd5Q2xNQ3RwUVlDV2YzeTNzUkhuWHVFQ244NzRKY3JWNm9MQi0zSU9Mdk1nNlRtOFpFR3dhRzRNY0pPREJhcHNVRkt0S1ZjUFNxMV8?oc=5",
-   "time": "2026-12-04T02:23:44+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
-  },
-  {
-   "title": "Ripley Group confirms Rs 2,500 crore investment in Bengal projects",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQlRjelBoQ2xCU0F0SGRDRXdUeW44MzFDQXhMWEZ6aHBBdjRtTXRtVDRuQ0ZERFJPZDg2SU5kdE1vNVlFQzZSWE90dzJ2ZWViemNFMEwwYlNrb3BvSHJLVWJxQUNQaDZnNTZIRzlLY0lVc0Rja01zMVBqOUxmazdDUTlDQWlCVzVXR1M5bTl6Zi1FRXNSUG8yVVJOWmZ3Y0hTTTAyLTljNWY3czY0UDR4RkNGTzNEcjdhMUg3S0NuU1d5SngyLVdqbkhZZVhIVW8tSUh3NDVCa9IB3AFBVV95cUxPSFJ6Tkg5VFdXSFVVQlpHRDNaTXluVlFVUzk5MFJWaVRWeWJCbkxnNm1hdXphb0pBUUNJRzFSaG92LUx6SnJxcGE3TEdNZHAwemdPa2VHREdyNEVsTl8tenhmQ2o2LW5iVE5tSTBBVlE4R09qbWktVklYdTM1czVDZUZ4T2dSZUhITWVUR3pFNVdsbnhSV1FocjBWRkt5U091cnlJaXNvQXdLUFNWcTRqcW1YNl9hMVpQWTE0MEZFa2hUbVlPd1dkbzNHbk1nZHVPQjNRZWhIeEI2V0hj?oc=5",
-   "time": "2026-12-04T01:51:00+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
-  },
-  {
    "title": "Ahead Of Diljit Dosanjhs Kolkata Concert, Suvendu Adhikaris Residence Receives Bomb Threat",
    "source": "ABP Live English",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc0JNTWlDdXBybHk0NGs0TE5vbzFNNGJnZ2VWUG5kNGtMUk03YVlaVHRha0kzUXJncHhVVE1yMWd1OGdTMGt5X3NsZm1nR3FwcDBhX09qT2FxUkhGdzNoVHM4Rk9zWVd5N0l0ZkFmYTlfVHdmWkpXN09pTzFCSWhkcnh6LXRJbU5HZmN6OXp1bmw0ejhwamplLVdRUExnTjdwbEJNQTM5MzFUNFFUa2JGOWsxTzZXeEMzTzJ1XzRfcUx5MHdiOHVnVmt6U2hZbHJtY1RTY0N4NHA5WEtBOEZoeGx0U3jSAeoBQVVfeXFMUGpnY05Tb1pCUE1MeXo2WnFHU1g0ZXdYWDQxX3hKV3RPNGJKcXhQMHdIUmM2NGZJMXV6SXBCNVJPN09RUmFVUUZWR0lWcVZRWXoyUENYZHlVNnJZeXJDYUtVTTFodFYyZE83VmM5dEI4Vm41X0N6SmN3SG13NzFSbWxwNHEzam1fSksyY2hodVdwTFBkd0xlUTVXLWRkV3FQM0NaTURoMWdRUExaVHAxVFZFQUhOLWZxZUdzZW1SSUMzQVMza1FQTE84SUVjbWtmbXdualVNd19UUXFzVHN0eVhBdUZ3UGh6U0Zn?oc=5",
@@ -1050,12 +1402,20 @@
    "lang": "en"
   },
   {
-   "title": "Kolkata to Siliguri in 7 hours: New Bengal highways to unlock weekend getaway options",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYWJCMHA2LUphVTcxU3dFQVQyc3I4eUhhRDFYdVJKNTNoYi02Rm1KMVdjRDMySlR5VUc3MnMzTkhrVG12R1V3Q1E3a1VyaGE3TVlDcXR4eDdfRm1CWkVvN2p6bU1YN0FmSHN1Qm1sanEtRmw0U1FyaXhBdXdvdk1UNkNZbFpnU3VHR1VOTl9nc3plaTlPSXFKRzlSMlNCSGlfY3RtbnlwNEtvQk1fQmctR3EyOWFzdm9ERjVlalFPWDF0eER5RXZ5cjJpaWxycUtiN29mcV9sQdIB3gFBVV95cUxQbWlpZEZqblFiMVZxam5TTlV6NGp1d3k5SzllUmJmTDA2S0lDbnB2RUlDbnpVaDlNQ3ZFbnpkSEI4cDg2M1VlekFReUVORnhrZm05cXJmUlpBRnAyR09RaXRscFpDTl84eklWRGRlcFMyVmM3UG5YenVUb3hSWUoybHFfV3RDd1p4M2ZObl9RVGdCRXUtRDh3c0gyUXZ4U2lPV252YldjeFduSWdFMFdjeG1vZ2pQY2dVQXVNVXlTU1hqTVFJdF9jMEU5OVlSRXJfRWUxUng3NFRhNDFRWXc?oc=5",
-   "time": "2026-12-04T01:30:50+00:00",
+   "title": "বিধানসভার শীতকালীন অধিবেশ‍ন: শিল্প–বাণিজ্যের সংস্কারের দিকে একাধিক বিল",
+   "source": "Ei Samay",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWGV6ekRaOWF5U1hfNGtUeEwzNFdLdFNsS29XcGt2VEU4UnJ3STI4LVVjd3duYXU2QWVsUVAyUkRERG9HVTNuRnBqdFdqS2hYSXpwclR6U2NnYlhCYkg2RjZRUzdrRlJ5MTRFdVVibEZOWXhpVWNwcFNsaFlVSGhQc29sUTNpYjluMnFHWF8ydkRnb2lraVFRbTlOSkoyeWNEZ3hYRU80elhnTzVwZV9ZN1FlWWlpZEZabXlyZWxZTzJ3SlVWQ25HeVpFUHNLX1JYanRMM1lYZno3NGg4a3YydmNWOGpPR0ZBbkNMRGR5MDhRbDVN0gGCAkFVX3lxTE93NWpfNFg2VG15VkhIeklpOGQyYl9hbTF2b2ZqT0s5YlV3bjRSaFlpenJMX29TdkdaS0N0cTlGY0ROQ05fNlJSN1ZsZWlxQXAteFFOWml0M0pyQUVCQVU0UTBPYmFFbUgtcjl6NGFGcnZ3SVZ4YVV6dmNpVlVBOVRoWEpoODFIc3FTUDBDc0d2dUpsWUh1emVFN3RHejgyeTBENVk4N2Z2dl8yakNlSUZtaHRFRnMxX2txSjVxNWZxOVVsblFtMndGemJFUEc0LURDemxGRXo2Q3ROSHRNMkZLT2Y4eldMR2I2NHV0dXVGWGhIbW1GQURKbUVyOGhna2VTQQ?oc=5",
+   "time": "2026-12-04T00:34:08+00:00",
    "cat": "ব্যবসা",
-   "lang": "en"
+   "lang": "bn"
+  },
+  {
+   "title": "Swapan Dasgupta: রাজ্যে শিল্পায়ন সম্ভাবনা নিয়ে বড কথা বলে দিলেন অর্থমন্ত্রী স্বপন দাশগুপ্ত",
+   "source": "TV9 Bangla",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTDJNMFBKWWFYaER0S3IzNEd4NGY0a2JkaXg5NHlaTHB2cVFBenZSUUhSR1NONzc1cWJHeTNER2RhNm5pMmxwSWY3M25vQ0tUSnVCaDdhdnBkR1BnN2JLMmd5RzhmTDVjcEFCMTJFWHZONVZlVWNoSXQ4eklBT2NpNmR0eTJiT2hFY2JHTkNLd0tKU2JNZmpvdjNsU1NTUHc2Rll5Z0pqTlpVUTZlMUFrcEJXY0dsQTZ4aVdTaFBHZFFpVUJvMUJ0WHIyQXBMQnlsLWgwNHFPeTVsWnh4UWR30gHfAUFVX3lxTE5MMk0wUEpZYVhoRHRLcjM0R3g0ZjRrYmRpeDk0eVpMcHZxUUF6dlJRSFJHU043NzVxYkd5M0RHZGE2bmkybHBJZjczbm9DS1RKdUJoN2F2cGRHUGc3YksyZ3lHOGZMNWNwQUIxMkVYdk41VmVVY2hJdDh6SUFPY2k2ZHR5MmJPaEVjYkdOQ0t3S0pTYk1mam92M2xTU1NQdzZGWXlnSmpOWlVRNmUxQWtwQldjR2xBNnhpV1NoUEdkUWlVQm8xQnRYcjJBcExCeWwtaDA0cU95NWxaeHhRZHc?oc=5",
+   "time": "2026-12-03T23:42:42+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
   },
   {
    "title": "শুভেন্দু অধিকারীর বাসভবনে বোমা, হুমকি দিয়ে মেল, আপত্তি দিলজিতের কনসার্টে",
@@ -1066,20 +1426,20 @@
    "lang": "bn"
   },
   {
+   "title": "কলকাতায় বসে রাজশাহী অস্থিতিশীল করার বিশেষ নাশকতার পরিকল্পনা ও ছক",
+   "source": "AwaazBD",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnhvS0FObmMxdGZqaDVNWC05RDQ4c0NwczZneGRXQThod2p3VlRxRTdXZUtxdlc0aTZHaHJvREc3WnlRdXJ2S1hTLTJKSVVObHBCSE1UMnZsMGRMeURyeFltb2J3NGhaVnl6RnpYUVZQa2tCdVRjaFFDeHY2dVZ6RDRRdmtSRWpDdGwtQXY5Q3VXOFlYVWdJbVNTZ0ZUM3M?oc=5",
+   "time": "2026-12-03T22:25:21+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
    "title": "Kolkata Bomb Threat: কলকাতা পুরসভায় বোমাতঙ্ক! ভুয়ো ইমেল না কি বড়সড় নাশকতার ছক? | আরও আনন্দ",
    "source": "Aaro Ananda",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVZSNGxTRnV5WThxdnc1RG85T0RGNHV4eHJ0STRQYlJFRmIzLTc4ZUhMNlVGNGFnUEJlT1N3WGJPcUtYY2xmSEdici1DUGdmUUdzWlVWc3FJaUpQZEJra2s1UlQ5ZXBVWi0tQ21DVUJsMzhOTllaV3Axelp3SnVlSlBBUEpiTHVYcHVMUkhvVUZXb204MUUweUFZT2lqb181RWVrTkluT1JwNTVRb0MyV21oNWs?oc=5",
    "time": "2026-12-03T22:18:43+00:00",
    "cat": "শহর",
    "lang": "bn"
-  },
-  {
-   "title": "‘To maintain consistent visual identity’: A touch of saffron for govt hospital buildings, signage in West Bengal",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHRaZFV5WE9leDlqb2t1RzBPaDZ5UHZhWDJtNU90WjdiaUpsTGJueVRpblBEV1F3QXdUVUoxYU5GbUt5RkRRYW1nUWZqTFFWZWo0MWRBaC1ES1JGZVVpd2RJUmZHN2xqdjVUTThxeU9kWmFNVTF5dURpOUZ2ZkxHYVowQldUcGRRVjlfa3U3ZW5lR05kdVRiSWdoZklVSTVmR3BhVXdIanNsYzdIM3dWS2NoWmc?oc=5",
-   "time": "2026-12-03T22:17:00+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
   },
   {
    "title": "Kolkata Police nabs 4 for 10 crore cyber frauds in 7 states",
@@ -1106,17 +1466,17 @@
    "lang": "en"
   },
   {
-   "title": "Flyers happy with flight transfers, cleanliness at Kolkata airport: Survey",
+   "title": "‘Feverless’ cough chokes Kolkata amid week-long temperature fluctuations",
    "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVTVrYzloQUZlUklnakxLaW9kb0M3RlZVS2VzVkZ1b01CUjFOUXM5eVRMWDhnRHJobGZCeUpyWGxnSW02QnM4Z0FYNWhoYUZ2aFNmQW5VZjRNTDFHbEtaNkU2dnd0TjE4d3Q4WndPZVFFeURpcDlRRndRbnhPaHgtM3E5WWpIdFExUl8tRS1OamtxNUQ2OWxpNklqT1NMU1g1NXNFMGFwM1ZTN2Z4Mk1USFFaR2g0bXBSR29Bemk5bjVwUjZTVy0ydjF5Y24yTDRQQmNUbkgtTjBCMWtoQk55SNIB5gFBVV95cUxNTDN0SlN3RV9RY0pENXprSEJJNFBMSHdaQlNmRHJIalU4QVRNdzNMLTBSSDZKeEZSNV94Qk9zY3VXVU5lckgya3J0b2lPaUZKd3U0RzFSU0NrZjdQTzBhdDJsdUZzeEJCd0JjUHMzN2oyOUJSX1ozaXUyeVJPdEVWX04xcmdBRkJ3d2dHall1WDk3R2xnQ0MxSVpQU01fN1RraG9oVy15cms0dkIzaHhncnpkbjNWWTMyWmtqcFZiaFJtTW9hYldIdzFuZkJITExjdWc2Nkk5M1h3cGtieVRQaU42eWozUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYmFtajhUdzFxeTVDbVRlWjFuX3BsaTl6LXNaSUNBczk4czBlbXFnRGlfU1VmRVFkRzFYWFdkeDQ0OGJuYVNaSm1oc1M5TW9VNjJrQm5BQ2EydGs4RHpfTFlUVUZ2djNyZG9razNnb3duWFlTNGtheDlUT3lydjd3RGZId3dDaHZodGxqYlJWcm9jbkZaSXhLZEx3dTI1d19SSW9vNXJuOE1PWmxfZGtyUGF4b1Z3TGo4bUFyRmVWX2NVVWlNOUpFRUlzb21mR2ZRbHhiY3ctU3BGb1J4eVHSAeMBQVVfeXFMTXdMYm1sdnV1bi1kdzNacHVpNlMzLVd6Wkd2eFY0VGJBYUdPemVTbjJRVDA2WjdRVFVYQlhxNDgyS1hGdE1rY0FmTGtVVjM5XzRtRkRUR1F2U1V0QUJkdzR6UTRaMDRaMlV5UHhQUlJQWmtod0pINjhFY3FyRE4xakJ5Nkc0ejM0amZ0S1ZIM3FtSVlaRzVKaUhIb1FrNUhxXzVJMHIyWHFVOGtzSVBsNFhuUmhlQ3RvZjBIRnNJclpzRzBPVEdobDYzcUVnbkVLb2tHX0pnWkRyOVhqenZIQlBXcUE?oc=5",
    "time": "2026-12-03T20:48:00+00:00",
    "cat": "শহর",
    "lang": "en"
   },
   {
-   "title": "‘Feverless’ cough chokes Kolkata amid week-long temperature fluctuations",
+   "title": "Flyers happy with flight transfers, cleanliness at Kolkata airport: Survey",
    "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYmFtajhUdzFxeTVDbVRlWjFuX3BsaTl6LXNaSUNBczk4czBlbXFnRGlfU1VmRVFkRzFYWFdkeDQ0OGJuYVNaSm1oc1M5TW9VNjJrQm5BQ2EydGs4RHpfTFlUVUZ2djNyZG9razNnb3duWFlTNGtheDlUT3lydjd3RGZId3dDaHZodGxqYlJWcm9jbkZaSXhLZEx3dTI1d19SSW9vNXJuOE1PWmxfZGtyUGF4b1Z3TGo4bUFyRmVWX2NVVWlNOUpFRUlzb21mR2ZRbHhiY3ctU3BGb1J4eVHSAeMBQVVfeXFMTXdMYm1sdnV1bi1kdzNacHVpNlMzLVd6Wkd2eFY0VGJBYUdPemVTbjJRVDA2WjdRVFVYQlhxNDgyS1hGdE1rY0FmTGtVVjM5XzRtRkRUR1F2U1V0QUJkdzR6UTRaMDRaMlV5UHhQUlJQWmtod0pINjhFY3FyRE4xakJ5Nkc0ejM0amZ0S1ZIM3FtSVlaRzVKaUhIb1FrNUhxXzVJMHIyWHFVOGtzSVBsNFhuUmhlQ3RvZjBIRnNJclpzRzBPVEdobDYzcUVnbkVLb2tHX0pnWkRyOVhqenZIQlBXcUE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVTVrYzloQUZlUklnakxLaW9kb0M3RlZVS2VzVkZ1b01CUjFOUXM5eVRMWDhnRHJobGZCeUpyWGxnSW02QnM4Z0FYNWhoYUZ2aFNmQW5VZjRNTDFHbEtaNkU2dnd0TjE4d3Q4WndPZVFFeURpcDlRRndRbnhPaHgtM3E5WWpIdFExUl8tRS1OamtxNUQ2OWxpNklqT1NMU1g1NXNFMGFwM1ZTN2Z4Mk1USFFaR2g0bXBSR29Bemk5bjVwUjZTVy0ydjF5Y24yTDRQQmNUbkgtTjBCMWtoQk55SNIB5gFBVV95cUxNTDN0SlN3RV9RY0pENXprSEJJNFBMSHdaQlNmRHJIalU4QVRNdzNMLTBSSDZKeEZSNV94Qk9zY3VXVU5lckgya3J0b2lPaUZKd3U0RzFSU0NrZjdQTzBhdDJsdUZzeEJCd0JjUHMzN2oyOUJSX1ozaXUyeVJPdEVWX04xcmdBRkJ3d2dHall1WDk3R2xnQ0MxSVpQU01fN1RraG9oVy15cms0dkIzaHhncnpkbjNWWTMyWmtqcFZiaFJtTW9hYldIdzFuZkJITExjdWc2Nkk5M1h3cGtieVRQaU42eWozUQ?oc=5",
    "time": "2026-12-03T20:48:00+00:00",
    "cat": "শহর",
    "lang": "en"
@@ -1126,7 +1486,15 @@
    "source": "Ei Samay",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVU9ub0t1SEktenVpWlI4Nm1pQkxIZnN6TGYwOXRVUUN0X1VxNG52bUlpY2wwQ0FRRWYtcDF2SVpOOHI4MVRGVXJ6TXZQS0VzUXIxVWdVOWZWVW05cEQyNzRKZ1hPcC11WGRzc2J3UmtWQjRXUUk1MWJ2ZjBmNUVwU0VXNXRIblpPNTdjR21YQm5kLTBLNGZiZ05wZWQ5OVBrbF8zU0ZNS2o4RUFLaTlDNWNyRmJyRTR5YjlDZ3pFNlAtSVM5MXZETTZJMHU1MS1GSEZyVFhDUU1iZHNfdWdDQjdWWHDSAfIBQVVfeXFMTnEwQlBha19weFlEZlBnckZLczBrSkNmdzhIbGhsRVB6WndTOTBTWkplRkhTbmVOMnVWalJWSDhsbTZVZVZDOUViSDA4T2dYT3RJbEFPWmlBbzV2OUVncHZvWmFtbjFnZk1MWElpU1haelJrRDJ5cEd3clVaWDBVSzJORk9ITEQxRG1VLVd0eGNTdDA1emx5NjVONDRUU0Q4WHYzcTdZZVQ2THJSY184QzQxYlYzOXpGdFRWR2NZYkp6LVMyU3BLeXlxQm5GRnV5MVdpX2ZvaWlMbXBNekpSSzR2NkEzbERDemkwZHY5ellSZlE?oc=5",
    "time": "2026-12-03T19:05:01+00:00",
-   "cat": "আবহাওয়া",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
+   "title": "KIFF-এ এবার ছবির স্বত্ব বিক্রির সুযোগ, বাজেট বেড়ে ২৩ কোটি",
+   "source": "Kolkata24x7",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkFpNURld1FLQ1EyeDQ0UFNXaXhOWEtmSzVENjJyS2pZRHpmQlRHVThCdkl5aGljX0ItY2F2WGtXN1RIeF9PbnJPQUluR2JocUszNDRkaGFZNnRZQ3k4RWpzRnFHMm1oVkJZVDdEakF4dHYwZGl4YUpyQUl2VmQ5VEZCUkJvUDZQcWtHclhvX0hZbGxDSW93ZF92TQ?oc=5",
+   "time": "2026-12-03T19:04:04+00:00",
+   "cat": "ব্যবসা",
    "lang": "bn"
   },
   {
@@ -1138,6 +1506,14 @@
    "lang": "en"
   },
   {
+   "title": "Bengal cuts 9 holidays in 2027 calendar, Puja break shortened",
+   "source": "MillenniumPost",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTJmTEZCX2NEVkxoSFVvV3J2RGlmeExvZTJlWkgwZERUU0pzcXY5UnRCMHlBdGFvbzlPR09WSGppd2dndGFsZDJsbW1SOWNPdjdpci00blh2aUtJdW8yX0hGM09FVnhBNHo1MkdiT2tydXlDUUZHNFVvTDBxeno0V2FOR0tzb0ppbG5VZXhVQlI4STh2cUhDT3RTeC12WjRxMy1GR0hmY9IBrAFBVV95cUxOTjdETXdKNjA4dXE0UWFOYm1JZDhTbFFQZ184LTlyMFg1ZlhvTjRjMHBNal96bEhqTHg1RFp6MzRHU1Y1WVhDZUpnNld0dV9TTUNWR2h3enZZVF90d0xDaHdmSERsZGZfamJCX3ZkZlhQT0dadHRNRmF3SG02RDVIZnhzZFU5cDZoa3lBWE9DbFdDRVc4QzZMTDEyTVhIeU1uQ1h5YVF0ZFBGcDV6?oc=5",
+   "time": "2026-12-03T18:09:00+00:00",
+   "cat": "সংস্কৃতি",
+   "lang": "en"
+  },
+  {
    "title": "New Town Residents Protest Daily Shift of 170 Tonnes of Dhapa Waste to Patharghata",
    "source": "IBG News",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2dWSTIxcGNiaXUzbHNmNEZMME5JNVRubHNNclNpeWlreU51ZThDYnZtUnZMOHA5djQ0Zm5LT1dmR2kteHl6VE9nMkFCc1pBVHd1dW9uNzI3M3ZOamNOYkwwLXZxbGt5SnU3Zk1ndEpwS0xURE9Bd0VLMlgwV1JFamNLVnpGVFNZeFE0Q3ItOTZzWjdnNnIxRThuSWtKUkZqbEkyNU9wVXpNanB4MEdENGlabUc?oc=5",
@@ -1146,20 +1522,20 @@
    "lang": "en"
   },
   {
+   "title": "শহরে দিলজীতের অনুষ্ঠানের আগে শুভেন্দুকে খুনের হুমকি! কলকাতা পুরসভায় এল ইমেল, তদন্ত শুরু করল লালবাজার",
+   "source": "Dailyhunt",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNQlUzWlYxc1BvRTVWWFo0amtEbUR1WmZNd3FGU2pGRTlwWFNqNWhJSUNKSUVENWU3RldkMjNHdVF1YzJFUE5VQnJ4eUM1ajRRMWM1bWlFTFYxY2tiZHZ6RGtuTm40UWJhbXlkY18tSjRpY1JjNFZ2VE5kWjltT0FOSXJ1TVdsdGtxNkZUTGZVbVRNMTlEdU9xcmdhYTlFUzlHaXpxTk5CSkVVdC1hRDFtNFlRSmJrLTZtSE5fOFVueC1uOFNLLVdheG5pbDFCX1g2bDJtMEcyRkxOVmRsdUVOZ3U4ejZJcEZpVHF2a1JLWlpxNU1sWndVdFQwTmlhX0NhRHBwQnhHQW54MWo1cGdlTkhFMHVDaEJpTFZOWHRPSGdYY3VDOVVSRmpKMkl4d0E?oc=5",
+   "time": "2026-12-03T17:14:16+00:00",
+   "cat": "শহর",
+   "lang": "bn"
+  },
+  {
    "title": "আমেরিকার বাড়িতে গিয়ে নগদ টাকা সংগ্রহ, বাংলাদেশ হয়ে হাওয়ালা; কলকাতায় ধৃত ১৫",
    "source": "AajTak Bangla",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNDdKODk4VmM3Qm95N2J2dE5BVVVvZjl0Uy0yMHY3ZmwtaUNEQmZZeTBLT0lrdEo3STdZb20tdGJlOXlOWnd5c3RmS3ZuVkdEbHFZVUJ4bHFNNjhIa0dNR2M1UWd6LVAzU3FKNm9CcmxJVkxlR2hvZVpXelQ3bDF4QUtWc09BMllJZWRpbnQ2UDJ3dlVWUlJCakh5ajZySW1ST1RFekhzVlpYSjBNYkZseXNWaUtGMmx2VDhVSGlaQ2J6S0ZWZ1I4MkF2a1M1Si1qSGNTTXhn0gHbAUFVX3lxTE12b1p2LTlnamhOdEF2WVBFOHotQ3R6NmhkN0ZwVFNKbFVKNnhoSW9jaTJfblY2ZF9PVXEzQUpIREdOWFhKZzI1QVNjQmlqRkRoZWpBUUxMVnZPU2VLNW5yNGJxQkctWXc4OFVEYzBibkQtOFhCeTkyMEFpZnVNLWtsZzhhTlB6VlJoaTdUak5KVjc0QjhqVXFtZVNfakRnLTdIMEJGeEpBeTJIbE5XNS11Y3RLbjlmT3FCSnpyRHdCNWFLT3E1Qi1CbGgzaXpUNktWT0hPTU9oOWRHWQ?oc=5",
    "time": "2026-12-03T17:14:10+00:00",
    "cat": "সংস্কৃতি",
    "lang": "bn"
-  },
-  {
-   "title": "Kolkata feels the chill, temperature drops by two degrees",
-   "source": "The Statesman",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRnR2Y2U3QXhqRlBUNDdRRU81OW10a0hxeGV3SjdYN25Pa0xBdVoyNl9sZXd3VVdYWjNKUjBla0F4bHowYUozeWt3TlZNZC1jV2szZVdObkYzV185R0pwclgzMlBjNlI3ckY4SFZBdl9uRjBGUnZxQnhrTGIyM1V3RmMxS0dEVGRYVlVKRXQycUQzQ2FLZml3djdkaTNVLWJERG1KMUN5dmtQa0NwMjZkNElhN1o5ZEXSAbwBQVVfeXFMTzlnMDM2UWdhRWxwWEx4U01UdE9SNDVwZHZERHRWOUpCRVQ5YWpJZTgyTHUzaV9LQUI1MWZyNjIza0lFUU9SSjNzYks5R1BHdjU0cXY4ZVdNWWxPMUNvOVAzWWF6QUxDaXFCV3V2bWVkRmdOTkpEajBMRVYxd2RXZjdwbWRqY3E3eFJOLXc5Ul95bWUyVWMwcjN5c3dwaElqWWxuT0NiVFc1TEJVU1BpTXR6UjB4ZHZWSF80eXo?oc=5",
-   "time": "2026-12-03T17:03:00+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
   },
   {
    "title": "Calcutta High Court: পড়ুয়াদের ভবিষ্যৎ নিয়ে ছিনিমিনি নয়! বেসরকারি নার্সিং কলেজগুলির আর্থিক সক্ষমতা খতিয়ে দেখার নির্দেশ হাইকোর্টের",
@@ -1186,11 +1562,11 @@
    "lang": "bn"
   },
   {
-   "title": "Indian Railways: রেল নিরাপত্তায় সচেতনতা বাড়াতে সোনারপুরে RPF-GRP-র যৌথ অভিযান, প্রচারে স্কুল পড়ুয়া ও স্থানীয়রা",
-   "source": "News18 Bengali",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnJObDVUQW1hamhzT3dkem1acGVFVGs3Ym1CUkJBN2Z4UlZzMDNZb09WTy1yWVVzcW5YdExUaTFzekJ3NGhIVlF6al9CTUUxSzhYeXBLbGlXdzR2eGd1aW5Dak9pbURhekQ3R0w5Yl9fYWhFRnhUdXdqcVI0ckt6ZjFDWGRkUnpBRDJBUnlZOUszeFlsNllnTkk5U29mdGgtbFRYVWlrOVJRWkFJLV9FV3dpT2d0UWgxYkNkWWJDU1dILXJVTmJj?oc=5",
-   "time": "2026-12-03T15:50:00+00:00",
-   "cat": "সংস্কৃতি",
+   "title": "দেশভাগের পর কলকাতা-মুম্বইয়ের ফিল্ম ইন্ডাস্ট্রিতে আসবেন ‘হীরামান্ডি’র মহিলারা! কবে শুরু হচ্ছে দ্বিতীয় সিজনের শুটিং?",
+   "source": "Aajkaal",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRU9PcVV0MDdXN2NLNktQZ3gtaGNyZDdobWQ5a3l6NkVodHN0VWNRd0Myc2c4Y1h1cmt5bG53WXpGZ051cHlLVnpud3ZHYUhPTlZpUEpGUFJCczU3VTBWUC1iSlFLZnFiN1Foa0VSbHZfeENPdGx0U1p2Mlo1MnhRc0plNExOdVhfak5iRUd5SXJ2VVNIUjJiY1VNQ0k2NG96eERSN2ZhN0UwVjd4ZV9jZnJLcWxOOFljU0lJ?oc=5",
+   "time": "2026-12-03T15:56:00+00:00",
+   "cat": "ব্যবসা",
    "lang": "bn"
   },
   {
@@ -1199,6 +1575,14 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYTZxYTVHU1gxdjZObkw2UGRzUFpVUEpzOEtkSHpWdUY4Tm1tZHYxTDllZFBiaUlOZWNiTG81Z1RvVktMc2xFYnZKRjlvRFBHLVppVTBxQ0dEVEZzS2VmVFZLWHhkS1BEOEMwMUpUcHlRUmFKbjViODNQSDZBQzVqS2pJaS13YnpBQzZBQ0ctZUZueV9scjZuUDdjQmNZWDVWRnVGVFA2M2hJNzduN1poWUNKLVRQek9UT3p5OFVXbVUycWlJ?oc=5",
    "time": "2026-12-03T15:46:29+00:00",
    "cat": "শহর",
+   "lang": "bn"
+  },
+  {
+   "title": "চারটি মামলায় রক্ষাকবচ পেলেন না টুলু! গ্রেফতার হতে পারেন ‘পাথরসম্রাট’",
+   "source": "Anandabazar Patrika",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVWtnRlpoMWdwcTlGMndmR2ZLU0p4Z3ljTGJZbUFXVnphRHdJekF1TW01a3hJSFZabWdtU0NnQlZWalNCMkxuRmI4Q2tZZGhVTkVnaDRJNGhxVlRBR1Y1dmNmazc3Zm9kWFdIcDdIN3lha3VWYklJRkZQaThKb0VreGR3UG1xal8xTWZ6dW1tX3ZtbFMzeU1SODdhNzhoVlpvRlRxMlNRcHN4WklMYnN0WG5ZTEtWNG1vbHY1TDFSNGxmZlE1SkEwYWVtUm9yN1BmWTRTRzE2b29XUdIB2gFBVV95cUxQVWtnRlpoMWdwcTlGMndmR2ZLU0p4Z3ljTGJZbUFXVnphRHdJekF1TW01a3hJSFZabWdtU0NnQlZWalNCMkxuRmI4Q2tZZGhVTkVnaDRJNGhxVlRBR1Y1dmNmazc3Zm9kWFdIcDdIN3lha3VWYklJRkZQaThKb0VreGR3UG1xal8xTWZ6dW1tX3ZtbFMzeU1SODdhNzhoVlpvRlRxMlNRcHN4WklMYnN0WG5ZTEtWNG1vbHY1TDFSNGxmZlE1SkEwYWVtUm9yN1BmWTRTRzE2b29XUQ?oc=5",
+   "time": "2026-12-03T15:45:22+00:00",
+   "cat": "ব্যবসা",
    "lang": "bn"
   },
   {
@@ -1218,35 +1602,19 @@
    "lang": "bn"
   },
   {
+   "title": "Bangla News: হারিয়ে যাওয়া চালচিত্র ফেরাতে মরিয়া নবদ্বীপের অর্ক! তুলির টানে বাঁচিয়ে রাখছেন বাংলার প্রাচীন ঐতিহ্য",
+   "source": "News18 Bengali",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYWI0c1BZYzliM2JtTlM4TnRiQXU4RXdxZTBsYUhPX0pkQmZUdlExektzTWZXUXRMYmM4S20xeG9JekJnREJSYnVRVE40LXppdml3MWUtcW5EVXY1bjY5ZTIycENPTWhIdmIwYlVad2hlZXUtYWtFN0Z1MVp5NGg4NTlHTFZzMElfblhhNFpXQ2FmZ000T0ozNDFSazFlMjNaSGN5bktWWkIzT3d3djQxeHRZOThqTk9YTFNHUnBOU2tpQVBtUngzSHlTdmZ2dUZRcUNxcnhscEZReUlLbmN2TkVSUW9hcDRlS0prT0ZVZ3hPNlJqZ2FxY3FhOF9NRWNOOENrWEdDVVhSTjVQemk5bQ?oc=5",
+   "time": "2026-12-03T15:17:00+00:00",
+   "cat": "ব্যবসা",
+   "lang": "bn"
+  },
+  {
    "title": "নামিয়ে ফেলুন মোটা সোয়েটার! দক্ষিণবঙ্গে রাতারাতি তাপমাত্রা নামবে ৩ ডিগ্রি, বৃষ্টি কোথায় কোথায়?",
    "source": "Bangla Hunt",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaTRVclhVNmdpV2E3ZkxhX1VmVHk4Vm5UTVk5aWQ2ZTV1V3dhR2VvTUcwLTN5bTN6dGV5S0duTkxKRk92VnVSWG5FZ09YaVRlZl9neDljOUZfNW5LdEVyeWlvZDlZNXJfVnNSLS1ZVURyOVNYWVhpd0c0Um92RTc3aTVBY25ERGpEcGQtVUlTbUtVTUhaS2hUbjc1cFZsa3BMYWRhWEhGcGQ0d1lkeURz?oc=5",
    "time": "2026-12-03T15:02:41+00:00",
    "cat": "আবহাওয়া",
-   "lang": "bn"
-  },
-  {
-   "title": "Nabanna: সরকারি কর্মীদের ছুটি কমল! পুজোর ছুটিতেও বড় পরিবর্তন, তালিকা প্রকাশ রাজ্য সরকারের",
-   "source": "TV9 Bangla",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOUVibkM5OHhURG9VVnpGdFNZdTRwOFNNZV92aU9VYkN2X0lpa29OV2poRkNWdWJPQlFsU01nNF9lNkV5U1otbU93d2NGQzRsNmx6eVhvc184Q2FZWFF4X1JDZjZfcUNBSUtzelpobHBOODFXN2t6QzZNNTB1amx6V0FKZndHVW5ma282cnk4Z1Jva0cwek9jemxxUU56c1BPTGtnVEx6dTkwWjhHMk53NUxkalc5dmhGNVhWddIBwgFBVV95cUxOdjhpQndZUlZRQm5BZFlfNXdKbEZ4Vll6TGhXSWZlSXpxSjFsLWNvRzFiUGIxQ1NFa2JxZzJpejBFMm80ZUxPN3J6UWwxbWcxd1o2di1RQUN1a2tILWpCTF9uYldpV1NYWjd5NXpNWTJHN0tmWmRyVmFvSF92OXc5ajZBN2NJeVVaMlNVRDJpMURQZlFzVUdOM0M1ak5hOWZmeDdWbEVOR25US0dpdU5QZEpIdTl4WlZqVXZiZUtIUFZyUQ?oc=5",
-   "time": "2026-12-03T14:55:54+00:00",
-   "cat": "সংস্কৃতি",
-   "lang": "bn"
-  },
-  {
-   "title": "West Bengal Government Holidays 2027: পশ্চিমবঙ্গে কমতে চলেছে সরকারি ছুটি! আগামী বছর দুর্গাপুজো-কালীপুজো-সহ মোট কতগুলি ছুটি কমছে দেখে নিন",
-   "source": "News18 Bengali",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnlfNVo3aDRVRlkxYTVEcGx4Y09samZwRDM4Sl9kcXFjSXMxcDV3T0ExVUJXVW5EVUlJRjJudlNSVkNDQ0lJSTEyak5UbzVKRElxX2pBNHhWUU4tV2hIbDN0YlRXN3hJVlJOUFRxZTVoWlNQZ195M0I3bFMxaXFqU010S2hjMWtQd01QdFFLWE45bVNjVXBfeGRMeFphWVpRN0tvZTlxQTdBZ2R5WjFBN0l4RTBXN1p5X3QwWWoxVjI?oc=5",
-   "time": "2026-12-03T14:53:00+00:00",
-   "cat": "সংস্কৃতি",
-   "lang": "bn"
-  },
-  {
-   "title": "কলকাতা বিমানবন্দরে মৃত্যুদণ্ডপ্রাপ্ত ওবায়দুল কাদের, ভিডিও ভাইরাল",
-   "source": "Channel 24",
-   "link": "https://news.google.com/rss/articles/CBMilAZBVV95cUxOZkpRY29oVUZ2N2ZpTkUwMXA4ZHV4QV9jbHZodEt6SnhPU0dGV3MzNkpSWHg1RFprOFlGRWMzWW03dWFhV3p0VTl2SHFxelRKWm1qMzJ4TXlZQ3NqYkJmUFdWeGVDY2JBZzFIdGNUMndjSEU5VThWZDk3XzAtUGNaX2FXdDRnb3VIWm1ybE51bzV1cHkyNUZ6ZlRJallHX3ozc1ZwS1Exd1dibkZVbnQ5Z05VdDY1LW9QdExCU3hqbkNRVzBXT3dROGpsejZRU2RRRDloR3dETzBpdHh4SlM2QTktckJBRVBHRllBS1FKTXZEQ21vRmdVMXJ5TWZHdEpoamkweEZtNGRla3BjVWlOb25XWnF6dHRCY05KNURZMXFKbzB5VXdYY0EyVjVVYlp4UW1nMmJQSjlQX3VsYkI0TVdIQ2YtWk51SDFkWjV0OTgyTzAxSHU2NFlyLVFwd254WlFacG1WbDdOaURzY3FsTmRDamc5c2huRDFHSjNyOXBjNzdyQ0tRSEczelFXMFVSaFJVWXVkdjFiOWdGWkhCRmI4c3BCNlVWOW1uNnVCYl9Rd1prbGViWHRJcERUcXZ2MU1iR2pLWXdVSjdUMmlSV2FHaHRMbl90MTRiMFd0aENIaXpyazRsb2RTbVA3RnJyRlpRS1JMSUtHNThJTjlKaEJOWXowVEllWnB6SEI2Ui1ISm1qeG95djRlaktCVlZhSmJ2TU5GTkUtNFM5SWlCN1VCMGNCR0phSnBZZ1RCR0hPSHgtcUQ4ZU8xSVlUMk9mWjdlakt4X0tqNUFPVDJjZzJBNURTVTRFWHRaX3poNDFIMHd6NUQ0RkYyLUVhU1AwYkxrb291QTU1bjRpaHByQldPNUZrbDJvR2NubFcxbG01eDNsTTFDRko4eU5xRjN2MDhZR1BnUkViYUxGRi1VS0lfb1NfQU5zQWxJTlB0WWFod3RYc0ZWVVp2anZZV3F3aE8yR2h3VkNiVjBFOFJHTjNISXZpSHRvY2NqOFItcUc1ejF0Vkt0S3ZocFN1R21obzdHNA?oc=5",
-   "time": "2026-12-03T14:47:00+00:00",
-   "cat": "সংস্কৃতি",
    "lang": "bn"
   },
   {
@@ -1298,59 +1666,11 @@
    "lang": "en"
   },
   {
-   "title": "Kolkata Ring Road Plan Puts Peripheral Real Estate in Focus",
-   "source": "Construction World",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRVFQdVd0X3VxN0cyaHNjTEFWZm41V1d4YUw2OEFMMXNxMU9WdTRjRnlRTkZUTnRSaVZJeXZKTlFGbjFIVmZUWl9yNzNxYkZDMmNKejN0cFNsNS1yb1pVOHNta213Z3ZCSmlGN3h6Ym43QjhCOUt3dE5WRnpvcE9hYkpxWjJjUW1TX0Rmbnp1OGlKc0NRekppZ1h1bnVsTmFZakktczBqcVBmRlFyR1FYak8zTTBpb0kyeXAwdk9ZTXhCWXJwZnBaNmlyZXR5MzZLeGRNWGhyTWE?oc=5",
-   "time": "2026-12-03T13:09:06+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
-  },
-  {
    "title": "SC sets aside TET exemption for some Tripura teachers",
    "source": "The Times of India",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQamM0NW55clFTOVNlOEpFc0tLT3BkQ3VjdlhpdFEtOTFEbnhMMENWYkpPaFBQLVdQNGpObFNWZGtLY1F6VTlad1RFbUh5SUVLNm1aSmw1NmVNMloyWFVaZW8wT3dNdjZxNERhNEFZSHJ4TllWRmVoLXF6cWZ0cmR4NDlZMU90VmlFTEZfd2JtNXdSd1dKcjVOMWJCdzZxbDJtSlZsZDhjdDFrSHJURTJNbjhReE44RHlXRHlGQV9SbEdXWkppNW1j0gHMAUFVX3lxTE1wejl1Rmd0X01vbUMzUldLcGswYndYMTg4QXMwcUI5NThXOTc5QWMtdW1IZklydUVjM2NOTkQ1VlpqSnFvbDZaNUJsT2J1QWZZS0tZMUMtYmNuUExqVEQyZ0NxR21UR0FFYmhiYXVjYVhTTUplZldqTktOSG5WSlVMUmtnVzFSOEluQWRudU5YS01QZWl5b1Y0OHNVOHFlV21DXzZoQlgxamxEd2JjMmpIVlVUbGZncndIRFZLWUR4Sk54SDZjR0xCaGdNag?oc=5",
    "time": "2026-12-03T13:05:00+00:00",
    "cat": "শহর",
-   "lang": "en"
-  },
-  {
-   "title": "Mahua Moitra: রাজ্যের এক চালে বাড়ল অস্বস্তি! হাইকোর্টে চাপে মহুয়া মৈত্র",
-   "source": "Bangla Hunt",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzJIZmhLOEw2YTB2TVoyNzc0U2VUNEZCQXQ5ZXVKeWFrMDIycThhVUgxVW55ZVl1TFVqRTNUNGlxTG42dHdnTG9RMGVMdmplRHpONkR0NkZkczlzU1daN0hwc1NjRm9zVGk4WXl1d1ZyN3I5dXBDc2l1Zms3Y2kteXl0eW8?oc=5",
-   "time": "2026-12-03T12:59:54+00:00",
-   "cat": "শহর",
-   "lang": "bn"
-  },
-  {
-   "title": "AIIH&PH Kolkata organises 6-Day Capacity Building Programme on Public Health Emergency Management 45 District Health Officers from 4 States participate in 11th Training Programme",
-   "source": "www.pib.gov.in",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GUXR0dlN3QUFVYW5oNE1pU25PT3NxRUJWQTNyZlB2QjFOdE55aWRFOE5yLVR2Tl9KcHB4QU9NbDlaNmlncTl6b0d0TWk1N2lCNWdPNzd1OTlLTVA2cW1GZXJaWUp3NWtp?oc=5",
-   "time": "2026-12-03T12:33:00+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
-   "title": "খালিস্তানিদের নিশানায় শুভেন্দু! দিলজিৎ দোসাঞ্জের কনসার্ট বাতিল না হলে উড়িয়ে দেওয়া হবে কলকাতা, বড়দিনের আগে হুমকি বার্তা ঘিরে তোলপাড়",
-   "source": "Indian Express Bengali",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWNNX3AyaVhnZWd0SjJzZzhzZEphdjFkdHowTkItdnlSeGEycEpQalpwT1hzZm9BYzFQbG9ZaXRyYWdCQklZUnlobUxnTmdtQ3dGMzJoV0dvYXJOMk1oM3l5a1VTQnc3dHExRjI2M3hoeENCT3cyMlI4eW0waXU1N2gyeHdUc3lvVWNZRTQxZGtRbDlILWltbV9veG02UkRDcTZ2ZXZYM19VczF6MGVlTkZ3OV_SAbQBQVVfeXFMUFFjTV9wMmlYZ2VndEoyc2c4c2RKYXYxZHR6ME5CLXZ5UnhhMnBKUGpacE9Yc2ZvQWMxUGxvWWl0cmFnQkJJWVJ5aG1MZ05nbUN3RjMyaFdHb2FyTjJNaDN5eWtVU0J3N3RxMUYyNjN4aHhDQk93MjJSOHltMGl1NTdoMnh3VHN5b1VjWUU0MWRrUWw5SC1pbW1fb3htNlJEQ3E2dmV2WDNfVXMxejBlZU5Gdzlf?oc=5",
-   "time": "2026-12-03T12:31:37+00:00",
-   "cat": "শহর",
-   "lang": "bn"
-  },
-  {
-   "title": "খাস কলকাতাতে বিস্ফোরণের হুমকি দিয়ে ইমেল! নিশানায় শুভেন্দু আর দিলজিৎ",
-   "source": "Calcutta Television Network",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yTlFrQ3lleGJPS2gtUG1Sd1B3cTJiYXd6djV3ODlzT2Ntbld0bGp6RDJCXzV5R045NV9rWkhGUTV2dnFoQl9BdjlxX0NnOV9pbFpkdERMLUZnelY5WEc4WDVscnRjYTBPaUNGUw?oc=5",
-   "time": "2026-12-03T12:26:47+00:00",
-   "cat": "শহর",
-   "lang": "bn"
-  },
-  {
-   "title": "Bomb threat e-mail to KMC over singer Diljit Dosanjh’s Dec 19 concert in Kolkata, STF starts probe",
-   "source": "ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUXNoLWw2UndSUHpBRF9IX2FCZ1VmLUxlRThoZU1UNnROTTB1MGI1X2lZdlYwM2g3WEFIN1RhcF9FR1lhMnI3V05NLWw1cmtHLW14NktRSm5xdWE1RGlJMDhaMWwwUTJZUUk4alBfY0Y4Z2UtamY1bDYwWkRDTHVrd3ZlNDBidDlnc3hzc2Q5djRyQy1zWC0wblBCMFRuOXp1OEpWOU5OV1BoSUtMWktzQ25rLWNVd3B0TmswY1hHakNvNEEzcHVhSm9Bd9IB0AFBVV95cUxPa2doRWVrejdQcW1aeVY5RlB0MW1fUXdYUHdmLTZYaHlHNl90aHpGWEpyd1Z3UmZsanB0VFlwdjFrUXFReW9oQ0NpSk5VdE5MV3A5akxwYkhLVW45Mlowd1FEWFQyeko4NGdkYjZrX1BpV3ZtOUhYc3kweVlzempnNXpLXzJOZl84U2ZfU3N4VTNCeTBQbnFjNHJVLWl1NFFHclYwQVUteE5IUTdWWE8tSnZyYkdrUXQ5WEU4Tk9ESnh3TUpLUHh5X0ExdGhOR0p0?oc=5",
-   "time": "2026-12-03T11:51:29+00:00",
-   "cat": "ব্যবসা",
    "lang": "en"
   },
   {
@@ -1378,11 +1698,11 @@
    "lang": "en"
   },
   {
-   "title": "Kolkata Ring Road Seen Opening New Growth Corridors",
-   "source": "Construction World India",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNW1yZENzZ3AyQ1V2VzNLMGJDX3NlZTZEZENXUzlicnROSU5aQkgxYkpsVHVEVXZ4bEJtLWlfUWFwbHBvVXlCQUNMWkp4VVM3bnRjRFM3a3lRWXhQVGF4QVUxTERLSW1fdV9tSlM5M2FFMkpQTjVQZERpcGJXTGtYVHVYV29PWWJIV19obUFVUWNicTRoWjVDSUNqQ3V6S1JhMWpjWTlsTkFaQXlSOXFKZ3JCaDBBT1hTX3JOTmdVeVk2ck92UzMxY0NXaE13MW44MXd1eXlNeElWVjBxNnlBcXd0YUg?oc=5",
-   "time": "2026-12-03T08:22:03+00:00",
-   "cat": "ব্যবসা",
+   "title": "Sneha Mukherjee - 2026 - Miss Diva Contestants - Miss Diva - Beauty Pageants",
+   "source": "femina.in",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1FlWFVZeGdPSzdSQ2FLNXlTc3hsRVFObTJoMkJMc0NNNlc5YmwxSlR2RTFjWC1WeXhzZ0o2Q1V1VlFJOFpvZ3VsaXM3ZUJ2QmtNMExoWnkwaTdMSkZuS3FZOWxVd2l1cHhuZlVRWVgzZ08xcHRTcENmTHZ3ZmdHTTRUTlFmZzdGVzhBNGVLT1ZuSGxqSTNnLW0yU1lVTzlxenlQd3BWRGM3c2VSU1Q2bmxqZW1qcV9LeGhXLWkxbw?oc=5",
+   "time": "2026-12-03T08:37:30+00:00",
+   "cat": "সংস্কৃতি",
    "lang": "en"
   },
   {
@@ -1391,30 +1711,6 @@
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQmdQWUo5UVFLQVo3ZTFwaS1SZThZV01qZ1VsYUN3UGtuU1ZHRXBkVVRHUk9pTXFITVNxS0tEY0tRZU9lLUp6RDJKOXdyUDJCdzFUSVZFemxjbWJCckZNelFzUzZzUWtveEtHTDc2U3VROVEtWURhTTVaU2pxcWg4UTZUZFFJUjdfckwycnhxN2J4QmZOdnZqODNBYVdlRXNhcEpDNFp2Sy1MUWw2MThVZ2xvb21OdUpxU05IeEFGcHdJRWJobGUwa0s3ZFEtVFM0N05pX0lnVDFxdlUwdTBLMUdNM3ZyVlJQQ25fNndn0gHzAUFVX3lxTE13b2lNY0M0RkF1VGprMHNic1NYVHEtc1QzODhtb2JsRUdUekhTSW9hVXBfcWZUOTQ3cXB1WEg1R3RwNzR4bWVHWHp6RjNlVUZiMDdGOWpfWUROeTBNWkxidV9Oa21kV0FDSy1DZjVQNExNUjNvQ0JLSkc1RkNIckhWcHliUUJPMDNWbVhqQ1NvMjNxb0hYZC1VSDA2U0Z5M1hFUHROYmdDQkdwZWQ1TDhjNXhwd2RmRlR5MlRicGt5VWRnUnJJeVdxNFo5bjlPTVRINkVMTzNVUTh4WEtqU2xsLWo1QUJ1cHFIamNSenp5V1dGSQ?oc=5",
    "time": "2026-12-03T08:17:36+00:00",
    "cat": "সংস্কৃতি",
-   "lang": "en"
-  },
-  {
-   "title": "Gold Rate Today December 3: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
-   "source": "BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemF4WUZWRjA2Um5NTDRRZ1h0MXh4amg5eEJjVUFub0RkQWlySjVwR2tHMWZWV0JTbUx6aDZreHhMMUtmNlg4ajFuNV9oMFBIOG1SMkdtM192eFAzc1RPd3B4UXpVbXl3MW81TzZyQ2E1Y3ZyYXJaQWZ4czlfS1U5QlQ4WEZuSXdCOVA5T1JNMFBDN3VBeDd1U0NxUlhiNDRPbFdHUjRpTC1ELXZCYS15T0dKTGVqME00MnYyMjYtOWJ4b0VGSzBkTFZjTVVNMTN1MVlaYXlsSDN4d1hBUDlScFVyQ0Z5N1VfOXFKaHFiRFBMRF9nTUJmS01kWnVSa1ZlQi10dS1YQ3VxcDFkVGNkRmN3RTd2S05oRzlv0gGbAkFVX3lxTFB6YXhZRlZGMDZSbk1MNFFnWHQxeHhqaDl4QmNVQW5vRGRBaXJKNXBHa0cxZlZXQlNtTHpoNmt4eEwxS2Y2WDhqMW41X2gwUEg4bVIyR20zX3Z4UDNzVE93cHhRelVteXcxbzVPNnJDYTVjdnJhclpBZnhzOV9LVTlCVDhYRm5Jd0I5UDlPUk0wUEM3dUF4N3VTQ3FSWGI0NE9sV0dSNGlMLUQtdkJhLXlPR0pMZWowTTQydjIyNi05YnhvRUZLMGRMVmNNVU0xM3UxWVpheWxIM3h3WEFQOVJwVXJDRnk3VV85cUpocWJEUExEX2dNQmZLTWRadVJrVmVCLXR1LVhDdXFwMWRUY2RGY3dFN3ZLTmhHOW8?oc=5",
-   "time": "2026-12-03T08:01:20+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
-  },
-  {
-   "title": "Gold Rate Today in Bankura: 22K & 24K Gold Rates | 04 December 2026",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YS0RDVFZlSk9lQnZ5U0xTM29CblRNSnJ0T2wxLWo3U1RHZmdCY1RrakFmQ01tMEdJZFlUZzVwREU5c0lWWlRqQTc4RWIzV0J0NVJISUpzTUk3aWF6a1FWN0p6d05wSUh6aU1HMXRibFFJeFk?oc=5",
-   "time": "2026-12-03T08:00:00+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
-  },
-  {
-   "title": "Winter tightens grip on Bengal as Kolkata shivers, mercury set to dip further",
-   "source": "tennews.in",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNallnLTZTcl9xb1BhZENkZDd2b0RrelFxd0dVQkw4ajVscTRfT29CZWlFX21yc3dCdnEzeHVZdjJIODJLNjRYOWVVUzFuREJPc1RxbUVWb29WclBXd24zX3NSNlhhRkJXdE0wYjl6dG5CTDhKYXE5dGUwd0trcFFWRjBvUUNaWjVpNC05c18zTlBHLTZSMEJYUk9kUlg?oc=5",
-   "time": "2026-12-03T07:43:27+00:00",
-   "cat": "আবহাওয়া",
    "lang": "en"
   },
   {
@@ -1434,30 +1730,6 @@
    "lang": "en"
   },
   {
-   "title": "Incessant rain pours misery on Kolkata, adjoining areas; waterlogging, traffic snarls disrupt life",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHp0bUFBQllDNE11NVVtVG9yV1ZidUxWQ25Dbm5RQ1kzdGZfREE5ZU9fOHRKaHFvLThqNndid3FnZ3o4NW1IY0dLRVgxX0V6XzFFcTJkemd3a2duRXhQWHJYUUhoelRWNG1saUFrc1AtWjNTODVoQWxkaTFYc3kxVTJMOU8xZEtGMl9NbHNHbFNXOEtBS3E5N3I4MHpna3p2bjBsZUhDdEFXU2Q4N3hxbHVXVk5SRmw1aS1EajN3?oc=5",
-   "time": "2026-12-03T06:23:12+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
-   "title": "Andhra Pradesh, Telangana Weather LATEST Update: Low Pressure To Bring Rain Till December 5, Telangana Turns Colder",
-   "source": "Asianet Newsable",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjJxVFkzUm90UGlKdjRCVG5JRXZKN2hscmc2aFFNdlNIUThtV3ppNHp6VWV1Y19aZWkxVHJRX280Wkt6ZFd3Rlp1eVZKSW8xU05hLW9pSGtaSmd6Rmd0Z1NvNTBEVHJTMlhneE0zamtudXJWaWdZb3BteUFuWXI4NDhtN3Byc25raDJEZHNqbkxzNmZsUFZJeEFfRmNjSTRzd01BNTBjbUh2OU85V3ZKRGhPanpISWZQOEQ3dUpaOHYxNk9rOWFCbjlaT25ydzlD0gHWAUFVX3lxTFAycTRxMF9MWEE2RWNxQ3BHcmc2N2xqdmRabnRBSFpfRXlfc0ZoWnlZQkMtUzlSaHF4YkFzeElVMWpCNmdMRnNBTVVpWWZjN2tDR09FTWtZdk9TT3JoTzB1Y3NhZmNvV2lkcGJ6T0FxZDBQRWNWLTRHdG5uYktTa2VPVUdsamlHa3doM254dE5qSW11NmR6bm5EazRZZ3ZpTXZ1dEQyOE9Ra1ZlYUR2c1J3bkpyenZRRkZvRzRsWFc0Ml91TnBFSEVkZVJIZUJodm1ubzM2ZkE?oc=5",
-   "time": "2026-12-03T05:41:05+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
-   "title": "Chennai Weather LATEST Update: Heavy Rain Alert In 11 Districts, Check Full List",
-   "source": "Asianet Newsable",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSUZKQkRVWVpEMjVZSFowTDI4WEdhVk5pS214THNqZDlkVjdEaXQ0blhXR3RnX3FHSVVObVdRMUs3a05wUUticGxUdURFWXRZMmQzQjFpVmdvaEZUWHZ3SlJLZ1BPX04wWWxuVmxSamtsaUZuc1ZPY0MwQlZBWDRWa1BDTm5JdTZGYjJhOGVONjJ4UzdnMk96Wl9tcnhkd25aZHlTMkdLSmRDRHlfR2Rublk0NU5rTDMwdzkwRUJfV2wxSWQ5bjZqQWN1VnFueDRLQ1pjekRB0gHbAUFVX3lxTE9Cc0V1QzJuQjBnQ3pSdmtKeVBKOHRoS0Vqb214UElGQWEzX25iN3BBVVZSenRZaUxpYkFvSmJ3NmpKa2hSQTZkdkZMalBfVVlEaEpjT1o4VlAySU5iNldxS1N0Um1HV1k3SGFlNUFGMnpsem1CSTY1NTNhcFV5eFpYTXhqT3dxTkloXzZuQ21US1JZbE9tU0YyVnYwZ1Y2OHQ0dzB6cXQ5U3I0ZXc4dW83QktOUHRzaHdEVnNDS2kyQUVsdXlibWFWZDFhUTRyT3V5YjItU25BS29raw?oc=5",
-   "time": "2026-12-03T05:31:41+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
    "title": "Kolkata Comic Con 2027 Returns on March 6–7 at Biswa Bangla Exhibition Centre",
    "source": "TechnoSports Media Group",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Xb2tQdFptbDJjSFhfeXZkcjdBOEF4MUlRRUxFSzNPb2hROTVnajFsTUlESWtzUE16TGttQ254amdqUVFxWE4xZ3ljQmdrSnAycnBWR0FoMkhScHpSN2g4?oc=5",
@@ -1466,51 +1738,11 @@
    "lang": "en"
   },
   {
-   "title": "Kolkata Weather LATEST Update: Mercury Falls To 17°C, More Cold Ahead In Bengal",
-   "source": "Asianet Newsable",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaGMzRGItaEhpQ1A4czA1anBwbTk2QjhtRU1ycUJUTW43eFhMcW8xcUNBV0gya2RjOHV0X0NwZ21aeEUxRUliMWNDRkd6U2hwYnJ2aW1XdnE0ZXIxeWU0TUZiNUh1d0xaUHBVQkJrSjQyNTVhX3VjenRhTkxGSWM1N2hDWjJJTHd2ZkhkT1JMMWNCbkJfaVZWX0N6R2ZmTloxLVdzX01sX0FEb3h1TzV1SVBHeWY1eTdSVXU0clZaTkE3VGs5ZFRySThYTWc3Z0h1bkxvZWpPUDhfN25XVjk4Z3haVnFyQdIB6wFBVV95cUxPVVhabWlzZ1hXQWxZQ2VSeHZCSkw1LWtqWEdfbnM5QUp1Y0RBbGNSYjNjUmpFOEowTTNvT0VVbUw3NG4xeVhDLXh2SlhKMGdpTU5lcFlkdS1ONDNJVUFrSjZ3R3BDZlhzYTRBTzlaZEZrSkZNN3pvNEppREVJMlBQRnlzZEJTRGFZUG5vbHhpNnVQZ1F5T3V2cGZ4MEdrRS1LTGZZUVF4eWFmVnlDUUNvRDNfdFAwakd4QlhwcUROdWpCd3pfT0F3Um1CS0J0VFpGelJYdWZvVVZ6YVNmZ2F3a3BFOVhhV3FoTVhR?oc=5",
-   "time": "2026-12-03T04:51:02+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
    "title": "Stories woven around festivity and unity",
    "source": "Telegraph India",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHZPdFhhRHZQSWxUQ0FkVjJZV1pHWlpyTjVjTXBiUEVtZXUzZ1dweVVHclVUVl9HWGlTcTJKYXNRbENCdU5oaFFUcjgxNGIxT0p1YWdsM3FENm4tdHB5MjdHT2VnTnAtOFRoY3AyRlh4c0FLWVVSbWZoN2R5V2NacjRXY2dHQ3VEWFloVnliOUtjMjNlSm54WmZzWkFLZ9IBowFBVV95cUxQa0NiYkRTZzN0X1BwMHV5Y1N3cW1KT3V5ekFYQkZ5bnhoSURQX0hEYWlBZk5XNnlyRVNsZENJOVZWLUlHOGRsM1MwNGFLOVJSbjNSOVNDMG1pb2RVU29VUzlmYVE4dVgtb3FiWW1WWVg3LXhEbjJ5TEFfM3lfNUc4ekt0T3poanZ3OGkzWU1XSF9sWmc3ZjFESFRXS2VyNHh3ejZR?oc=5",
    "time": "2026-12-03T04:48:32+00:00",
    "cat": "সংস্কৃতি",
-   "lang": "en"
-  },
-  {
-   "title": "China working to resume visa services in Kolkata 'very soon', says consul general",
-   "source": "Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUk9DZF9OZFdfeURaWHNPWWRBYWNIRHI5c2MycU52bjZzMzRhdDROTkZtUU0zcTFTb3hpOVBkeGZjbDItVWw0eE1kM1AyMnVmLUJzSWVSVV8tSzZLRWYyTHU5STI1Y0JjcWhIbmM2aGVyb2k1U2RCRUNfZUNzVzZpeFc1RWJYUDdVUEdXY0dYZTV3bmUwWURwaUZ6MnpwZTRRNEtKUFlBV0JuMnNkNHpwYmlxSlhMWEh4ZzN0dVhxMGZJZ9IBxwFBVV95cUxPczZaWUlsQ1RUM21CQ0FZaUxlQ3hGekNUR0pQb0xtRVJsYjFEbXhyTk1YQmV3b19oNEc3R20xQ0c4LVpqXzI5UHdaZnJMUHE0bGtsMXZZNy1nTFVWY0tvMGZ6T3BIUFJEaEY1ZjN6RGtqRzNvQno4Ym1wMllVelFRMXpkQ0RCN0E2enNXQm5OYXlKYjA4SkUxZzVucW5VeXc5T3JNYmxUN2Y5MWZKRzMyREQ3RE96eDVlSEF6bHVWbktzR1lteHA0?oc=5",
-   "time": "2026-12-03T04:38:56+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
-  },
-  {
-   "title": "Gold Rate Today (December 3, 2026): Gold Prices Extend Gains; Check 24K, 22K And 18K Rates In Delhi, Mumbai, K",
-   "source": "Times Now",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQN3A4dHJEUlo0SjZJeS1NcEU0eEp6Uk41TGx1ZUY3eDRRSG9xR1d3Q0NVQjItVGc0ekRZYmpzMUtFa1ZUSnNScHZfejFaMWUwck9kOGtidFptakZ3d2hZSmd5ejd3T2JOc1hsc1FKSW9WdGtRb2xGNTNUVHFKS29scGVhOEpBb3dYWVRyT0lJV2hjOXVmVTZrV3ZOUXNwaUJWQjNPcEpqNjdTS3pSNVhzOHA4SFBQaWZLNVI0bFJqd1pXUGRxeHF2dlRQOUFMTG9mSUt3QWVqOHEzckNYQ2w3ZHVJUVNsd3JKMkx2TEFzTW5sWG0tNHlrN25ZRXRNR2V4WjNxdXVIQ2JoWE4xdUE2M3k0ZWV1THR6VXZNSXpKOFdyeXdRNlg5U21FUnA1WU9VVW5jMjNJZDlMd9IBvwJBVV95cUxPVDUtX1lvYlhwUTNoWmVLUlBmZlpFWTM5OUpiR2hyOFdiMHJiejBDdEsyc19raFdIMkNMZkVkbmE4SjR3WnljemFCZkVjTVF3WkVBMjctdnlzb1BmdDNqVDZBc181Mi1BVzNqaXhkaEZVSWtPY1JMUVk3ZmxnQURtWHhGdUwtS211NUthM0l1RVR1R1Q4VWJsMF90QVhVa0tiUmJPMzhjRWJ1Mk1Ta0RiemdrVFl1MmltbTlUZTBxVXJQWnkyckFzU3BsSWd3VVRBX1IxRDhqV19CZWp5bjJ0cGJqbW9VUWhEQXowUGo1MWR5RkdYQW85V1hvdlg1SWhfakFjRzk2VmlBZkRjVjRVdTBZekZGQ3dQdnZVeXNrZTNEY3dTOHNhRS1DU1VEWFg4blNVeXR1anZmR1BjTDc4?oc=5",
-   "time": "2026-12-03T04:29:07+00:00",
-   "cat": "ব্যবসা",
-   "lang": "en"
-  },
-  {
-   "title": "Rabindranath Tagore’s Visva-Bharati now tends to 32 rescued cattle heads in gaushala set up on its campus",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQY2k3al9ra0FpSXM5cEJBejk2N1ZQNS1veUZONE1SWWpqeVJKM29NTjNQbUdsUHJFcDV3ZUtKZnpjLXVkbl92QUV6U3NPMmlYRlN1cWFmZ09GTHgwVEphRW53VDQ4RzNtNl85eGdtSjFBcFoxaUlfYTNDZE5hcGp1c0E0TlFmbVhFVjE4aG9KX29wQ3hPUVRkeFlVTzB3ZVQ0Z1dQeUMtbVMzRXkzYWVITGJQT3Y0TkVhQ2F4YWIyYXpicTI1NjRIcE1ra0J6cUhFdnROTTlkSnFYWGtncDNoM2syb0JQTlN6M1dNVzdseVVGa20wMnAxR1hVSGVRU2huUG9fR0xkMGFLaDBMcXpZWWNxb0dXVWQxR2hXbE1sV21nRGJIUEtzd1FwS0RId0VMTVpiNm1uUTBhcDRMMzlYQUM2dFk3eW95eDZPVFpVa2M5X0FoVkU1dVZB0gHfAkFVX3lxTE0tSkdia0VrbExRQ2Z4cHBkRENIdVF5NWh0RTM3ZmVPeGN6Q3RfTy1reUhxY0RwMGlBMGljMFhtMnRDVWlhVlZORENBVk1sV2NISmRMcjBqSVo3eEtaSTZrX1c4SmVsdUVpVXhXb0R2anRCWFRROXc5N1ZJZEtQc3Q0WEVEem5JQ3dseDdGV09uU1dTMms0aVhKLUxWSm12MVhpaDFBSzhtYUxXSjRHR2JMN0p3ODJ1MnFpT2JLVWR0Q3MtdHQ1QkFDZldRN2Uzbms1MU8zV3ZRQnBmWmJPeEdKOWt1RE5MSUlEb2dIaWJGM3hsMURZbUxBY3lVN2k1OEpCejVUN2FMM1BwenI5NG1kOVo3WmdVcVhhU2R5ZEFkQ2hRaFBYVXdwUTZBaGM5SE8tNFFVME5kUGNMZ08wWFpYMXcycXhRdEpNVVJpeUszY083QlFYS0lVeU53RDJHSQ?oc=5",
-   "time": "2026-12-03T04:19:00+00:00",
-   "cat": "শহর",
-   "lang": "en"
-  },
-  {
-   "title": "Six co-working firms set up industry body IWA to boost flexible office space ecosystem",
-   "source": "ET Realty",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaW91dG1SMENVa1E3NGt5U29iODdYbk1GTWlhdEZETWdPS3lZaFVsWXQ1cW5mbFF6c3Z5LXc3eHBmVjBvODQxLU5HMzE1UlU0aE9pLUVJUmx1ajlYQ1BTTlhuclJsQlFsWXJiSTVTMkdyUllSWEZVeC05MDdxd3ZaZ3F3aVpBZ2xYSEt4SUdiMy1nRlZvbUEwcm1pUzY0YU1sd2FVQW9IWHlxNFM1eExNUnZOR2ZTc1lLclZsMmw4ZTVkeUFrNHNhcjItVUVrOHU1OGJkWndNRUlKbkc2WFduREZPSXVOVTUzbFhpM9IB8gFBVV95cUxNdnBmZHVEZG82Q1Y2Y1FsNlU1MXduSXBZeHVYTHlDZ2dKSHFuSVdHTzlYcmRQTTREcTlWY2NEQzl2b0hlVVRJdE9Cd1ppdS1XMS1mMGpPLWdjU1o5YVJEQlFxbWNTYmlUSldndDhpMzBKVzYtdDQzZlY1R25JeGJOY2RFSUVZcjdsd1hQUF9DbWliRzF6NkNtamw0R3E0VXRsMGNCdHkyNjJrYjFJOGM3RGVPMk5odVhjMWxiV3kyTmtVSllqVGxyclljWERHWUpjX1hqZHE5RFV2WEhFRmxsNnVxMW5NdnBQNGlJLUxWTHN2dw?oc=5",
-   "time": "2026-12-03T04:18:50+00:00",
-   "cat": "ব্যবসা",
    "lang": "en"
   },
   {
@@ -1530,67 +1762,11 @@
    "lang": "en"
   },
   {
-   "title": "Central Avenue cave-in slows Kolkata Metro traffic",
-   "source": "Urban Acres",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1dG53WUlMUXRVeDhVQ2dRVFBUQkkwRE9laVlnU3F6OWpWS0lwNHU1akwwckI2VXlBallpa3R4eDRFbk9hNEp0RWxtTUwzVFBYRnhzOWx1bzk5V1lpY0c0WC1lYTN4ek8yUkw0SnIxVmd5U1hPZ0R3T0x3?oc=5",
-   "time": "2026-12-03T03:06:57+00:00",
-   "cat": "শহর",
-   "lang": "en"
-  },
-  {
-   "title": "Pipe leaks, Central Avenue caves in: Traffic slows near Sovabazar Metro amid waterlogging",
-   "source": "Telegraph India",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb0JQb3dyYUcxXzFaSmtDeS02QUR4bWlGVzN4NVVUSXVUaEoxWGFXZjZuRGxQSTVlTDh4a1l5ejBrSW11c3BQTnBOUUk1NnAzMm9TRVZON2RFbW5DX2RvaUlSSmF6UFF1cXpIM3M1cFhnc3BaSVhaTDVUbll1bzhqa3dDUnJjTlFROEJsd3htRlUxSnlOZUNMekJ2VXdwRGlGWE1FLVNvYVo3TnphVElyOUk0ZXZoQXhwMjRZQWRKa21VellhY09BNTM3dXZjaldqcUVuWXZUWnVTdHVtUTFuSktJY21ydXJMaUdz0gHwAUFVX3lxTE4yc0x0MWlsYjAySV9aaVF0MHpSUlZmUFVpa3AwTXhiaGlveDQtYzgxUTlYNkJWQ0M3SU12NFUzamw4UkV2MTJ0bDFYVlhxQ2owU2JCaVRJVi1tSFNLclRDXzRwLWpuaHJNSWlFTm11aHR0T05iWHlVN09oajI3WmNzR05SRU1fclJfbFJmT2hDSVp1WkJ3WE5iajlfd3pnbHkyZjFqU1JUYm4yMFVUMHktMTJBVjByYlV1RkpLNUxvQUVabXg3SEx6Y1g0b09NTS1LeHNqa24tMVEtbGFHOG45TnZZeVRnWkVPZFptUEMzcg?oc=5",
-   "time": "2026-12-03T02:52:49+00:00",
-   "cat": "শহর",
-   "lang": "en"
-  },
-  {
    "title": "massARt probe: Cops quiz puja organisers over alleged pass fraud",
    "source": "Telegraph India",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHZPdy1tVFp0dVMydzYxQThLSFZ1dUpZVnNPdUxWeUNiV05adGFDY2MydlEyWG9WZlZXVUhiT2t0NTYtcDBHaXlUdDFaQ2tSSGJ4VlU2MTV6V3pzSTduSUFMTmR2aHdpeGZkMVdoM00xX3dHbGUySXhvWWlHQ1ZINlktWnlpZnRCV2ZfdUVSbENGODhZUGR2djExaVZtTTNTMV80LThiRUZTMnZvZG85cWRWMXRwbm1YdlJBb1E3VmJNZlkyU2pEa3dyMNIB0AFBVV95cUxPQ3VYcFRtZkVWU0dJODhyLU9mb0x4YnltZDZoTTM1X1dENllBemJEMVZ2cEhwcFFySGY1V2R1SnVmZG9tS3ZST0VRUm1JcDBnOTVJdjVXaERJLTN0Z0k2TFFGXzZpXzNjZWlSZzRlUlRyeUJHRGJmd2JUdE9aSTg5OHNkaWFpZUhqcWR0dFJDb3VDdHp4RHJmMzF4RTRrZnJhTkQzUS1VR1ZkQUlOM2FFUG5iMmhUQUNSeXE3TFBEV0h3WDY4Zi1mSGh0Z3JxTFBj?oc=5",
    "time": "2026-12-03T02:47:05+00:00",
    "cat": "সংস্কৃতি",
-   "lang": "en"
-  },
-  {
-   "title": "Chill finally on its way: Met predicts mercury to dip to 16° Celsius in Calcutta",
-   "source": "Telegraph India",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcXRvWW5NVW9EUzVWTmkzTE1JcnJNMXBSVjloNDVBWENHb21sb09XNGduMjgtXzBZWndVZWE5dFphdzVJWGNEVXdxRzNWcU9qa2JKRHY1SGJQX3o0RGVOa3h1VEktQ0FUNzFZZ2thT19VQURockFhZjZQa0ZmTDcyOHQtbWxtU0NJWTIwcG00QnpLekhITzJTZHZMU1k1OGJUUjdJMHlmV0J6WHhqLVpmVlJGRzU3cV82RmJwRGF2RThDT0RVa2R0bUR3VXZBN2Z3VUlqXzRSS1hIN01XM05XOVRJSUfSAeQBQVVfeXFMTXF0b1luTVVvRFM1Vk5pM0xNSXJyTTFwUlY5aDQ1QVhDR29tbG9PVzRnbjI4LV8wWVp3VWVhOXRaYXc1SVhjRFV3cUczVnFPamtiSkR2NUhiUF96NERlTmt4dVRJLUNBVDcxWWdrYU9fVUFEaHJBYWY2UGtGZkw3Mjh0LW1sbVNDSVkyMHBtNEJ6S3pISE8yU2R2TFNZNThiVFI3STB5ZldCelh4ai1aZlZSRkc1N3FfNkZicERhdkU4Q09EVWtkdG1Ed1V2QTdmd1VJal80UktYSDdNVzNOVzlUSUlH?oc=5",
-   "time": "2026-12-03T02:02:44+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
-   "title": "Will Kolkata film fest look more inwards? Focus on Bengali films and their makers this year",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUFczSWVWNjdQSE05ODJMNVJqRV9XYVN3ZFdLbXBFRHNhcVFiZVRpZU5IYW9sZmpMZHBpcVk2UzlHQmZ1emlVMzU4SFdkMmNybWdETTRLTTM2VWRudEtGWDZwbWJWNkRCcXc5M2xpUWRIT3hHcW45WTZrYmxrbHlFYWhhM1pzZnlCeDdHNkZDcVhtTWxuTlZxdXZhemxWZ1d0dHF4VTFCRXpTRVNMSGd2azlTbEFJX2VySFZRWnJCUTRyWE85by1feUo0M2tGZWZOMVJGLVhJSU9WTV96UFVZZlpzZ1EzQms4ZmfSAeoBQVVfeXFMT1BXM0llVjY3UEhNOTgyTDVSakVfV2FTd2RXS21wRURzYXFRYmVUaWVOSGFvbGZqTGRwaXFZNlM5R0JmdXppVTM1OEhXZDJjcm1nRE00S00zNlVkbnRLRlg2cG1iVjZEQnF3OTNsaVFkSE94R3FuOVk2a2Jsa2x5RWFoYTNac2Z5Qng3RzZGQ3FYbU1sbk5WcXV2YXpsVmdXdHRxeFUxQkV6U0VTTEhndms5U2xBSV9lckhWUVpyQlE0clhPOW8tX3lKNDNrRmVmTjFSRi1YSUlPVk1felBVWWZac2dRM0JrOGZn?oc=5",
-   "time": "2026-12-02T22:31:40+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
-   "title": "With an eye on holidays, restos start anti-drink drive campaign",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMkV3QlpBYWlqM0JxME81M2loOGxGX29nT044ZEFZOEdYbVV5VUFoLWZEOTQ4a1BUX0VFN2dvR21RY2xsRnlhUHZwRXk3SjByMEJPcmU0cTVUX3h4WVprOW9RR205RGxkaUlTbW8taDFROE5zaHV0Q1hmTU1SNTJzZUs4d3VIYkxpbXU5U3NLMUoxUDFSZzlwaDM4X3NMdF95dGpJRzZja1R1czV6M2tBNjBqSXdDaHJsckRvamlEaHhhZzg1MWNpWmVZQWZjSHJEemF2RWhBN1nSAdgBQVVfeXFMTzJFd0JaQWFpajNCcTBPNTNpaDhsRl9vZ09OOGRBWThHWG1VeVVBaC1mRDk0OGtQVF9FRTdnb0dtUWNsbEZ5YVB2cEV5N0owcjBCT3JlNHE1VF94eFlaazlvUUdtOURsZGlJU21vLWgxUThOc2h1dENYZk1NUjUyc2VLOHd1SGJMaW11OVNzSzFKMVAxUmc5cGgzOF9zTHRfeXRqSUc2Y2tUdXM1ejNrQTYwakl3Q2hybHJEb2ppRGh4YWc4NTFjaVplWUFmY0hyRHphdkVoQTdZ?oc=5",
-   "time": "2026-12-02T22:18:00+00:00",
-   "cat": "সংস্কৃতি",
-   "lang": "en"
-  },
-  {
-   "title": "Darjeeling may see first snowfall of December as cold wave tightens grip on north Bengal",
-   "source": "Social News XYZ",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1pXVk9FU25QREpDa0RZX3lFSkJhSy1VSlVWZmZtOUxNdnFkb3d5TGNORUMxTnlYY3hoQm5kVGIyV1h6OEJxdGhDWExETUFyaHBPelM3dDlIRWg1N0lRUFVYYkczNGxqamhWYkNQcWtzNzRaX01XTEdBdXNFWElWRFA2Z2gtLVVSNWVlcFdhbXpuV1lUVzF5b0lfdFBvQ2hXRU1tTEZtUmVBR05jNzh2ay15Q2pxLTlnN2d4MWV5TTRYd1hZN3fSAcYBQVVfeXFMTmNaV1ZPRVNuUERKQ2tEWV95RUpCYUstVUpVVmZmbTlMTXZxZG93eUxjTkVDMU55WGN4aEJuZFRiMldYejhCcXRoQ1hMRE1BcmhwT3pTN3Q5SEVoNTdJUVBVWGJHMzRsampoVmJDUHFrczc0Wl9NV0xHQXVzRVhJVkRQNmdoLS1VUjVlZXBXYW16bldZVFcxeW9JX3RQb0NoV0VNbUxGbVJlQUdOYzc4dmsteUNqcS05ZzdneDFleU00WHdYWTd3?oc=5",
-   "time": "2026-12-02T20:48:20+00:00",
-   "cat": "আবহাওয়া",
-   "lang": "en"
-  },
-  {
-   "title": "Kolkata braces for chill as mercury set to dip",
-   "source": "MillenniumPost",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGpET1FadzJTRFp2dXdqVHJvMERMV2I3eGs0cm9TX2YyNUV0TlI0akREOHdZaFFHaHRkb1ZCMFduaXUwNHhxWmpBX2ZaQ3RxOGptM3BNM3ZZSzlJM2YzYXV0RWJBZUE4UU1DVVlNdjRiR1hNZTZ6dFg1VnNaLWljWERRSzU4X25mZWlMRmoyRzBDNXg20gGaAUFVX3lxTFA1YXAtaG53QUR5VUpUaVBRZkVJZVd0d2xDM0g3bHV0d01SWEdvWXYwYlZUbFVxcUNWOXlkbER2MnJBaFVGSjE1NFNlT1BCT3Jzb0Y0VWdlSVVBS3FZNEVJYUt3WmJqZWVLRExENzB2S0NJa3NrTVI0LXNIaG9XWXZjYnZnMDJ3WHdrWEtKby1sOTRiRm0zN2wxRHc?oc=5",
-   "time": "2026-12-02T18:20:28+00:00",
-   "cat": "আবহাওয়া",
    "lang": "en"
   }
  ]
